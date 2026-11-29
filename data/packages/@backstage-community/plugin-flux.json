@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/flux/plugins/flux",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-10-17T21:27:43.639Z",
-  "version": "0.3.7",
-  "version_count": 12,
+  "updated": "2026-11-28T20:22:24.822Z",
+  "version": "0.3.8",
+  "version_count": 13,
   "versions": [
+    {
+      "date": "2026-11-28T20:22:24.822Z",
+      "version": "0.3.8"
+    },
     {
       "date": "2026-10-17T21:27:43.639Z",
       "version": "0.3.7"
