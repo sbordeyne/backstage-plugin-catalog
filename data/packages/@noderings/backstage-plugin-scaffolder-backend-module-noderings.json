@@ -1,0 +1,41 @@
+{
+  "author": "NodeRings",
+  "created": "2026-11-29T18:19:46.970Z",
+  "deprecated": "",
+  "description": "Backstage scaffolder actions for NodeRings: create and delete virtual machines and write DNS records from Software Templates.",
+  "homepage": "https://github.com/noderings/backstage-plugins/tree/main/plugins/scaffolder-backend-module-noderings#readme",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "infrastructure",
+    "noderings",
+    "vps"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "noderings"
+  ],
+  "name": "@noderings/backstage-plugin-scaffolder-backend-module-noderings",
+  "plugin_id": "scaffolder",
+  "readme": "# @noderings/backstage-plugin-scaffolder-backend-module-noderings\n\nScaffolder actions for [NodeRings](https://noderings.com): order and delete servers and write\nDNS records from Backstage Software Templates.\n\n| Action                        | Registered                                         | Notes                                                |\n| ----------------------------- | -------------------------------------------------- | ---------------------------------------------------- |\n| `noderings:vm:create`         | unless `noderings.scaffolder.allowCreate: false`   | **Orders a billed server.**                          |\n| `noderings:vm:delete`         | only with `noderings.scaffolder.allowDelete: true` | **Permanent.** Only servers with a `backstage-` tag. |\n| `noderings:dns:record:upsert` | always                                             | `A`, `AAAA`, `CNAME`, `MX`, `TXT`                    |\n\nAll three support dry run. See `/create/actions` in your Backstage for the full input schemas\nand examples.\n\nFull guide: <https://docs.noderings.com/docs/client-guides/backstage>\n\n## Install\n\n```bash\nyarn --cwd packages/backend add @noderings/backstage-plugin-scaffolder-backend-module-noderings\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(\n  import('@noderings/backstage-plugin-scaffolder-backend-module-noderings'),\n);\n```\n\n## Configure\n\n```yaml\nnoderings:\n  token: ${NODERINGS_TOKEN}\n  scaffolder:\n    allowCreate: true\n    allowDelete: false\n    allowedPlanIds: [] # empty = any plan\n    allowedRegionIds: [] # empty = any region\n    maxVmsPerTask: 1\n```\n\n## `noderings:vm:create`\n\nInput: `hostname` (RFC 1123 label), `planId`, `regionId`, `distro` (for example\n`DISTRO_UBUNTU_24_04`), `sshKeyIds` (at least one), `tags`, `entityRef`, `waitForStart` (default\n`true`), `waitTimeoutMinutes` (default 15, max 30). Output: `vmId`, `hostname`, `ipv4`, `ipv6`,\n`status`, `tag`.\n\n- The server is **billed** from the moment it is created. Usage-billed (hourly) plans need\n  prepaid credit; the API error states the minimum when it is too low.\n- An idempotency key is stored in a task checkpoint before the order is sent, and the result in a\n  second checkpoint, so a retried task never orders a second server.\n- With `entityRef`, the server gets the tag `backstage-<namespace>-<kind>-<name>` (lowercase, at\n  most 63 characters); put it in the new entity's `noderings.com/vm-tag` annotation.\n- Dry run validates the input and the allowlists, reads the plan, and orders nothing.\n- There is no password or user-data input: access is by SSH key.\n\n```yaml\nsteps:\n  - id: create-vm\n    action: noderings:vm:create\n    input:\n      hostname: ${{ parameters.hostname }}\n      planId: ${{ parameters.planId }}\n      regionId: ${{ parameters.regionId }}\n      distro: DISTRO_UBUNTU_24_04\n      sshKeyIds: ['${{ parameters.sshKeyId }}']\n      entityRef: resource:default/${{ parameters.hostname }}\n```\n\n## `noderings:vm:delete`\n\nInput: `vmId`, `confirmHostname`. Refuses unless the hostname matches and the server has a\n`backstage-` tag. **Deleting is permanent**: the server's snapshots and backups are deleted and\nits addresses released; if it was the last server on its subscription, the subscription is\ncancelled with a final usage charge.\n\n## `noderings:dns:record:upsert`\n\nInput: `zoneId`, `name`, `type`, `ttl` (default 300), `values`, `allowOverwrite` (default\n`false`). Refuses to replace an existing, different record set with the same name and type unless\n`allowOverwrite` is true; does nothing when the record set already has these values.\n\nLicense: Apache-2.0. Source: <https://github.com/noderings/backstage-plugins>.\n",
+  "repository": "https://github.com/noderings/backstage-plugins/tree/HEAD/plugins/scaffolder-backend-module-noderings",
+  "role": "backend-plugin-module",
+  "scope": "@noderings",
+  "updated": "2026-11-29T18:51:58.849Z",
+  "version": "0.1.1",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-11-29T18:51:58.849Z",
+      "version": "0.1.1"
+    },
+    {
+      "date": "2026-11-29T18:21:03.102Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-11-29T18:19:46.970Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "author": "",
+  "created": "2026-11-29T15:23:47.865Z",
+  "deprecated": "",
+  "description": "Renders Cilium network policies (a default deny, and an allow per catalog flow) from the Backstage catalog, serves them to the Cilium frontend plugin, and publishes them to GitHub as a pull request or a push.",
+  "homepage": "https://backstage-cilium.specht-labs.de",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "cilium",
+    "kubernetes",
+    "network-policy",
+    "policy"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "c3di1"
+  ],
+  "name": "@spechtlabs/backstage-plugin-cilium-backend",
+  "plugin_id": "cilium",
+  "readme": "# @spechtlabs/backstage-plugin-cilium-backend\n\nThe backend of [Cilium for Backstage](https://github.com/SpechtLabs/backstage-plugin-cilium):\nrenders each cluster's network policy from the catalog's `kind: Cilium`\nentities, the relations of its Components, APIs and Resources, and their\n`specht-labs.de/cilium-*` annotations, as `CiliumClusterwideNetworkPolicy`\nmanifests (a default deny, and one allow per endpoint); serves them under\n`/api/cilium`; and publishes them to GitHub as a pull request or a push.\n\n```sh\nyarn --cwd packages/backend add @spechtlabs/backstage-plugin-cilium-backend\n```\n\n```ts\nbackend.add(import('@spechtlabs/backstage-plugin-cilium-backend'));\n```\n\n```yaml\ncilium:\n  # The repositories a policy's spec.publish may name.\n  allowedRepos: [acme/k8s-deployment]\n```\n\nIt also ships `backstage-cilium-render`, which renders a policy from local\ncatalog checkouts, lists its endpoints, flows and problems, and writes the\nmanifests:\n\n```sh\nnpx -p @spechtlabs/backstage-plugin-cilium-backend backstage-cilium-render \\\n  --flows --out policies.yaml path/to/catalog-repo...\n```\n\nSee the [documentation](https://backstage-cilium.specht-labs.de).\nNot made or endorsed by Isovalent or Cisco.\n",
+  "repository": "https://github.com/SpechtLabs/backstage-plugin-cilium/tree/HEAD/plugins/cilium-backend",
+  "role": "backend-plugin",
+  "scope": "@spechtlabs",
+  "updated": "2026-11-29T21:39:13.718Z",
+  "version": "0.2.0",
+  "version_count": 5,
+  "versions": [
+    {
+      "date": "2026-11-29T21:39:13.718Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-11-29T15:51:33.208Z",
+      "version": "0.1.2"
+    },
+    {
+      "date": "2026-11-29T15:34:35.716Z",
+      "version": "0.1.1"
+    },
+    {
+      "date": "2026-11-29T15:25:54.494Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-11-29T15:23:47.865Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

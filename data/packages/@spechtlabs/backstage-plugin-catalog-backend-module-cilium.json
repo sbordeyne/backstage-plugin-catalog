@@ -1,0 +1,42 @@
+{
+  "author": "",
+  "created": "2026-11-29T15:23:32.124Z",
+  "deprecated": "",
+  "description": "Catalog module for kind: Cilium entities: validation and relations for cluster network policies kept in the Backstage catalog.",
+  "homepage": "https://backstage-cilium.specht-labs.de",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "cilium",
+    "kubernetes",
+    "network-policy",
+    "policy"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "c3di1"
+  ],
+  "name": "@spechtlabs/backstage-plugin-catalog-backend-module-cilium",
+  "plugin_id": "catalog",
+  "readme": "# @spechtlabs/backstage-plugin-catalog-backend-module-cilium\n\nCatalog module of [Cilium for Backstage](https://github.com/SpechtLabs/backstage-plugin-cilium):\nadds `kind: Cilium` (apiVersion `specht-labs.de/v1alpha1`) to the catalog,\nvalidates it, and relates each entity to its owner, system and policy, a\npolicy to its cluster, and a rule to the catalog entities it names.\n\n```sh\nyarn --cwd packages/backend add @spechtlabs/backstage-plugin-catalog-backend-module-cilium\n```\n\n```ts\nbackend.add(\n  import('@spechtlabs/backstage-plugin-catalog-backend-module-cilium'),\n);\n```\n\nAllow the kind from the one location your policy lives in (catalog rules\nmatch an entity's origin location):\n\n```yaml\ncatalog:\n  locations:\n    - type: url\n      target: https://github.com/acme/k8s-deployment/blob/main/cilium/policy/*.yaml\n      rules:\n        - allow: [Cilium]\n```\n\nDocumentation: [backstage-cilium.specht-labs.de](https://backstage-cilium.specht-labs.de).\nNot made or endorsed by Isovalent or Cisco.\n",
+  "repository": "https://github.com/SpechtLabs/backstage-plugin-cilium/tree/HEAD/plugins/catalog-backend-module-cilium",
+  "role": "backend-plugin-module",
+  "scope": "@spechtlabs",
+  "updated": "2026-11-29T15:34:35.925Z",
+  "version": "0.1.1",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-11-29T15:34:35.925Z",
+      "version": "0.1.1"
+    },
+    {
+      "date": "2026-11-29T15:26:09.812Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-11-29T15:23:32.124Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

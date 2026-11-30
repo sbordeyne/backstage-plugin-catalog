@@ -15,10 +15,14 @@
   "repository": "https://github.com/acarmisc/backstage-plugin-litellm-govai",
   "role": "backend-plugin",
   "scope": "@acarmisc",
-  "updated": "2026-11-17T09:55:21.948Z",
-  "version": "0.37.3",
-  "version_count": 76,
+  "updated": "2026-11-29T08:28:59.502Z",
+  "version": "0.38.0",
+  "version_count": 77,
   "versions": [
+    {
+      "date": "2026-11-29T08:28:59.502Z",
+      "version": "0.38.0"
+    },
     {
       "date": "2026-11-17T09:55:21.948Z",
       "version": "0.37.3"
@@ -74,10 +78,6 @@
     {
       "date": "2026-10-29T19:34:58.650Z",
       "version": "0.28.0"
-    },
-    {
-      "date": "2026-10-25T13:02:07.697Z",
-      "version": "0.27.0"
     }
   ]
 }

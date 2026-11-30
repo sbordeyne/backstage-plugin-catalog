@@ -1,0 +1,41 @@
+{
+  "author": "NodeRings",
+  "created": "2026-11-29T18:19:38.582Z",
+  "deprecated": "",
+  "description": "Backstage backend plugin for NodeRings: serves the NodeRings virtual machines and DNS records of catalog entities, with permissions and caching.",
+  "homepage": "https://github.com/noderings/backstage-plugins/tree/main/plugins/noderings-backend#readme",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "infrastructure",
+    "noderings",
+    "vps"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "noderings"
+  ],
+  "name": "@noderings/backstage-plugin-noderings-backend",
+  "plugin_id": "noderings",
+  "readme": "# @noderings/backstage-plugin-noderings-backend\n\nBackstage backend plugin for [NodeRings](https://noderings.com). Serves the NodeRings virtual\nmachines, snapshots and DNS records of catalog entities to\n[`@noderings/backstage-plugin-noderings`](https://www.npmjs.com/package/@noderings/backstage-plugin-noderings),\nusing the official [`noderings`](https://www.npmjs.com/package/noderings) SDK. The NodeRings\ntoken stays here.\n\nFull guide: <https://docs.noderings.com/docs/client-guides/backstage>\n\n## Install\n\nNew backend system:\n\n```bash\nyarn --cwd packages/backend add @noderings/backstage-plugin-noderings-backend\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import('@noderings/backstage-plugin-noderings-backend'));\n```\n\n## Configure\n\n```yaml\nnoderings:\n  token: ${NODERINGS_TOKEN} # NodeRings service account token (secret)\n  # organizationId: ${NODERINGS_ORGANIZATION_ID}\n  # baseUrl: https://api.noderings.com\n  cacheTtlSeconds: 60\n  allowPowerActions: false\n```\n\nWithout a token the plugin starts, logs a warning, and answers `503`.\n\n## Routes\n\nAll under `/api/noderings`. Every data route needs a signed-in user and an `entityRef`; the\nentity is read from the catalog with the caller's credentials, and servers are only returned when\nthey match the entity's `noderings.com/vm-tag` or `noderings.com/vm-ids`.\n\n| Route                                                                            | Permission                                                         |\n| -------------------------------------------------------------------------------- | ------------------------------------------------------------------ |\n| `GET /health` (no auth)                                                          | none                                                               |\n| `GET /entity/virtual-machines?entityRef=…[&refresh=true]`                        | `noderings.virtualMachine.read`                                    |\n| `GET /virtual-machines/:id?entityRef=…`                                          | `noderings.virtualMachine.read`                                    |\n| `GET /virtual-machines/:id/snapshots?entityRef=…`                                | `noderings.virtualMachine.read`                                    |\n| `POST /virtual-machines/:id/power` `{ entityRef, action: start\\|stop\\|restart }` | `noderings.virtualMachine.power`; `404` unless `allowPowerActions` |\n| `GET /entity/dns-records?entityRef=…`                                            | `noderings.dns.read`                                               |\n\nServer lists are cached per entity for `cacheTtlSeconds` in the Backstage cache service and\ninvalidated after a power action. NodeRings errors become short answers: `401`/`403` from\nNodeRings → `502`, `404` → `404`, rate limit → `503` with `Retry-After`, busy or conflict →\n`409`, quota → `409` with the reason, network → `503`. Power actions are logged and recorded with\nthe auditor service.\n\nReplace `nodeRingsServiceRef` to change how the plugin talks to NodeRings.\n\nLicense: Apache-2.0. Source: <https://github.com/noderings/backstage-plugins>.\n",
+  "repository": "https://github.com/noderings/backstage-plugins/tree/HEAD/plugins/noderings-backend",
+  "role": "backend-plugin",
+  "scope": "@noderings",
+  "updated": "2026-11-29T18:48:58.735Z",
+  "version": "0.1.1",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-11-29T18:48:58.735Z",
+      "version": "0.1.1"
+    },
+    {
+      "date": "2026-11-29T18:21:15.706Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-11-29T18:19:38.582Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

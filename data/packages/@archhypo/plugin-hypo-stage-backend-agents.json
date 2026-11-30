@@ -1,0 +1,38 @@
+{
+  "author": "ArchHypo",
+  "created": "2026-11-30T00:41:32.669Z",
+  "deprecated": "",
+  "description": "Backstage backend module that adds optional AI agents to the HypoStage plugin.",
+  "homepage": "https://github.com/ArchHypo/hypo-stage#readme",
+  "keywords": [
+    "agents",
+    "archhypo",
+    "architecture",
+    "backend-plugin-module",
+    "backstage",
+    "backstage-plugin-module"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "zeevolution"
+  ],
+  "name": "@archhypo/plugin-hypo-stage-backend-agents",
+  "plugin_id": "hypo-stage",
+  "readme": "# @archhypo/plugin-hypo-stage-backend-agents\n\nAI agents for [HypoStage](https://github.com/ArchHypo/hypo-stage), the Backstage plugin for managing architectural hypotheses with ArchHypo.\n\nThis backend module adds agents that read pull requests and issues as evidence, coach hypothesis writing, design technical plans and bring plans into the GitHub backlog. **Agents only suggest** — every change is reviewed by a person and applied through the regular HypoStage API.\n\n## Features\n\n| Feature | What it does |\n|---|---|\n| **PR analysis** | Links pull requests to hypotheses and proposes planning progress, reassessments, new plannings and status changes |\n| **Hypothesis coach** | Reviews statements (hypothesis vs requirement, risk or decision; falsifiability) and proposes rewrites — while writing, at save, or in the background |\n| **Technical plan designer** | Proposes plan actions from the ArchHypo catalogue, with a strategy derived from uncertainty and impact |\n| **Issue triage** | Classifies issues, links them to hypotheses, flags fired triggers and raises evidence alerts |\n| **Plans as issues** | Opens technical plannings as GitHub issues and keeps both in sync |\n| **Coverage** | Finds recurring, costly issue themes no hypothesis covers and drafts hypotheses for them |\n| **Issues report** | Maintenance report of issues and plan activities, with a Markdown export |\n\nA run starts in one of three ways: a **Review with AI** or **Suggest plan with AI** click, a GitHub webhook after a pull request or issue changes, or a scheduled pass over hypotheses that were never coached and over issue themes no hypothesis covers. The [agents guide](https://github.com/ArchHypo/hypo-stage/blob/main/docs/agents/guide.md#three-ways-a-run-starts) says what the module does with the input in each case. Every run is stored with a trace. The **Agent runs** tab shows that trace once at least one flow can run.\n\n## How it fits\n\nThis package is a backend **module** of the `hypo-stage` plugin (`pluginId: 'hypo-stage'`, `moduleId: 'agents'`), not a second plugin. It uses the same database and the same `/api/hypo-stage` router. It reads hypotheses and technical plannings and stores suggestions in `agent_*` tables. The frontend applies an accepted suggestion through the HypoStage REST API, so the original plugin still validates the write and records the evolution event.\n\nLeaving the module unregistered, or leaving every feature flag false, does not change hypothesis create, edit, or planning. The job queue starts only when pull-request analysis or an issue flow is enabled.\n\nThis package is versioned on its own (currently `2.0.0`). A core HypoStage npm release publishes it only when this version equals the git tag. See [npm publishing](https://github.com/ArchHypo/hypo-stage/blob/main/docs/npm-publishing.md).\n\n## Demo seed\n\nStarting the module seeds one sample, the same way the HypoStage backend seeds its demo hypotheses. After migrations, `module.ts` inserts a pending technical-planning suggestion and a completed agent run (`provider: fixture`) on the walkthrough hypothesis. Nothing calls a model. The row is skipped while `NODE_ENV=test`. Accepting the suggestion still goes through the normal technical-planning API.\n\nTo apply it against the Docker Postgres from the repo root:\n\n```bash\nmake start-dependencies\nmake seed-standalone\ndocker exec hypo-stage-postgres psql -U postgres -d backstage_plugin_hypo_stage -c \\\n  \"SELECT provider, status FROM agent_runs WHERE head_sha = 'demo-fixture';\"\n```\n\n`make seed-standalone` runs the plugin migrations, the hypothesis seed, the agents migrations, and this fixture. The [root README](https://github.com/ArchHypo/hypo-stage/blob/main/README.md#-running-with-docker) has the queries that confirm both migration tables and what to change if port 5432 is already taken.\n\n## Requirements\n\n- Node.js 22\n- `@archhypo/plugin-hypo-stage-backend` and `@archhypo/plugin-hypo-stage` installed\n- PostgreSQL for PR analysis and issue flows (the coach and plan designer also work on SQLite)\n- An LLM provider when you turn a feature on: Anthropic, OpenAI, Google, or a local Ollama. No key is required while every flag stays off.\n\n## Installation\n\n```bash\nyarn --cwd packages/backend add @archhypo/plugin-hypo-stage-backend-agents\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import('@archhypo/plugin-hypo-stage-backend'));\nbackend.add(import('@archhypo/plugin-hypo-stage-backend-agents'));\n```\n\n## Minimal configuration\n\nEvery feature is off by default. This enables the coach and the plan designer with a local model, which needs no GitHub setup and no paid API key. A cloud provider uses the same shape: set its `apiKey` and point `defaultModel` at that model key.\n\n```yaml\nhypoStage:\n  agents:\n    defaultModel: local\n    providers:\n      ollama:\n        baseUrl: http://localhost:11434/v1\n    models:\n      - key: local\n        provider: ollama\n        modelId: qwen2.5:7b\n        maxInputChars: 12000\n    coach: { enabled: true }\n    planner: { enabled: true }\n```\n\nPR analysis and the GitHub issue flows additionally need a token, a webhook and the repositories to analyze.\n\nDownload that model and leave Ollama running before either button. `ollama pull qwen2.5:7b`, then `ollama list` must include `qwen2.5:7b`. Restart the backend. `GET /api/hypo-stage/agents/health` reports each flag and whether that flow is `ready`. `ready: true` for Ollama means the config names the model, not that the file is installed. The screen renders a button or tab only when `ready` is true, so a flag without a callable model, a GitHub token, a webhook secret, or the PostgreSQL queue stays hidden. The first review or plan can take about a minute and is allowed up to 2 minutes. Then:\n\n1. **Create New Hypothesis** → **Review with AI** → use a rewrite → save.\n2. Open the hypothesis → **Technical Planning** → **Suggest plan with AI** → **Add** an action.\n3. For GitHub, set `github.apiToken`, `github.webhookSecret`, and `agents.repositories`, then enable `agents.enabled` and/or `issues.triage` / `issues.planIssues`. Pending results show on the hypothesis **Agent Suggestions** card. Traces show on **Agent runs** once a feature is on.\n\nThe committed `app-config.example.yaml` is this Ollama setup: coach and planner on, pull-request analysis off. The public demo does not call a model. A recorded coach and plan-designer session is in the agents guide.\n\n## Documentation\n\n- [Agents guide](https://github.com/ArchHypo/hypo-stage/blob/main/docs/agents/guide.md) — how each feature works, how to try it, and how the code is extended\n\n## License\n\nApache-2.0\n",
+  "repository": "https://github.com/ArchHypo/hypo-stage/tree/HEAD/hypo-stage-backend-agents",
+  "role": "backend-plugin-module",
+  "scope": "@archhypo",
+  "updated": "2026-11-30T00:43:39.423Z",
+  "version": "2.0.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-11-30T00:43:39.423Z",
+      "version": "2.0.0"
+    },
+    {
+      "date": "2026-11-30T00:41:32.669Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

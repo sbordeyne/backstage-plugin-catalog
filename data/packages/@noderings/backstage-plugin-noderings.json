@@ -1,0 +1,41 @@
+{
+  "author": "NodeRings",
+  "created": "2026-11-29T18:19:55.908Z",
+  "deprecated": "",
+  "description": "Backstage frontend plugin for NodeRings: show the NodeRings virtual machines, snapshots and DNS records of catalog entities.",
+  "homepage": "https://github.com/noderings/backstage-plugins/tree/main/plugins/noderings#readme",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "infrastructure",
+    "noderings",
+    "vps"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "noderings"
+  ],
+  "name": "@noderings/backstage-plugin-noderings",
+  "plugin_id": "noderings",
+  "readme": "# @noderings/backstage-plugin-noderings\n\nBackstage frontend plugin for [NodeRings](https://noderings.com). Shows the NodeRings virtual\nmachines (Compute Instances) of a catalog entity on its page:\n\n- entity card **NodeRings servers**: hostname, status, location, provider, IPv4, tags, counts by\n  status, refresh;\n- entity tab **NodeRings** (`/noderings`): plan, vCPU and RAM, IPv4 and IPv6, created date,\n  snapshots (expand a row), the records of the entity's DNS zone, and start/stop/restart buttons\n  with a confirmation dialog when the backend allows them and the user has the\n  `noderings.virtualMachine.power` permission.\n\n![NodeRings tab](https://raw.githubusercontent.com/noderings/backstage-plugins/main/docs/screenshots/entity-tab.png)\n\n**This plugin requires the backend plugin\n[`@noderings/backstage-plugin-noderings-backend`](https://www.npmjs.com/package/@noderings/backstage-plugin-noderings-backend).**\nThe browser never calls the NodeRings API; the backend holds the token.\n\nFull guide: <https://docs.noderings.com/docs/client-guides/backstage>\n\n## Install\n\nNew frontend system, Backstage 1.57 or later:\n\n```bash\nyarn --cwd packages/app add @noderings/backstage-plugin-noderings\n```\n\nWith feature discovery (`app.packages: all` in `app-config.yaml`) that is all. Otherwise add it\nto your app:\n\n```ts\nimport nodeRingsPlugin from '@noderings/backstage-plugin-noderings';\n\nexport default createApp({ features: [nodeRingsPlugin /* , ... */] });\n```\n\nThen install and configure the backend plugin (see its README), and annotate entities:\n\n```yaml\nmetadata:\n  annotations:\n    noderings.com/vm-tag: shop-web # every server with this NodeRings tag\n    # noderings.com/vm-ids: <id>,<id>   # or explicit server ids\n    # noderings.com/dns-zone-id: <id>   # optional: show this DNS zone's records\n```\n\nThe card and the tab only show on entities with `noderings.com/vm-tag` or\n`noderings.com/vm-ids`.\n\n## Extensions\n\n| Extension id                                | Kind        | Notes                                                        |\n| ------------------------------------------- | ----------- | ------------------------------------------------------------ |\n| `api:noderings`                             | API         | `nodeRingsApiRef`, calls `/api/noderings` through `fetchApi` |\n| `entity-card:noderings/virtual-machines`    | Entity card | filter: the annotations above                                |\n| `entity-content:noderings/virtual-machines` | Entity tab  | path `noderings`, title `NodeRings`                          |\n\nDisable or configure them under `app.extensions`, for example:\n\n```yaml\napp:\n  extensions:\n    - entity-card:noderings/virtual-machines:\n        config:\n          type: content\n```\n\n## Exports\n\nFor apps that compose their own pages: `VirtualMachinesCard`, `VirtualMachinesContent`,\n`StatusChip`, `SnapshotsTable`, `DnsRecordsTable`, `PowerButton`, `nodeRingsApiRef`,\n`NodeRingsClient` and `nodeRingsEntityFilter`. The legacy frontend system is not supported in\nv0.1.\n\n## Development\n\n```bash\nyarn start   # in this directory: a dev app with mock data at /noderings/card and /noderings/content\n```\n\nLicense: Apache-2.0. Source: <https://github.com/noderings/backstage-plugins>.\n",
+  "repository": "https://github.com/noderings/backstage-plugins/tree/HEAD/plugins/noderings",
+  "role": "frontend-plugin",
+  "scope": "@noderings",
+  "updated": "2026-11-29T18:49:15.783Z",
+  "version": "0.1.1",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-11-29T18:49:15.783Z",
+      "version": "0.1.1"
+    },
+    {
+      "date": "2026-11-29T18:21:12.660Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-11-29T18:19:55.908Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

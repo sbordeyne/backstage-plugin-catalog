@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/octopus-deploy/plugins/octopus-deploy",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-09-28T08:47:28.433Z",
-  "version": "0.15.0",
-  "version_count": 20,
+  "updated": "2026-11-29T13:27:14.591Z",
+  "version": "0.16.0",
+  "version_count": 21,
   "versions": [
+    {
+      "date": "2026-11-29T13:27:14.591Z",
+      "version": "0.16.0"
+    },
     {
       "date": "2026-09-28T08:47:28.433Z",
       "version": "0.15.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-02-02T17:14:58.158Z",
       "version": "0.4.0"
-    },
-    {
-      "date": "2024-12-24T00:57:03.471Z",
-      "version": "0.3.0"
     }
   ]
 }

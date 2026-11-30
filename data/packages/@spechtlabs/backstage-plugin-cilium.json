@@ -1,0 +1,46 @@
+{
+  "author": "",
+  "created": "2026-11-29T15:23:39.860Z",
+  "deprecated": "",
+  "description": "Cilium for Backstage: the cluster network policies the catalog renders, a page per policy, and network policy cards on catalog entity pages.",
+  "homepage": "https://backstage-cilium.specht-labs.de",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "cilium",
+    "kubernetes",
+    "network-policy",
+    "policy"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "c3di1"
+  ],
+  "name": "@spechtlabs/backstage-plugin-cilium",
+  "plugin_id": "cilium",
+  "readme": "# @spechtlabs/backstage-plugin-cilium\n\nThe frontend of [Cilium for Backstage](https://github.com/SpechtLabs/backstage-plugin-cilium)\n(new frontend system): a network policy console at `/cilium` (a map of the\nflows, the endpoints, flows, rule entities, problems and the rendered\nmanifests), a _Network policy_ tab on policy entities, and cards on\nComponent, Resource, API and rule entity pages.\n\n```sh\nyarn --cwd packages/app add @spechtlabs/backstage-plugin-cilium\n```\n\nWith feature discovery there is nothing else to do; otherwise add the default\nexport to `createApp({ features })`. It needs the backend plugin,\n`@spechtlabs/backstage-plugin-cilium-backend`. See the\n[documentation](https://backstage-cilium.specht-labs.de) for modelling a\ncluster in the catalog.\n\nNot made or endorsed by Isovalent or Cisco.\n",
+  "repository": "https://github.com/SpechtLabs/backstage-plugin-cilium/tree/HEAD/plugins/cilium",
+  "role": "frontend-plugin",
+  "scope": "@spechtlabs",
+  "updated": "2026-11-29T21:39:04.821Z",
+  "version": "0.1.2",
+  "version_count": 4,
+  "versions": [
+    {
+      "date": "2026-11-29T21:39:04.821Z",
+      "version": "0.1.2"
+    },
+    {
+      "date": "2026-11-29T15:35:46.631Z",
+      "version": "0.1.1"
+    },
+    {
+      "date": "2026-11-29T15:27:47.981Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-11-29T15:23:39.860Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

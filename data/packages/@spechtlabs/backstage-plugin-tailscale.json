@@ -22,10 +22,14 @@
   "repository": "https://github.com/SpechtLabs/backstage-plugin-tailscale/tree/HEAD/plugins/tailscale",
   "role": "frontend-plugin",
   "scope": "@spechtlabs",
-  "updated": "2026-11-27T00:19:31.234Z",
-  "version": "0.1.2",
-  "version_count": 4,
+  "updated": "2026-11-29T21:40:45.145Z",
+  "version": "0.2.0",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2026-11-29T21:40:45.145Z",
+      "version": "0.2.0"
+    },
     {
       "date": "2026-11-27T00:19:31.234Z",
       "version": "0.1.2"
