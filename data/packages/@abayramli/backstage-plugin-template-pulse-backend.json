@@ -17,14 +17,26 @@
   ],
   "name": "@abayramli/backstage-plugin-template-pulse-backend",
   "plugin_id": "template-pulse",
-  "readme": "# Template Pulse backend\n\nProvides template usage, success rates, and run times. Backstage permissions control who can view runs.\n\nRequires Backstage's new backend system and Node.js 22 or 24.\n\n```sh\nyarn workspace backend add @abayramli/backstage-plugin-template-pulse-backend @abayramli/backstage-plugin-template-pulse-common\n```\n\nAdd it alongside your Scaffolder and permission backends:\n\n```ts\nbackend.add(import('@abayramli/backstage-plugin-template-pulse-backend'));\n```\n\nFollow the [installation guide](https://github.com/alibayramli/template-pulse#add-to-backstage) to set permissions. Team filters use each group's current direct members and require `template-pulse.read-all`.\n\nTemplate Pulse uses database history automatically when the optional module is registered. Otherwise, it reads the latest 200 Scaffolder runs by default. Set `templatePulse.historySource` to `service` or `database` to choose a source explicitly. [Database history module](https://github.com/alibayramli/template-pulse/tree/main/plugins/scaffolder-backend-module-template-pulse)\n\nLarge task logs can leave run times blank in service mode. If a search is too large or the service is busy, narrow the filters and try again.\n\nUpdate all Template Pulse packages together.\n",
+  "readme": "# Template Pulse backend\n\nProvides template usage, success rates, and run times. Backstage permissions control who can view runs.\n\nRequires Backstage's new backend system and Node.js 24.x (24.15+) or 26.x (26.13+).\n\n```sh\nyarn workspace backend add @abayramli/backstage-plugin-template-pulse-backend @abayramli/backstage-plugin-template-pulse-common\n```\n\nAdd it alongside your Scaffolder and permission backends:\n\n```ts\nbackend.add(import('@abayramli/backstage-plugin-template-pulse-backend'));\n```\n\nFollow the [installation guide](https://github.com/alibayramli/template-pulse#add-to-backstage) to set permissions. Team filters use each group's current direct members and require `template-pulse.read-all`.\n\nTemplate Pulse uses database history automatically when the optional module is registered. Otherwise, it reads the latest 200 Scaffolder runs by default. Set `templatePulse.historySource` to `service` or `database` to choose a source explicitly. [Database history module](https://github.com/alibayramli/template-pulse/tree/main/plugins/scaffolder-backend-module-template-pulse)\n\nLarge task logs can leave run times blank in service mode. If a search is too large or the service is busy, narrow the filters and try again.\n\nUpdate all Template Pulse packages together.\n",
   "repository": "https://github.com/alibayramli/template-pulse/tree/HEAD/plugins/template-pulse-backend",
   "role": "backend-plugin",
   "scope": "@abayramli",
-  "updated": "2026-11-26T20:21:29.496Z",
-  "version": "0.1.5",
-  "version_count": 7,
+  "updated": "2026-11-30T20:16:23.426Z",
+  "version": "0.2.1",
+  "version_count": 10,
   "versions": [
+    {
+      "date": "2026-11-30T20:16:23.426Z",
+      "version": "0.2.1"
+    },
+    {
+      "date": "2026-11-30T19:40:28.385Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-11-30T13:28:28.041Z",
+      "version": "0.1.6"
+    },
     {
       "date": "2026-11-26T20:21:29.496Z",
       "version": "0.1.5"

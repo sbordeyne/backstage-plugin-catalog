@@ -1,0 +1,40 @@
+{
+  "author": "Datacircle",
+  "created": "2026-11-30T11:49:40.261Z",
+  "deprecated": "",
+  "description": "Backstage backend plugin with four actions on Datacircle's open API (every GTM API, who is best for each, plan search, a provider), for MCP clients through the MCP Actions Backend and for software templates. No key.",
+  "homepage": "https://datacircle.dev",
+  "keywords": [
+    "actions",
+    "api-pricing",
+    "backend-plugin",
+    "backstage",
+    "backstage-plugin",
+    "datacircle",
+    "gtm",
+    "mcp"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "datacircle"
+  ],
+  "name": "@datacircle/backstage-plugin-datacircle-backend",
+  "plugin_id": "datacircle",
+  "readme": "# Datacircle for Backstage\n\nFind the best GTM APIs from Backstage. We benchmark all the GTM APIs. We put the results on [datacircle.dev](https://datacircle.dev).\n\nThis backend plugin adds four read-only actions on Datacircle's open API, https://api.datacircle.dev/v1. You need no key and no account. MCP clients like Claude, Cursor and VS Code call these four actions as tools through the MCP Actions Backend. Software templates run these actions as steps.\n\n| Action (template step) | MCP tool | Call |\n| --- | --- | --- |\n| `datacircle:list-apis` | `datacircle.list-apis` | `GET /apis` |\n| `datacircle:best-plans` | `datacircle.best-plans` | `GET /apis/{slug}/best` |\n| `datacircle:search-plans` | `datacircle.search-plans` | `GET /plans` |\n| `datacircle:get-provider` | `datacircle.get-provider` | `GET /providers/{slug}` |\n\n- **list-apis** lists every API on our sheet, with the best plan for each. Pass a word like `email` to find one API.\n- **best-plans** gives one API's plans, best first, by score out of 100. Each plan comes with the price of 1,000 items and a link to the plan's page.\n- **search-plans** searches every plan by provider or plan name, sorted by score, provider or price.\n- **get-provider** gives one provider's rank on each of the provider's APIs.\n\n## Install\n\nFrom your Backstage root:\n\n```bash\nyarn --cwd packages/backend add @datacircle/backstage-plugin-datacircle-backend\n```\n\nAdd the plugin in `packages/backend/src/index.ts`:\n\n```ts\nbackend.add(import('@datacircle/backstage-plugin-datacircle-backend'));\n```\n\nIn `app-config.yaml`, add `datacircle` to `pluginSources`:\n\n```yaml\nbackend:\n  actions:\n    pluginSources:\n      - catalog\n      - scaffolder\n      - datacircle\n```\n\nWe tested this plugin on Backstage 1.57.0.\n\n## MCP clients\n\nThe MCP Actions Backend serves the tools at `/api/mcp-actions/v1`. A client signs in with a static token. The token needs access to both plugins:\n\n```yaml\nbackend:\n  auth:\n    externalAccess:\n      - type: static\n        options:\n          token: ${MCP_TOKEN}\n          subject: mcp-clients\n        accessRestrictions:\n          - plugin: mcp-actions\n          - plugin: datacircle\n```\n\nThen point your client at `https://<your backstage>/api/mcp-actions/v1` with the header `Authorization: Bearer <token>`. Ask: \"Who is best for email finding, and what do 1,000 emails cost with them?\"\n\n## Software templates\n\n```yaml\nsteps:\n  - id: best\n    name: Best email finders\n    action: datacircle:best-plans\n    input:\n      slug: email-finder\n      limit: 3\noutput:\n  text:\n    - title: Best plan\n      content: ${{ steps.best.output.plans[0].provider }} scores ${{ steps.best.output.plans[0].score }}\n```\n\nThe steps change nothing. A dry run of the template runs the steps too.\n\n## Config\n\n```yaml\ndatacircle:\n  baseUrl: https://api.datacircle.dev/v1 # the default\n```\n\n## Data\n\nEach call sends nothing to api.datacircle.dev beyond an API's slug, words to search or a provider's name. Each IP address can make 60 calls a minute. Privacy policy: https://datacircle.dev/privacy\n\n## Support\n\nwayne@datacircle.dev, or an [issue](https://github.com/waynehamadi/backstage-plugin-datacircle/issues).\n\n## License\n\nApache-2.0\n",
+  "repository": "https://github.com/waynehamadi/backstage-plugin-datacircle",
+  "role": "backend-plugin",
+  "scope": "@datacircle",
+  "updated": "2026-11-30T11:52:48.078Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-11-30T11:52:48.078Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-11-30T11:49:40.261Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

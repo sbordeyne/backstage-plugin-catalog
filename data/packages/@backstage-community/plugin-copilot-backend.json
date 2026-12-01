@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/copilot/plugins/copilot-backend",
   "role": "backend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-23T15:53:25.388Z",
-  "version": "1.7.0",
-  "version_count": 51,
+  "updated": "2026-11-30T10:34:25.658Z",
+  "version": "1.8.0",
+  "version_count": 52,
   "versions": [
+    {
+      "date": "2026-11-30T10:34:25.658Z",
+      "version": "1.8.0"
+    },
     {
       "date": "2026-11-23T15:53:25.388Z",
       "version": "1.7.0"
@@ -74,10 +78,6 @@
     {
       "date": "2026-01-03T15:08:24.777Z",
       "version": "0.17.1"
-    },
-    {
-      "date": "2025-12-24T12:02:12.953Z",
-      "version": "0.17.0"
     }
   ]
 }

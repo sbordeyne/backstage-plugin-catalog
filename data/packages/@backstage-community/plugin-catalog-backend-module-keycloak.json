@@ -23,10 +23,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/keycloak/plugins/catalog-backend-module-keycloak",
   "role": "backend-plugin-module",
   "scope": "@backstage-community",
-  "updated": "2026-11-20T13:19:00.854Z",
-  "version": "3.24.0",
-  "version_count": 48,
+  "updated": "2026-11-30T13:38:07.019Z",
+  "version": "3.25.0",
+  "version_count": 49,
   "versions": [
+    {
+      "date": "2026-11-30T13:38:07.019Z",
+      "version": "3.25.0"
+    },
     {
       "date": "2026-11-20T13:19:00.854Z",
       "version": "3.24.0"
@@ -82,10 +86,6 @@
     {
       "date": "2026-02-24T16:03:35.092Z",
       "version": "3.17.2"
-    },
-    {
-      "date": "2026-02-12T10:05:12.348Z",
-      "version": "3.17.1"
     }
   ]
 }

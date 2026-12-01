@@ -25,10 +25,18 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/orchestrator/plugins/orchestrator-backend",
   "role": "backend-plugin",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-11-17T13:13:31.104Z",
-  "version": "8.15.0",
-  "version_count": 70,
+  "updated": "2026-11-30T18:58:12.249Z",
+  "version": "8.15.1",
+  "version_count": 72,
   "versions": [
+    {
+      "date": "2026-11-30T18:58:12.249Z",
+      "version": "8.15.1"
+    },
+    {
+      "date": "2026-11-25T22:07:09.319Z",
+      "version": "8.13.4"
+    },
     {
       "date": "2026-11-17T13:13:31.104Z",
       "version": "8.15.0"
@@ -80,14 +88,6 @@
     {
       "date": "2026-07-06T15:40:45.213Z",
       "version": "8.10.2"
-    },
-    {
-      "date": "2026-06-23T08:30:28.299Z",
-      "version": "8.10.1"
-    },
-    {
-      "date": "2026-06-22T08:50:13.075Z",
-      "version": "8.6.8"
     }
   ]
 }
