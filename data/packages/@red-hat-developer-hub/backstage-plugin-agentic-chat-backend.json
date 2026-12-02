@@ -1,0 +1,44 @@
+{
+  "author": "",
+  "created": "2026-12-01T17:14:17.433Z",
+  "deprecated": "",
+  "description": "Agentic chat backend for RHDH",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "bethany.griggs",
+    "kashish_mittal",
+    "nickboldt",
+    "rhdh-bot",
+    "schultzp2020",
+    "tomaskral"
+  ],
+  "name": "@red-hat-developer-hub/backstage-plugin-agentic-chat-backend",
+  "plugin_id": "agentic-chat",
+  "readme": "",
+  "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/boost/plugins/agentic-chat-backend",
+  "role": "backend-plugin",
+  "scope": "@red-hat-developer-hub",
+  "updated": "2026-12-01T18:53:32.559Z",
+  "version": "0.2.1",
+  "version_count": 4,
+  "versions": [
+    {
+      "date": "2026-12-01T18:53:32.559Z",
+      "version": "0.2.1"
+    },
+    {
+      "date": "2026-12-01T17:20:12.757Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-01T17:15:33.516Z",
+      "version": "0.2.0-bootstrap.0"
+    },
+    {
+      "date": "2026-12-01T17:14:17.433Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

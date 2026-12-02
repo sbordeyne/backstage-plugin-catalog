@@ -20,10 +20,14 @@
   "repository": "",
   "role": "backend-plugin-module",
   "scope": "@drodil",
-  "updated": "2026-11-23T10:25:03.735Z",
-  "version": "2.2.0",
-  "version_count": 45,
+  "updated": "2026-12-01T10:59:48.319Z",
+  "version": "2.2.1",
+  "version_count": 46,
   "versions": [
+    {
+      "date": "2026-12-01T10:59:48.319Z",
+      "version": "2.2.1"
+    },
     {
       "date": "2026-11-23T10:25:03.735Z",
       "version": "2.2.0"
@@ -79,10 +83,6 @@
     {
       "date": "2025-10-15T10:49:35.513Z",
       "version": "1.34.0"
-    },
-    {
-      "date": "2025-10-15T08:23:44.887Z",
-      "version": "1.33.4"
     }
   ]
 }

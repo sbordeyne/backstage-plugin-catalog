@@ -20,10 +20,14 @@
   "repository": "https://github.com/drodil/backstage-plugin-qeta",
   "role": "web-library",
   "scope": "@drodil",
-  "updated": "2026-11-23T10:30:07.031Z",
-  "version": "4.1.6",
-  "version_count": 237,
+  "updated": "2026-12-01T10:59:36.313Z",
+  "version": "4.1.8",
+  "version_count": 238,
   "versions": [
+    {
+      "date": "2026-12-01T10:59:36.313Z",
+      "version": "4.1.8"
+    },
     {
       "date": "2026-11-23T10:30:07.031Z",
       "version": "4.1.6"
@@ -79,10 +83,6 @@
     {
       "date": "2026-07-29T06:50:36.727Z",
       "version": "3.59.10"
-    },
-    {
-      "date": "2026-05-27T14:32:04.357Z",
-      "version": "3.59.9"
     }
   ]
 }
