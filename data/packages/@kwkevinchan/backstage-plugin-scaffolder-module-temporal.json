@@ -1,0 +1,37 @@
+{
+  "author": "",
+  "created": "2026-12-02T13:52:17.571Z",
+  "deprecated": "",
+  "description": "Scaffolder form field of the unofficial Backstage Temporal plugin: pick a workflow by entity, type, status or a search attribute",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/main/plugins/scaffolder-module-temporal",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "scaffolder",
+    "temporal",
+    "workflow"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-scaffolder-module-temporal",
+  "plugin_id": "scaffolder",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/HEAD/plugins/scaffolder-module-temporal",
+  "role": "frontend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-02T13:57:27.519Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-02T13:57:27.519Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-02T13:52:17.571Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

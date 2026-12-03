@@ -12,14 +12,18 @@
   ],
   "name": "@openchoreo/backstage-plugin-openchoreo-observability",
   "plugin_id": "openchoreo-observability",
-  "readme": "",
+  "readme": "# openchoreo-observability\n\nWelcome to the openchoreo-observability plugin!\n\n_This plugin was created through the Backstage CLI_\n\n## Requirements\n\nThis plugin requires [`@openchoreo/backstage-plugin`](../openchoreo) (the\nOpenChoreo core plugin) to be installed in the same Backstage app. The\ncore plugin registers the fetch / permission / auth API implementations\nthis plugin needs to reach the OpenChoreo backend.\n\n## Features\n\n- **Logs**: Component-level and project-level runtime logs with filtering\n- **Metrics**: Resource and HTTP metrics for components\n- **Traces**: Distributed tracing for component requests\n- **Alerts**: Component-level triggered alerts with severity, time range, and environment filters. Alerts can link to the project Incidents tab when incident management is enabled.\n- **Incidents**: Project-level incidents with status, component, and environment filters. Incidents with AI RCA enabled can link to the RCA Reports tab.\n- **RCA Reports**: Root cause analysis reports for incidents\n\n## Getting started\n\nYour plugin has been added to the example app in this repository, meaning you'll be able to access it by running `yarn start` in the root directory, and then navigating to [/openchoreo-observability](http://localhost:3000/openchoreo-observability).\n\nYou can also serve the plugin in isolation by running `yarn start` in the plugin directory.\nThis method of serving the plugin provides quicker iteration speed and a faster startup and hot reloads.\nIt is only meant for local development, and the setup for it can be found inside the [/dev](./dev) directory.\n",
   "repository": "https://github.com/openchoreo/backstage-plugins/tree/HEAD/plugins/openchoreo-observability",
   "role": "frontend-plugin",
   "scope": "@openchoreo",
-  "updated": "2026-10-29T06:17:41.539Z",
-  "version": "1.3.3",
-  "version_count": 22,
+  "updated": "2026-12-02T08:26:56.226Z",
+  "version": "1.3.4",
+  "version_count": 23,
   "versions": [
+    {
+      "date": "2026-12-02T08:26:56.226Z",
+      "version": "1.3.4"
+    },
     {
       "date": "2026-11-07T11:47:29.383Z",
       "version": "1.4.0-m.2"
@@ -75,10 +79,6 @@
     {
       "date": "2026-09-01T08:32:47.532Z",
       "version": "1.2.0"
-    },
-    {
-      "date": "2026-09-01T08:32:37.941Z",
-      "version": "1.2.0-rc.2"
     }
   ]
 }

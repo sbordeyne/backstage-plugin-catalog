@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/quay/plugins/quay",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-21T23:47:59.436Z",
-  "version": "1.39.0",
-  "version_count": 50,
+  "updated": "2026-12-02T22:33:27.544Z",
+  "version": "1.40.0",
+  "version_count": 51,
   "versions": [
+    {
+      "date": "2026-12-02T22:33:27.544Z",
+      "version": "1.40.0"
+    },
     {
       "date": "2026-11-21T23:47:59.436Z",
       "version": "1.39.0"
@@ -77,10 +81,6 @@
     {
       "date": "2026-03-25T14:43:39.375Z",
       "version": "1.32.0"
-    },
-    {
-      "date": "2026-03-15T20:47:41.385Z",
-      "version": "1.31.2"
     }
   ]
 }

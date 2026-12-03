@@ -12,14 +12,18 @@
   ],
   "name": "@openchoreo/backstage-plugin-catalog-backend-module",
   "plugin_id": "catalog",
-  "readme": "",
+  "readme": "# catalog-backend-module-openchoreo\n\nThis is the OpenChoreo backend module for the Backstage catalog plugin.\n\n## Installation\n\nAdd the module to your Backstage backend:\n\n```bash\nyarn add @internal/plugin-catalog-backend-module-openchoreo\n```\n\n## Configuration\n\nAdd the OpenChoreo configuration to your `app-config.yaml`:\n\n```yaml\nopenchoreo:\n  baseUrl: http://localhost:8080/api/v1\n  token: ${OPENCHOREO_TOKEN} # optional: for authentication\n```\n\n## Usage\n\nRegister the module in your backend:\n\n```typescript\n// packages/backend/src/index.ts\nimport { createBackend } from '@backstage/backend-defaults';\n\nconst backend = createBackend();\n\n// ... other plugins\n\n// Add the OpenChoreo catalog module\nbackend.add(import('@internal/plugin-catalog-backend-module-openchoreo'));\n\nbackend.start();\n```\n\n## Features\n\n- **Entity Provider**: Automatically discovers and ingests projects from OpenChoreo API as Backstage System entities\n- **Scheduled Updates**: Runs every 30 minutes to keep entities in sync\n- **Configuration-based**: Uses Backstage configuration system for API connection details\n\n## Entity Mapping\n\nThe module translates OpenChoreo projects to Backstage entities as follows:\n\n- **OpenChoreo Project** → **Backstage System**\n- Project metadata becomes system metadata\n- Projects are tagged with `openchoreo` and `project`\n- Entities are annotated with OpenChoreo-specific information\n\n## Development\n\nTo work on this module:\n\n```bash\n# Start in development mode\nyarn start\n\n# Run tests\nyarn test\n\n# Build for production\nyarn build\n```\n",
   "repository": "https://github.com/openchoreo/backstage-plugins/tree/HEAD/plugins/catalog-backend-module-openchoreo",
   "role": "backend-plugin-module",
   "scope": "@openchoreo",
-  "updated": "2026-10-29T06:16:52.616Z",
-  "version": "1.3.3",
-  "version_count": 22,
+  "updated": "2026-12-02T08:22:12.178Z",
+  "version": "1.3.4",
+  "version_count": 23,
   "versions": [
+    {
+      "date": "2026-12-02T08:22:12.178Z",
+      "version": "1.3.4"
+    },
     {
       "date": "2026-11-07T11:46:28.016Z",
       "version": "1.4.0-m.2"
@@ -75,10 +79,6 @@
     {
       "date": "2026-09-01T08:02:50.710Z",
       "version": "1.2.0"
-    },
-    {
-      "date": "2026-09-01T08:02:44.020Z",
-      "version": "1.2.0-rc.2"
     }
   ]
 }

@@ -12,14 +12,18 @@
   ],
   "name": "@openchoreo/backstage-plugin-platform-engineer-core-backend",
   "plugin_id": "platform-engineer-core",
-  "readme": "",
+  "readme": "# Platform Engineer Core Backend Plugin\n\nThis is the backend plugin for the Platform Engineer Core, which provides APIs to fetch and manage environment information for platform engineers.\n\n## Features\n\n- Fetch all environments across the platform\n- Provide environment details including deployment status and endpoints\n- Support for organization-wide environment management\n\n## Installation\n\n1. Install the plugin package:\n\n```bash\nyarn add @openchoreo/backstage-plugin-platform-engineer-core-backend\n```\n\n2. Add the plugin to your backend in `packages/backend/src/index.ts`:\n\n```typescript\nimport { platformEngineerCorePlugin } from '@openchoreo/backstage-plugin-platform-engineer-core-backend';\n\nconst backend = createBackend();\nbackend.add(platformEngineerViewPlugin);\n```\n\n3. Configure the plugin in your `app-config.yaml`:\n\n```yaml\nopenchoreo:\n  baseUrl: 'https://your-openchoreo-instance.com'\n  token: 'your-api-token' # optional\n```\n\n## API Endpoints\n\n- `GET /api/platform-engineer-core/environments` - Get all environments\n- `GET /api/platform-engineer-core/environments/:orgName` - Get environments for a specific organization\n\n## Development\n\nTo start the plugin in development mode:\n\n```bash\nyarn start\n```\n\nTo run tests:\n\n```bash\nyarn test\n```\n\nTo build the plugin:\n\n```bash\nyarn build\n```\n",
   "repository": "https://github.com/openchoreo/backstage-plugins/tree/HEAD/plugins/platform-engineer-core-backend",
   "role": "backend-plugin",
   "scope": "@openchoreo",
-  "updated": "2026-10-29T06:20:21.377Z",
-  "version": "1.3.3",
-  "version_count": 22,
+  "updated": "2026-12-02T08:22:58.176Z",
+  "version": "1.3.4",
+  "version_count": 23,
   "versions": [
+    {
+      "date": "2026-12-02T08:22:58.176Z",
+      "version": "1.3.4"
+    },
     {
       "date": "2026-11-07T11:46:41.382Z",
       "version": "1.4.0-m.2"
@@ -75,10 +79,6 @@
     {
       "date": "2026-09-01T09:09:02.395Z",
       "version": "1.1.6"
-    },
-    {
-      "date": "2026-09-01T09:08:57.847Z",
-      "version": "1.1.5"
     }
   ]
 }

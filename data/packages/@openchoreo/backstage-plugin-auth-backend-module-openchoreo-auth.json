@@ -12,14 +12,18 @@
   ],
   "name": "@openchoreo/backstage-plugin-auth-backend-module-openchoreo-auth",
   "plugin_id": "auth",
-  "readme": "",
+  "readme": "# @openchoreo/backstage-plugin-auth-backend-module-openchoreo-default\n\nThe openchoreo-default backend module for the auth plugin.\n\n_This plugin was created through the Backstage CLI_\n",
   "repository": "https://github.com/openchoreo/backstage-plugins/tree/HEAD/plugins/auth-backend-module-openchoreo-auth",
   "role": "backend-plugin-module",
   "scope": "@openchoreo",
-  "updated": "2026-10-29T06:15:17.542Z",
-  "version": "1.3.3",
-  "version_count": 22,
+  "updated": "2026-12-02T08:20:01.823Z",
+  "version": "1.3.4",
+  "version_count": 23,
   "versions": [
+    {
+      "date": "2026-12-02T08:20:01.823Z",
+      "version": "1.3.4"
+    },
     {
       "date": "2026-11-07T11:45:26.152Z",
       "version": "1.4.0-m.2"
@@ -75,10 +79,6 @@
     {
       "date": "2026-09-01T08:29:21.180Z",
       "version": "1.2.0"
-    },
-    {
-      "date": "2026-09-01T08:29:14.600Z",
-      "version": "1.2.0-rc.2"
     }
   ]
 }

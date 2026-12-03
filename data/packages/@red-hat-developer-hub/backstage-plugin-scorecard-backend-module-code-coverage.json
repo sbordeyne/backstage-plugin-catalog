@@ -20,10 +20,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/scorecard/plugins/scorecard-backend-module-code-coverage",
   "role": "backend-plugin-module",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-11-04T05:12:04.577Z",
-  "version": "0.2.1",
-  "version_count": 9,
+  "updated": "2026-12-02T13:51:39.293Z",
+  "version": "0.3.0",
+  "version_count": 10,
   "versions": [
+    {
+      "date": "2026-12-02T13:51:39.293Z",
+      "version": "0.3.0"
+    },
     {
       "date": "2026-11-04T05:12:04.577Z",
       "version": "0.2.1"

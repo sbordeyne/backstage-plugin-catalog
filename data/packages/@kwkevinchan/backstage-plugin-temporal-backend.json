@@ -1,0 +1,36 @@
+{
+  "author": "",
+  "created": "2026-12-02T13:51:47.554Z",
+  "deprecated": "",
+  "description": "Unofficial Backstage backend plugin for Temporal workflows: the API that reads and operates workflows, permission checks, the TemporalWorkflow catalog kind, and the Temporal connection and extension points for backend modules",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/main/plugins/temporal-backend",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "temporal",
+    "workflow"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-temporal-backend",
+  "plugin_id": "temporal",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/HEAD/plugins/temporal-backend",
+  "role": "backend-plugin",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-02T13:54:25.402Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-02T13:54:25.402Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-02T13:51:47.554Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

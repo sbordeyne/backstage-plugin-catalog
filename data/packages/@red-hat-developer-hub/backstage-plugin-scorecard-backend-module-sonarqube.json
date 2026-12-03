@@ -20,10 +20,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/scorecard/plugins/scorecard-backend-module-sonarqube",
   "role": "backend-plugin-module",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-11-04T05:12:58.612Z",
-  "version": "4.6.1",
-  "version_count": 25,
+  "updated": "2026-12-02T13:51:28.140Z",
+  "version": "4.7.0",
+  "version_count": 26,
   "versions": [
+    {
+      "date": "2026-12-02T13:51:28.140Z",
+      "version": "4.7.0"
+    },
     {
       "date": "2026-11-04T05:12:58.612Z",
       "version": "4.6.1"
@@ -79,10 +83,6 @@
     {
       "date": "2026-07-29T22:57:54.559Z",
       "version": "0.3.0"
-    },
-    {
-      "date": "2026-07-10T13:01:56.405Z",
-      "version": "0.2.1"
     }
   ]
 }

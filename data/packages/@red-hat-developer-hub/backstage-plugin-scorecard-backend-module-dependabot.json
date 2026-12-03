@@ -20,10 +20,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/scorecard/plugins/scorecard-backend-module-dependabot",
   "role": "backend-plugin-module",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-11-04T05:11:46.084Z",
-  "version": "1.2.1",
-  "version_count": 30,
+  "updated": "2026-12-02T13:50:57.082Z",
+  "version": "1.3.0",
+  "version_count": 31,
   "versions": [
+    {
+      "date": "2026-12-02T13:50:57.082Z",
+      "version": "1.3.0"
+    },
     {
       "date": "2026-11-04T05:11:46.084Z",
       "version": "1.2.1"
@@ -79,10 +83,6 @@
     {
       "date": "2026-07-29T22:57:35.141Z",
       "version": "0.4.0"
-    },
-    {
-      "date": "2026-07-10T13:01:35.575Z",
-      "version": "0.3.1"
     }
   ]
 }

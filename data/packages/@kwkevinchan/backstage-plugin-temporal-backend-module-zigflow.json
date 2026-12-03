@@ -1,0 +1,38 @@
+{
+  "author": "",
+  "created": "2026-12-02T13:52:04.927Z",
+  "deprecated": "",
+  "description": "Module of the unofficial Backstage Temporal backend plugin that serves the Serverless Workflow (Zigflow) definitions of TemporalWorkflow entities",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/main/plugins/temporal-backend-module-zigflow",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "serverless-workflow",
+    "temporal",
+    "workflow",
+    "zigflow"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-temporal-backend-module-zigflow",
+  "plugin_id": "temporal",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/HEAD/plugins/temporal-backend-module-zigflow",
+  "role": "backend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-02T13:53:21.971Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-02T13:53:21.971Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-02T13:52:04.927Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

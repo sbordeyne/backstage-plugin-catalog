@@ -1,0 +1,38 @@
+{
+  "author": "",
+  "created": "2026-12-02T13:51:53.765Z",
+  "deprecated": "",
+  "description": "Actions registry actions for the unofficial Backstage Temporal plugin: list and read workflows, start them, send signals and updates, for AI assistants and MCP clients that act as the user",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/main/plugins/temporal-backend-module-actions",
+  "keywords": [
+    "actions-registry",
+    "backstage",
+    "backstage-plugin",
+    "mcp",
+    "temporal",
+    "workflow"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-temporal-backend-module-actions",
+  "plugin_id": "temporal",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/HEAD/plugins/temporal-backend-module-actions",
+  "role": "backend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-02T13:54:00.172Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-02T13:54:00.172Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-02T13:51:53.765Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

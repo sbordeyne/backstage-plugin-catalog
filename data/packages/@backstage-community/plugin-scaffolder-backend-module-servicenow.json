@@ -15,13 +15,17 @@
   "name": "@backstage-community/plugin-scaffolder-backend-module-servicenow",
   "plugin_id": "scaffolder",
   "readme": "",
-  "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/scaffolder-backend-module-servicenow/plugins/scaffolder-backend-module-servicenow",
+  "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/scaffolder/plugins/scaffolder-backend-module-servicenow",
   "role": "backend-plugin-module",
   "scope": "@backstage-community",
-  "updated": "2026-09-03T12:36:44.333Z",
-  "version": "2.17.0",
-  "version_count": 32,
+  "updated": "2026-12-02T21:48:03.815Z",
+  "version": "2.18.0",
+  "version_count": 33,
   "versions": [
+    {
+      "date": "2026-12-02T21:48:03.815Z",
+      "version": "2.18.0"
+    },
     {
       "date": "2026-09-03T12:36:44.333Z",
       "version": "2.17.0"
@@ -77,10 +81,6 @@
     {
       "date": "2025-09-11T13:20:05.166Z",
       "version": "2.9.0"
-    },
-    {
-      "date": "2025-09-09T13:33:04.078Z",
-      "version": "2.8.2"
     }
   ]
 }

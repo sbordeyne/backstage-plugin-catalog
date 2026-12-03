@@ -12,14 +12,18 @@
   ],
   "name": "@openchoreo/backstage-plugin-openchoreo-workflows-backend",
   "plugin_id": "openchoreo-workflows-backend",
-  "readme": "",
+  "readme": "ERROR: No README data found!",
   "repository": "https://github.com/openchoreo/backstage-plugins/tree/HEAD/plugins/openchoreo-workflows-backend",
   "role": "backend-plugin",
   "scope": "@openchoreo",
-  "updated": "2026-10-29T06:16:41.284Z",
-  "version": "1.3.3",
-  "version_count": 22,
+  "updated": "2026-12-02T08:21:11.742Z",
+  "version": "1.3.4",
+  "version_count": 23,
   "versions": [
+    {
+      "date": "2026-12-02T08:21:11.742Z",
+      "version": "1.3.4"
+    },
     {
       "date": "2026-11-07T11:46:38.525Z",
       "version": "1.4.0-m.2"
@@ -75,10 +79,6 @@
     {
       "date": "2026-09-01T08:43:42.524Z",
       "version": "1.2.0"
-    },
-    {
-      "date": "2026-09-01T08:43:38.280Z",
-      "version": "1.2.0-rc.2"
     }
   ]
 }

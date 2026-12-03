@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/acs/plugins/acs",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-19T16:51:00.656Z",
-  "version": "0.3.1",
-  "version_count": 10,
+  "updated": "2026-12-02T21:52:24.043Z",
+  "version": "0.4.0",
+  "version_count": 11,
   "versions": [
+    {
+      "date": "2026-12-02T21:52:24.043Z",
+      "version": "0.4.0"
+    },
     {
       "date": "2026-11-19T16:51:00.656Z",
       "version": "0.3.1"
