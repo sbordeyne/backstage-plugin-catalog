@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/rbac/plugins/rbac-common",
   "role": "common-library",
   "scope": "@backstage-community",
-  "updated": "2026-11-16T15:14:52.092Z",
-  "version": "2.2.0",
-  "version_count": 29,
+  "updated": "2026-12-03T15:24:14.989Z",
+  "version": "2.3.0",
+  "version_count": 30,
   "versions": [
+    {
+      "date": "2026-12-03T15:24:14.989Z",
+      "version": "2.3.0"
+    },
     {
       "date": "2026-11-16T15:14:52.092Z",
       "version": "2.2.0"
@@ -77,10 +81,6 @@
     {
       "date": "2026-02-05T09:00:10.001Z",
       "version": "1.23.0"
-    },
-    {
-      "date": "2025-12-15T15:47:55.498Z",
-      "version": "1.22.0"
     }
   ]
 }

@@ -11,14 +11,22 @@
   ],
   "name": "@rothenbergt/backstage-plugin-roadmap",
   "plugin_id": "roadmap",
-  "readme": "# @rothenbergt/backstage-plugin-roadmap\n\nThe frontend for the [Backstage Roadmap Plugin](https://github.com/rothenbergt/backstage-roadmap-plugin): a public roadmap board inside Backstage where your developers, the customers of your platform, can suggest features, vote on ideas, and comment. Your platform team shares what's coming, and feedback flows in right where everyone already works.\n\n## Features\n\n- Visual roadmap board with configurable columns\n- Voting, comments, and a suggestion form\n- Deep links: `/roadmap?feature=<id>` opens a feature's details drawer directly\n- Live board updates via Backstage signals when installed (votes and status changes appear without a refresh)\n- Admin actions (status changes, edits, reordering) gated by the permission framework or a config list\n\n## Installation\n\n```\nyarn --cwd packages/app add @rothenbergt/backstage-plugin-roadmap\n```\n\nThe plugin uses the new Backstage [frontend system](https://backstage.io/docs/frontend-system/) and is discovered automatically. No wiring needed; visit `/roadmap` in your app.\n\nIt talks to [`@rothenbergt/backstage-plugin-roadmap-backend`](https://www.npmjs.com/package/@rothenbergt/backstage-plugin-roadmap-backend), which must be installed in your backend.\n\n## Documentation\n\nSetup, configuration (permissions, board columns, notifications, search, GitLab datasource), and screenshots live in the [main README](https://github.com/rothenbergt/backstage-roadmap-plugin#readme).\n\n## Local development\n\nRun `yarn dev` at the repository root for a full dev environment (frontend, backend, catalog, notifications, signals, and search), or `yarn start` in this directory to serve the plugin in isolation using the setup in [/dev](./dev).\n",
+  "readme": "# @rothenbergt/backstage-plugin-roadmap\n\nThe frontend for the [Backstage Roadmap Plugin](https://github.com/rothenbergt/backstage-roadmap-plugin): a public roadmap board inside Backstage where your developers, the customers of your platform, can suggest features, vote on ideas, and comment. Your platform team shares what's coming, and feedback flows in right where everyone already works.\n\n## Features\n\n- Visual roadmap board with configurable columns\n- Voting, comments with `@` mentions, and a suggestion form\n- Home page widget for `@backstage/plugin-home` with voting and per-user settings for statuses, sort order, and item count\n- Deep links: `/roadmap?feature=<id>` opens a feature's details drawer directly\n- Live board updates via Backstage signals when installed (votes and status changes appear without a refresh)\n- Admin actions (status changes, edits, reordering) gated by the permission framework or a config list\n\n## Installation\n\n```\nyarn --cwd packages/app add @rothenbergt/backstage-plugin-roadmap\n```\n\nThe plugin uses the new Backstage [frontend system](https://backstage.io/docs/frontend-system/) and is discovered automatically. No wiring needed; visit `/roadmap` in your app.\n\nIt talks to [`@rothenbergt/backstage-plugin-roadmap-backend`](https://www.npmjs.com/package/@rothenbergt/backstage-plugin-roadmap-backend), which must be installed in your backend.\n\n### Home page widget\n\nIf your app has [`@backstage/plugin-home`](https://www.npmjs.com/package/@backstage/plugin-home) installed, a **Roadmap** widget shows up in the home page's **Add widget** dialog. To add it to the default layout, reference it as `HomePageRoadmapFeatures` in the home page's `defaultConfig`. See [Home page widget](https://github.com/rothenbergt/backstage-roadmap-plugin#home-page-widget-1) in the main README.\n\n## Documentation\n\nSetup, configuration (permissions, board columns, notifications, search, home page widget, GitLab datasource), and screenshots live in the [main README](https://github.com/rothenbergt/backstage-roadmap-plugin#readme).\n\n## Local development\n\nRun `yarn dev` at the repository root for a full dev environment (frontend, backend, catalog, notifications, signals, and search), or `yarn start` in this directory to serve the plugin in isolation using the setup in [/dev](./dev).\n",
   "repository": "",
   "role": "frontend-plugin",
   "scope": "@rothenbergt",
-  "updated": "2026-11-29T23:40:37.934Z",
-  "version": "2.4.1",
-  "version_count": 18,
+  "updated": "2026-12-03T22:45:07.754Z",
+  "version": "2.6.0",
+  "version_count": 20,
   "versions": [
+    {
+      "date": "2026-12-03T22:45:07.754Z",
+      "version": "2.6.0"
+    },
+    {
+      "date": "2026-12-03T20:56:36.292Z",
+      "version": "2.5.0"
+    },
     {
       "date": "2026-11-29T23:40:37.934Z",
       "version": "2.4.1"
@@ -70,14 +78,6 @@
     {
       "date": "2026-02-26T23:07:42.567Z",
       "version": "1.0.1"
-    },
-    {
-      "date": "2026-02-26T22:26:29.768Z",
-      "version": "1.0.0"
-    },
-    {
-      "date": "2025-10-11T19:25:50.234Z",
-      "version": "0.2.0"
     }
   ]
 }

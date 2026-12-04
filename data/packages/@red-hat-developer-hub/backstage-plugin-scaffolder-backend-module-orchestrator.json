@@ -25,10 +25,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/orchestrator/plugins/scaffolder-backend-module-orchestrator",
   "role": "backend-plugin-module",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-11-17T13:14:24.444Z",
-  "version": "1.10.0",
-  "version_count": 56,
+  "updated": "2026-12-03T15:05:59.768Z",
+  "version": "1.11.0",
+  "version_count": 57,
   "versions": [
+    {
+      "date": "2026-12-03T15:05:59.768Z",
+      "version": "1.11.0"
+    },
     {
       "date": "2026-11-25T22:08:31.725Z",
       "version": "1.8.3"
@@ -84,10 +88,6 @@
     {
       "date": "2026-07-06T15:41:14.211Z",
       "version": "1.6.2"
-    },
-    {
-      "date": "2026-06-23T08:30:57.342Z",
-      "version": "1.6.1"
     }
   ]
 }

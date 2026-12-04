@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/entity-feedback/plugins/entity-feedback",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T04:24:15.598Z",
-  "version": "0.25.1",
-  "version_count": 36,
+  "updated": "2026-12-03T19:11:36.914Z",
+  "version": "0.26.0",
+  "version_count": 37,
   "versions": [
+    {
+      "date": "2026-12-03T19:11:36.914Z",
+      "version": "0.26.0"
+    },
     {
       "date": "2026-11-25T04:24:15.598Z",
       "version": "0.25.1"
@@ -74,10 +78,6 @@
     {
       "date": "2026-01-28T13:40:40.788Z",
       "version": "0.15.0"
-    },
-    {
-      "date": "2025-12-23T14:48:56.657Z",
-      "version": "0.14.0"
     }
   ]
 }

@@ -1,7 +1,7 @@
 {
   "author": "",
   "created": "2026-09-23T07:26:54.612Z",
-  "deprecated": "",
+  "deprecated": "This package has been archived from the redhat-developer/rhdh-plugins repository (plugin: augment-backend). Reason: No longer maintained.",
   "description": "Backend plugin for Augment - configurable AI assistant with RAG, tool calling, and safety guardrails",
   "homepage": "",
   "keywords": [

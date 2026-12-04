@@ -25,10 +25,18 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/orchestrator/plugins/orchestrator-common",
   "role": "common-library",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-11-17T13:13:13.553Z",
-  "version": "3.13.0",
-  "version_count": 57,
+  "updated": "2026-12-03T15:04:58.422Z",
+  "version": "3.14.0",
+  "version_count": 59,
   "versions": [
+    {
+      "date": "2026-12-03T15:04:58.422Z",
+      "version": "3.14.0"
+    },
+    {
+      "date": "2026-11-25T22:07:37.910Z",
+      "version": "3.11.2"
+    },
     {
       "date": "2026-11-17T13:13:13.553Z",
       "version": "3.13.0"
@@ -80,14 +88,6 @@
     {
       "date": "2026-06-22T08:50:20.030Z",
       "version": "3.4.5"
-    },
-    {
-      "date": "2026-06-18T05:27:14.331Z",
-      "version": "3.7.0"
-    },
-    {
-      "date": "2026-05-05T13:41:01.239Z",
-      "version": "3.6.4"
     }
   ]
 }

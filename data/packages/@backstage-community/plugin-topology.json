@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/topology/plugins/topology",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T10:47:11.365Z",
-  "version": "3.1.1",
-  "version_count": 64,
+  "updated": "2026-12-03T07:00:18.283Z",
+  "version": "3.1.2",
+  "version_count": 65,
   "versions": [
+    {
+      "date": "2026-12-03T07:00:18.283Z",
+      "version": "3.1.2"
+    },
     {
       "date": "2026-11-25T10:47:11.365Z",
       "version": "3.1.1"
@@ -77,10 +81,6 @@
     {
       "date": "2026-07-30T22:27:04.372Z",
       "version": "2.16.0"
-    },
-    {
-      "date": "2026-07-01T13:13:05.049Z",
-      "version": "2.15.0"
     }
   ]
 }

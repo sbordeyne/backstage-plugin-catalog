@@ -1,0 +1,33 @@
+{
+  "author": "",
+  "created": "2026-12-03T09:55:34.982Z",
+  "deprecated": "",
+  "description": "Native Scaffolder field validation and header actions for Portal hosts",
+  "homepage": "https://github.com/ansible/ansible-backstage-plugins#readme",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kgaevski",
+    "omaciel",
+    "rh-abanand"
+  ],
+  "name": "@ansible/portal-scaffolder-module",
+  "plugin_id": "scaffolder",
+  "readme": "# @ansible/portal-scaffolder-module\n\nOptional frontend module for the stock Backstage Scaffolder. It validates field\nnames, rejects duplicate registrations and reserved built-in collisions, and\npreserves the stock Templates/Tasks page, routes, values and validators.\nIt does not add a page or require a different Scaffolder plugin ID.\n\n## Source hosts\n\n```tsx\nimport scaffolderPlugin from '@backstage/plugin-scaffolder/alpha';\nimport portalScaffolderModule from '@ansible/portal-scaffolder-module';\n\nconst features = [scaffolderPlugin, portalScaffolderModule];\n```\n\nThe same module can be created with `createPortalScaffolderModule()` from\n`@ansible/portal-extension-host/alpha`. The existing\n`createPortalScaffolderPlugin()` wrapper remains supported. Choose one approach.\n\n## RHDH native dynamic hosts\n\nBuild the module with the compatible Portal SDK revision and export it:\n\n```bash\nyarn workspace @ansible/portal-scaffolder-module export-dynamic --clean\n```\n\nInstall the resulting `dist-dynamic` artifact alongside Portal Core and the\nhost's stock Scaffolder. Its default export is a frontend module, discovered by\nRHDH 2.1. No extra Templates page or legacy mount-point configuration is needed.\nThe module is ignored if Scaffolder is absent. It is included in the coordinated\nSDK npm preview release as an optional host integration. Contributor plugins\nshould depend on the SDK contracts they use, not on this host module.\n\n## Move registration into the Create header\n\nWith Portal Core, Scaffolder, and Catalog Import installed, add the following\nentries to the host's `app-config.yaml`:\n\n```yaml\napp:\n  routes:\n    bindings:\n      scaffolder.registerComponent: portal.disabledScaffolderRegistration\n  extensions:\n    - plugin-header-action:scaffolder/register-existing-component: true\n```\n\nKeep the **Add template** action above Sync Now if both actions are listed in\n`app.extensions`. The action appears on the Templates list for users with\n`catalog.entity.create` and links to the host's Catalog Import page.\nThe route binding suppresses the stock button below the tabs. Portal Core\nprovides the intentionally unmounted route because the native router in this\nBackstage version falls back to the default target when the binding is `false`.\nRemove both entries together to restore the stock placement.\n\n## Preserve an existing host override\n\nKeep Portal Core installed, and omit this optional module artifact. If it was\npreviously enabled, remove or disable its dynamic-plugin installation entry and\nrestart the host. In a source host, omit the module from `features`. Portal Core\nitself exports no Scaffolder API override, so the host's existing implementation\nremains selected regardless of Portal Core's load order.\n\nDo not disable `api:scaffolder/form-fields` through `app.extensions`: that disables\nthe selected API, rather than restoring a previous implementation. To adopt Portal\nvalidation, first reconcile it with the host's custom behavior and install one\nAPI override owner. Installing competing modules makes selection order-dependent.\nOpting out also opts out of the Portal duplicate/reserved-name checks.\n",
+  "repository": "https://github.com/ansible/ansible-backstage-plugins/tree/HEAD/workspaces/portal-core/plugins/portal-scaffolder-module",
+  "role": "frontend-plugin-module",
+  "scope": "@ansible",
+  "updated": "2026-12-03T09:57:42.615Z",
+  "version": "0.1.0-alpha.2",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-03T09:57:42.615Z",
+      "version": "0.1.0-alpha.2"
+    },
+    {
+      "date": "2026-12-03T09:55:34.982Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

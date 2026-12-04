@@ -23,10 +23,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/bulk-import/plugins/bulk-import",
   "role": "frontend-plugin",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-12-01T14:34:03.163Z",
-  "version": "9.2.3",
-  "version_count": 69,
+  "updated": "2026-12-03T07:03:06.304Z",
+  "version": "9.2.4",
+  "version_count": 70,
   "versions": [
+    {
+      "date": "2026-12-03T07:03:06.304Z",
+      "version": "9.2.4"
+    },
     {
       "date": "2026-12-01T14:34:03.163Z",
       "version": "9.2.3"
@@ -82,10 +86,6 @@
     {
       "date": "2026-07-27T05:44:52.182Z",
       "version": "8.0.0"
-    },
-    {
-      "date": "2026-07-18T13:32:55.736Z",
-      "version": "7.3.7"
     }
   ]
 }
