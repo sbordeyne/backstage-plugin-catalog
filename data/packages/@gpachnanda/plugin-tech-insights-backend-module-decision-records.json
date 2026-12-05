@@ -1,0 +1,46 @@
+{
+  "author": "",
+  "created": "2026-12-04T21:23:45.590Z",
+  "deprecated": "",
+  "description": "Optional Tech Insights module that turns the git activity and quality of each ADR and RFC into facts that checks and scorecards can use",
+  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "keywords": [
+    "adr",
+    "backstage",
+    "backstage-plugin",
+    "decision-records",
+    "rfc",
+    "tech-insights"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "gpachnanda"
+  ],
+  "name": "@gpachnanda/plugin-tech-insights-backend-module-decision-records",
+  "plugin_id": "tech-insights",
+  "readme": "# Tech Insights module for decision records\n\nAdds a Tech Insights fact retriever for ADRs and RFCs. It turns the git activity and quality data that the decision-records catalog module already stores on each entity into facts that Tech Insights checks and scorecards can use. It makes no calls to git.\n\nThis module is optional. The other decision-records packages do not depend on Tech Insights.\n\n## Install\n\n```bash\nyarn --cwd packages/backend add @gpachnanda/plugin-tech-insights-backend-module-decision-records\n```\n\n```ts title=\"packages/backend/src/index.ts\"\nbackend.add(import('@backstage-community/plugin-tech-insights-backend'));\nbackend.add(\n  import('@gpachnanda/plugin-tech-insights-backend-module-decision-records'),\n);\n```\n\nTech Insights runs only the fact retrievers you list, so turn this one on:\n\n```yaml title=\"app-config.yaml\"\ntechInsights:\n  factRetrievers:\n    decisionRecordsFactRetriever:\n      cadence: '*/10 * * * *'\n      lifecycle: { timeToLive: { weeks: 2 } }\n```\n\nThe stale limit is `decisionRecords.metrics.staleProposalDays` (30 days when absent), the same setting the health score uses.\n\n## Facts\n\n| Fact                    | Type    | Meaning                                                         |\n| ----------------------- | ------- | --------------------------------------------------------------- |\n| `statusCategory`        | string  | `open`, `accepted`, `rejected`, `retired` or `superseded`       |\n| `daysSinceLastActivity` | integer | Days since the last commit or pull request activity             |\n| `daysOpen`              | integer | Days an open record has existed                                 |\n| `daysToDecision`        | integer | Days from the first commit to the merge that decided it         |\n| `commitCount`           | integer | Commits that touched the record                                 |\n| `openPullRequests`      | integer | Open pull requests that change the record                       |\n| `reviewComments`        | integer | Review comments across its pull requests                        |\n| `unresolvedThreads`     | integer | Review threads still open                                       |\n| `isStaleOpen`           | boolean | Open, with no activity for longer than the stale limit          |\n| `reviewedBeforeMerge`   | boolean | The latest merged pull request had an approval                  |\n| `reviewNotOverdue`      | boolean | An accepted record is not past its review date                  |\n| `hasOwner`              | boolean | The record names an owner                                       |\n| `hasRequiredLinks`      | boolean | An ADR names what it is a decision for (always true for an RFC) |\n| `completenessPercent`   | integer | How complete the record is against its template, 0 to 100       |\n| `findingCount`          | integer | Findings from the last scan                                     |\n\nA fact is left out when it cannot be known, for example `daysOpen` for a record with no git history.\n\n## Checks\n\nChecks use `json-rules-engine` through the Tech Insights jsonfc module. Limit them to decisions with `filter`:\n\n```yaml title=\"app-config.yaml\"\ntechInsights:\n  factChecker:\n    checks:\n      decisionNotStaleCheck:\n        type: json-rules-engine\n        name: Not a stale proposal\n        description: An open decision has seen activity within the stale limit.\n        factIds: [decisionRecordsFactRetriever]\n        filter: { kind: [adr, rfc] }\n        rule:\n          conditions:\n            all:\n              - { fact: isStaleOpen, operator: equal, value: false }\n```\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
+  "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/tech-insights-backend-module-decision-records",
+  "role": "backend-plugin-module",
+  "scope": "@gpachnanda",
+  "updated": "2026-12-05T00:38:43.399Z",
+  "version": "0.0.2",
+  "version_count": 4,
+  "versions": [
+    {
+      "date": "2026-12-05T00:38:43.399Z",
+      "version": "0.0.2"
+    },
+    {
+      "date": "2026-12-04T23:49:02.675Z",
+      "version": "0.0.1"
+    },
+    {
+      "date": "2026-12-04T21:27:54.363Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-04T21:23:45.590Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

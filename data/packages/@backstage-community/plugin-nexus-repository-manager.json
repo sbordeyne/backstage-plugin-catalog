@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/nexus-repository-manager/plugins/nexus-repository-manager",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-12-03T15:13:10.048Z",
-  "version": "1.29.0",
-  "version_count": 49,
+  "updated": "2026-12-04T23:56:03.287Z",
+  "version": "1.29.1",
+  "version_count": 50,
   "versions": [
+    {
+      "date": "2026-12-04T23:56:03.287Z",
+      "version": "1.29.1"
+    },
     {
       "date": "2026-12-03T15:13:10.048Z",
       "version": "1.29.0"
@@ -77,10 +81,6 @@
     {
       "date": "2026-03-25T10:36:29.859Z",
       "version": "1.23.0"
-    },
-    {
-      "date": "2026-03-10T21:43:21.000Z",
-      "version": "1.22.3"
     }
   ]
 }

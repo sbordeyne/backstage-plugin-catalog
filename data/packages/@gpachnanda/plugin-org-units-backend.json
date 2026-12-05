@@ -1,0 +1,46 @@
+{
+  "author": "",
+  "created": "2026-12-04T21:23:39.643Z",
+  "deprecated": "",
+  "description": "Backend for the org-units plugin: the organisation tree, its REST API and its database",
+  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "keywords": [
+    "adr",
+    "backstage",
+    "backstage-plugin",
+    "decision-records",
+    "org-units",
+    "rfc"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "gpachnanda"
+  ],
+  "name": "@gpachnanda/plugin-org-units-backend",
+  "plugin_id": "org-units",
+  "readme": "# @gpachnanda/plugin-org-units-backend\n\nBackend for the organisation tree: a REST API at `/api/org-units`, its own database, and the `orgUnits.manage` permission.\n\n```ts\nbackend.add(import('@gpachnanda/plugin-org-units-backend'));\n```\n\n```yaml\norgUnits:\n  units:\n    - { id: acme, name: Acme, type: org }\n    - { id: payments, name: Payments, type: team, parent: acme }\n```\n\nUnits in app-config win over units created in the UI. Other plugins read the tree with a service token at `/internal/units`.\n\n## Install\n\n```sh\nyarn --cwd packages/backend add @gpachnanda/plugin-org-units-backend\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
+  "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/org-units-backend",
+  "role": "backend-plugin",
+  "scope": "@gpachnanda",
+  "updated": "2026-12-05T00:36:56.576Z",
+  "version": "0.0.2",
+  "version_count": 4,
+  "versions": [
+    {
+      "date": "2026-12-05T00:36:56.576Z",
+      "version": "0.0.2"
+    },
+    {
+      "date": "2026-12-04T23:51:19.533Z",
+      "version": "0.0.1"
+    },
+    {
+      "date": "2026-12-04T21:24:55.703Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-04T21:23:39.643Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

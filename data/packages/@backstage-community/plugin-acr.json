@@ -20,10 +20,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/acr/plugins/acr",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-12-03T10:53:14.607Z",
-  "version": "1.30.0",
-  "version_count": 43,
+  "updated": "2026-12-04T23:57:31.060Z",
+  "version": "1.30.1",
+  "version_count": 44,
   "versions": [
+    {
+      "date": "2026-12-04T23:57:31.060Z",
+      "version": "1.30.1"
+    },
     {
       "date": "2026-12-03T10:53:14.607Z",
       "version": "1.30.0"
@@ -79,10 +83,6 @@
     {
       "date": "2026-01-30T06:15:30.514Z",
       "version": "1.20.2"
-    },
-    {
-      "date": "2026-01-28T18:45:31.273Z",
-      "version": "1.21.1"
     }
   ]
 }

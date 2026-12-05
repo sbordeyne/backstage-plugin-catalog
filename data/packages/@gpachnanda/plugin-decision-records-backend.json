@@ -1,0 +1,45 @@
+{
+  "author": "",
+  "created": "2026-12-04T21:23:36.981Z",
+  "deprecated": "",
+  "description": "Backend for the decision-records plugin: org units, templates, lifecycles and health and adoption metrics",
+  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "keywords": [
+    "adr",
+    "backstage",
+    "backstage-plugin",
+    "decision-records",
+    "rfc"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "gpachnanda"
+  ],
+  "name": "@gpachnanda/plugin-decision-records-backend",
+  "plugin_id": "decision-records",
+  "readme": "# @gpachnanda/plugin-decision-records-backend\n\nBackend for decision records: health, dashboard and adoption metrics, record bodies read from git, templates, lifecycles, finding texts, repository mapping rules and the authoring API (`POST /records/pr`).\n\n```ts\nbackend.add(import('@gpachnanda/plugin-decision-records-backend'));\n```\n\nConfiguration is under `decisionRecords` (health weights in `metrics.weights`, rules, findings, authoring). The organisation tree is read from the org-units plugin when it is installed, and is empty otherwise (ADR024). `GET /about` says whether figures come from demo data.\n\n## Install\n\n```sh\nyarn --cwd packages/backend add @gpachnanda/plugin-decision-records-backend\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
+  "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/decision-records-backend",
+  "role": "backend-plugin",
+  "scope": "@gpachnanda",
+  "updated": "2026-12-05T00:36:53.857Z",
+  "version": "0.0.2",
+  "version_count": 4,
+  "versions": [
+    {
+      "date": "2026-12-05T00:36:53.857Z",
+      "version": "0.0.2"
+    },
+    {
+      "date": "2026-12-04T23:51:45.641Z",
+      "version": "0.0.1"
+    },
+    {
+      "date": "2026-12-04T21:24:53.066Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-04T21:23:36.981Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

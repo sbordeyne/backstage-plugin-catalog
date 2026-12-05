@@ -1,0 +1,46 @@
+{
+  "author": "",
+  "created": "2026-12-04T21:23:51.277Z",
+  "deprecated": "",
+  "description": "Frontend for the org-units plugin: the organisation tree as a page with its own sidebar entry",
+  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "keywords": [
+    "adr",
+    "backstage",
+    "backstage-plugin",
+    "decision-records",
+    "org-units",
+    "rfc"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "gpachnanda"
+  ],
+  "name": "@gpachnanda/plugin-org-units",
+  "plugin_id": "org-units",
+  "readme": "# @gpachnanda/plugin-org-units\n\nFrontend for the organisation tree: a page at `/organisations` with its own sidebar entry. The tree is shown as a picture and as text. Units from app-config are read-only; people with the `orgUnits.manage` permission can add and delete the others.\n\nInstall with `@gpachnanda/plugin-org-units-backend`. Independent of decision records (ADR024).\n\n## Install\n\n```sh\nyarn --cwd packages/app add @gpachnanda/plugin-org-units\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
+  "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/org-units",
+  "role": "frontend-plugin",
+  "scope": "@gpachnanda",
+  "updated": "2026-12-05T00:37:19.157Z",
+  "version": "0.0.2",
+  "version_count": 4,
+  "versions": [
+    {
+      "date": "2026-12-05T00:37:19.157Z",
+      "version": "0.0.2"
+    },
+    {
+      "date": "2026-12-04T23:48:18.092Z",
+      "version": "0.0.1"
+    },
+    {
+      "date": "2026-12-04T21:25:07.324Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-04T21:23:51.277Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

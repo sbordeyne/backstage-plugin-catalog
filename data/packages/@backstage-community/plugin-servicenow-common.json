@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/servicenow/plugins/servicenow-common",
   "role": "common-library",
   "scope": "@backstage-community",
-  "updated": "2026-11-06T09:50:40.513Z",
-  "version": "1.14.0",
-  "version_count": 16,
+  "updated": "2026-12-04T13:17:18.292Z",
+  "version": "1.17.0",
+  "version_count": 17,
   "versions": [
+    {
+      "date": "2026-12-04T13:17:18.292Z",
+      "version": "1.17.0"
+    },
     {
       "date": "2026-11-06T09:50:40.513Z",
       "version": "1.14.0"
@@ -77,10 +81,6 @@
     {
       "date": "2025-09-09T13:38:54.823Z",
       "version": "1.2.0"
-    },
-    {
-      "date": "2025-08-06T09:09:40.107Z",
-      "version": "1.1.0"
     }
   ]
 }

@@ -15,10 +15,18 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/multi-source-security-viewer/plugins/multi-source-security-viewer-backend",
   "role": "backend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-21T23:44:27.261Z",
-  "version": "1.1.0",
-  "version_count": 12,
+  "updated": "2026-12-04T21:29:49.624Z",
+  "version": "1.2.0",
+  "version_count": 14,
   "versions": [
+    {
+      "date": "2026-12-04T21:29:49.624Z",
+      "version": "1.2.0"
+    },
+    {
+      "date": "2026-12-04T14:27:42.393Z",
+      "version": "1.1.1"
+    },
     {
       "date": "2026-11-21T23:44:27.261Z",
       "version": "1.1.0"

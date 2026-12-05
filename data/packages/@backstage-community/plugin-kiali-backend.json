@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/kiali/plugins/kiali-backend",
   "role": "backend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-11T11:34:25.283Z",
-  "version": "1.30.0",
-  "version_count": 25,
+  "updated": "2026-12-04T08:07:39.526Z",
+  "version": "1.31.0",
+  "version_count": 26,
   "versions": [
+    {
+      "date": "2026-12-04T08:07:39.526Z",
+      "version": "1.31.0"
+    },
     {
       "date": "2026-11-11T11:34:25.283Z",
       "version": "1.30.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-08-07T17:37:15.892Z",
       "version": "1.23.0"
-    },
-    {
-      "date": "2025-07-24T12:50:59.944Z",
-      "version": "1.22.2"
     }
   ]
 }

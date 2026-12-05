@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/servicenow/plugins/servicenow-backend",
   "role": "backend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-06T09:49:34.485Z",
-  "version": "1.15.0",
-  "version_count": 21,
+  "updated": "2026-12-04T13:16:15.484Z",
+  "version": "1.17.0",
+  "version_count": 22,
   "versions": [
+    {
+      "date": "2026-12-04T13:16:15.484Z",
+      "version": "1.17.0"
+    },
     {
       "date": "2026-11-06T09:49:34.485Z",
       "version": "1.15.0"
@@ -77,10 +81,6 @@
     {
       "date": "2026-01-13T21:40:01.521Z",
       "version": "1.6.0"
-    },
-    {
-      "date": "2026-01-07T00:27:48.772Z",
-      "version": "1.5.1"
     }
   ]
 }

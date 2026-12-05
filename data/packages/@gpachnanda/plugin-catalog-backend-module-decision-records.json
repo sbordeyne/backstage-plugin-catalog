@@ -1,0 +1,45 @@
+{
+  "author": "",
+  "created": "2026-12-04T21:23:43.088Z",
+  "deprecated": "",
+  "description": "Catalog module that discovers ADR and RFC records in git repositories and turns them into catalog entities",
+  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "keywords": [
+    "adr",
+    "backstage",
+    "backstage-plugin",
+    "decision-records",
+    "rfc"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "gpachnanda"
+  ],
+  "name": "@gpachnanda/plugin-catalog-backend-module-decision-records",
+  "plugin_id": "catalog",
+  "readme": "# @gpachnanda/plugin-catalog-backend-module-decision-records\n\nCatalog module for the decision-records plugins. It discovers repositories, scans them incrementally\nfor ADR and RFC markdown files, and emits `ADR` / `RFC` catalog entities with relations and org\n`Group` entities. See `docs/spec/03-catalog-module.md` and ADR020.\n\n## Install\n\n```sh\nyarn --cwd packages/backend add @gpachnanda/plugin-catalog-backend-module-decision-records\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
+  "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/catalog-backend-module-decision-records",
+  "role": "backend-plugin-module",
+  "scope": "@gpachnanda",
+  "updated": "2026-12-05T00:37:04.222Z",
+  "version": "0.0.2",
+  "version_count": 4,
+  "versions": [
+    {
+      "date": "2026-12-05T00:37:04.222Z",
+      "version": "0.0.2"
+    },
+    {
+      "date": "2026-12-04T23:47:35.674Z",
+      "version": "0.0.1"
+    },
+    {
+      "date": "2026-12-04T21:24:59.704Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-04T21:23:43.088Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

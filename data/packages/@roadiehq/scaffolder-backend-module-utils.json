@@ -18,10 +18,14 @@
   "repository": "https://github.com/RoadieHQ/roadie-backstage-plugins/tree/HEAD/plugins/scaffolder-actions/scaffolder-backend-module-utils",
   "role": "backend-plugin-module",
   "scope": "@roadiehq",
-  "updated": "2026-09-30T07:41:09.107Z",
-  "version": "4.2.1",
-  "version_count": 83,
+  "updated": "2026-12-04T09:51:46.062Z",
+  "version": "4.3.0",
+  "version_count": 84,
   "versions": [
+    {
+      "date": "2026-12-04T09:51:46.062Z",
+      "version": "4.3.0"
+    },
     {
       "date": "2026-09-30T07:41:09.107Z",
       "version": "4.2.1"
@@ -77,10 +81,6 @@
     {
       "date": "2025-03-07T13:54:08.619Z",
       "version": "3.4.1"
-    },
-    {
-      "date": "2025-02-27T07:59:57.533Z",
-      "version": "3.4.0"
     }
   ]
 }
