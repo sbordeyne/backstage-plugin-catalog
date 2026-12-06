@@ -21,10 +21,14 @@
   "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/catalog-backend-module-decision-records",
   "role": "backend-plugin-module",
   "scope": "@gpachnanda",
-  "updated": "2026-12-05T00:37:04.222Z",
-  "version": "0.0.2",
-  "version_count": 4,
+  "updated": "2026-12-05T09:44:45.394Z",
+  "version": "0.1.0",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2026-12-05T09:44:45.394Z",
+      "version": "0.1.0"
+    },
     {
       "date": "2026-12-05T00:37:04.222Z",
       "version": "0.0.2"

@@ -19,8 +19,12 @@
   "scope": "@ansible",
   "updated": "2026-11-27T12:57:30.516Z",
   "version": "0.1.0-alpha.0",
-  "version_count": 3,
+  "version_count": 4,
   "versions": [
+    {
+      "date": "2026-12-03T12:06:25.926Z",
+      "version": "0.1.0-alpha.2"
+    },
     {
       "date": "2026-11-27T14:46:19.529Z",
       "version": "0.1.0-alpha.1"

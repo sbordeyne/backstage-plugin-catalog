@@ -1,0 +1,37 @@
+{
+  "author": "",
+  "created": "2026-12-05T14:20:29.257Z",
+  "deprecated": "",
+  "description": "Module of the unofficial Backstage Temporal plugin providing a dedicated /temporal-approvals page, approval drawer with browser-side codec decoding, and pending approvals card",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/main/plugins/temporal-module-approvals",
+  "keywords": [
+    "approvals",
+    "backstage",
+    "backstage-plugin",
+    "temporal",
+    "workflow"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-temporal-module-approvals",
+  "plugin_id": "temporal",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/HEAD/plugins/temporal-module-approvals",
+  "role": "frontend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-05T14:23:07.953Z",
+  "version": "0.2.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-05T14:23:07.953Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-05T14:20:29.257Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

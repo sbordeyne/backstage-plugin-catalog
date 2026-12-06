@@ -22,10 +22,14 @@
   "repository": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/HEAD/plugins/temporal-backend-module-zigflow",
   "role": "backend-plugin-module",
   "scope": "@kwkevinchan",
-  "updated": "2026-12-02T13:53:21.971Z",
-  "version": "0.1.0",
-  "version_count": 2,
+  "updated": "2026-12-05T14:21:11.097Z",
+  "version": "0.2.0",
+  "version_count": 3,
   "versions": [
+    {
+      "date": "2026-12-05T14:21:11.097Z",
+      "version": "0.2.0"
+    },
     {
       "date": "2026-12-02T13:53:21.971Z",
       "version": "0.1.0"
