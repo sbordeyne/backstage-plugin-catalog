@@ -1,0 +1,37 @@
+{
+  "author": "",
+  "created": "2026-12-06T20:21:26.749Z",
+  "deprecated": "",
+  "description": "ShellSetu for Backstage: the ShellSetu sessions page, and SSH access tabs on servers and users",
+  "homepage": "https://github.com/cb-sigma/shellsetu/tree/main/contrib/backstage-plugin-shellsetu/shellsetu#readme",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "frontend",
+    "shellsetu",
+    "ssh"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "gotham13"
+  ],
+  "name": "backstage-plugin-shellsetu",
+  "plugin_id": "shellsetu",
+  "readme": "# backstage-plugin-shellsetu\n\nThe Backstage frontend for [ShellSetu](https://github.com/cb-sigma/shellsetu), the self-hosted browser SSH console:\n\n- the page **ShellSetu sessions** (`/shellsetu`), from\n  [`backstage-plugin-shellsetu-backend`](https://github.com/cb-sigma/shellsetu/tree/main/contrib/backstage-plugin-shellsetu/shellsetu-backend#readme): sessions (state, who, kind of\n  client and credential, server and address dialled, start and duration, certificate serial, end reason, traffic) and\n  the certificates the relay issued, paged on the server, filtered by `?serial=` (where the relay's `LOG_SEARCH_URL`\n  can point);\n- with [`backstage-plugin-shellsetu-access-backend`](https://github.com/cb-sigma/shellsetu/tree/main/contrib/backstage-plugin-shellsetu/shellsetu-access-backend#readme), an **SSH\n  access** tab on every `Resource` of type `ssh-server` (who may open it and through which group, its live and past\n  sessions) and an **SSH sessions** tab on every `User`.\n\nCompatibility: Backstage 1.57 or later, **new frontend system** only.\n\n## Install\n\n```bash\nyarn --cwd packages/app add backstage-plugin-shellsetu\n```\n\nWith `app.packages: all` the plugin is discovered; otherwise add it to `createApp({ features: [...] })`.\n\nOptional configuration:\n\n```yaml\nshellsetu:\n  # A \"Logs\" link on each session, to a log search for it. Placeholders: {serial} {host} {user} {session}, and\n  # {from} {to} (the session's start and end in Unix milliseconds, widened by a minute), each URL-encoded.\n  sessionTrailUrl: https://grafana.example.com/d/ssh-session-trail/ssh-session-trail?var-serial={serial}&var-host={host}&from={from}&to={to}\n```\n\n**Without the access backend** the two entity tabs say that the access service is not installed. To remove them,\ndisable their extensions:\n\n```yaml\napp:\n  extensions:\n    - entity-content:shellsetu/ssh-access: false\n    - entity-content:shellsetu/ssh-sessions: false\n```\n\n## Who sees what\n\nThe backends decide, and say so in each answer (`scope: \"own\" | \"all\"`); the pages show a notice when the reader sees\nonly their own sessions. By default that is everyone: reading everyone's is an explicit opt-in in each backend\n(`shellsetu.readAll.users`, `shellsetuAccess.readAll`), plus the permissions `shellsetu.sessions.read` and\n`shellsetu.access.sessions.read` when the permission framework is on. This package exports both permissions, for\npolicies.\n",
+  "repository": "https://github.com/cB-Sigma/shellsetu/tree/HEAD/contrib/backstage-plugin-shellsetu/shellsetu",
+  "role": "frontend-plugin",
+  "scope": "",
+  "updated": "2026-12-06T20:23:33.986Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-06T20:23:33.986Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-06T20:21:26.749Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "author": "",
   "created": "2025-01-13T19:00:55.045Z",
-  "deprecated": "",
+  "deprecated": "This package has been archived from the redhat-developer/rhdh-plugins repository (plugin: global-header). Reason: Merged into @red-hat-developer-hub/backstage-plugin-app-defaults.",
   "description": "",
   "homepage": "",
   "keywords": [

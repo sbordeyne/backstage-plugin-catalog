@@ -1,0 +1,39 @@
+{
+  "author": "",
+  "created": "2026-12-06T20:21:12.293Z",
+  "deprecated": "",
+  "description": "ShellSetu for Backstage: receives the ShellSetu relay's signed session events webhook and keeps them",
+  "homepage": "https://github.com/cb-sigma/shellsetu/tree/main/contrib/backstage-plugin-shellsetu/shellsetu-backend#readme",
+  "keywords": [
+    "audit",
+    "backend",
+    "backstage",
+    "backstage-plugin",
+    "shellsetu",
+    "ssh",
+    "webhook"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "gotham13"
+  ],
+  "name": "backstage-plugin-shellsetu-backend",
+  "plugin_id": "shellsetu",
+  "readme": "# backstage-plugin-shellsetu-backend\n\nReceives the [ShellSetu](https://github.com/cb-sigma/shellsetu) relay's signed session events webhook\n([docs/WEBHOOKS.md](https://github.com/cb-sigma/shellsetu/blob/main/docs/WEBHOOKS.md)) and keeps them, for the\n**ShellSetu sessions** page of [`backstage-plugin-shellsetu`](https://github.com/cb-sigma/shellsetu/tree/main/contrib/backstage-plugin-shellsetu/shellsetu#readme): who opened which\nserver, when, for how long, with which certificate, and how each session ended.\n\nIt needs nothing else from ShellSetu: no access service, no change to the relay.\n\nCompatibility: Backstage 1.57 or later, new backend system.\n\n## Install\n\n```bash\nyarn --cwd packages/backend add backstage-plugin-shellsetu-backend\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import('backstage-plugin-shellsetu-backend'));\n```\n\n```yaml\n# app-config.yaml\nshellsetu:\n  webhookSecret: ${SHELLSETU_WEBHOOK_SECRET} # the relay's EVENTS_WEBHOOK_SECRET, at least 32 characters\n```\n\nOn the relay:\n\n```bash\nEVENTS_WEBHOOK_URL=https://backstage.example.com/api/shellsetu/events\nEVENTS_WEBHOOK_SECRET=<the same secret>   # openssl rand -hex 32\n```\n\nWithout the secret, or with one shorter than 32 characters, the plugin starts, logs an error, and answers every event\n`503` (the relay then drops it with a warning). Surrounding white space is not part of the secret.\n\n## What it checks\n\n`POST /api/shellsetu/events` is open to unauthenticated callers in Backstage's sense; the signature is the\nauthentication, verified exactly as [docs/WEBHOOKS.md](https://github.com/cb-sigma/shellsetu/blob/main/docs/WEBHOOKS.md)\nsays:\n\n- `X-WebSSH-Signature` must be `sha256=` and the HMAC-SHA256 of `X-WebSSH-Timestamp + \".\" + the raw body`, compared in\n  constant time, with a timestamp within five minutes; anything else is `401`. These refusals are logged as a\n  warning at most once a minute, with a count.\n- The event must have `v: 1`, an `id` of 32 hex characters, a `type`, an RFC 3339 `time`, and, for a session event, a\n  `session.id` (a string of at most 64 characters); otherwise `400`. Types it does not know are answered `204` and\n  not kept, as the document asks.\n- The same event again (same `id`, same body) is kept once; the same `id` with another body is `409`.\n\n## Who sees what\n\nThe read routes (`GET /api/shellsetu/sessions`, `GET /api/shellsetu/certificates`, paged with `limit` up to 100 and\n`offset`, filtered with `serial`) need a signed-in **user**: no credentials is `401`, a service token `403`.\n\n> **By default everyone sees only their own records** (sessions and certificates whose `user` is the e-mail address\n> of their catalog User). Reading everyone's needs an explicit opt-in that an allow-all permission policy (the one\n> `@backstage/create-app` installs) cannot grant:\n>\n> ```yaml\n> shellsetu:\n>   readAll:\n>     users: [user:default/grace, user:default/katherine] # \"grace\" is read as user:default/grace\n> ```\n>\n> **Only users, no groups.** This plugin has no trust settings that could decide a group membership, and the sign-in\n> token's ownership references include groups a user merely claims in their own catalog record; `readAll.groups` is\n> therefore ignored with a startup warning, as is an entry that is not a user reference. With the permission framework\n> on (`permission.enabled: true`) a listed user must **also** be allowed `shellsetu.sessions.read` (exported as\n> `sessionsReadPermission`), for fine-grained policies; with it off, `readAll` alone decides.\n\nEach answer carries `scope: \"all\" | \"own\"`, which the frontend shows.\n\n## Data and caveats\n\n- Two tables in the plugin's database (`shellsetu_events`, `shellsetu_sessions`), created by knex migrations\n  (`migrations/`, skipped when `backend.database.migrations.skip` applies to this plugin).\n- **Retention**: nothing is deleted. Events name people and where they connected from: they are personal data\n  (docs/WEBHOOKS.md, \"Privacy\"). Add a retention job that fits your rules.\n- **Refused attempts are not in the webhook**: the relay sends no event for them. They are in the relay's own log\n  ([docs/LOGS.md](https://github.com/cb-sigma/shellsetu/blob/main/docs/LOGS.md), `relay refused`, `mesh refused`).\n- `certificate.verified: false` means unknown (another relay instance, a restart, a person's own key), not forged.\n\n## Development\n\n`yarn backstage-cli package test` runs the signature, event, store and router tests; the database tests run on SQLite,\nand on Postgres 17 too when `BACKSTAGE_TEST_DATABASE_POSTGRES17_CONNECTION_STRING` is set.\n",
+  "repository": "https://github.com/cB-Sigma/shellsetu/tree/HEAD/contrib/backstage-plugin-shellsetu/shellsetu-backend",
+  "role": "backend-plugin",
+  "scope": "",
+  "updated": "2026-12-06T20:23:49.247Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-06T20:23:49.247Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-06T20:21:12.293Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}
