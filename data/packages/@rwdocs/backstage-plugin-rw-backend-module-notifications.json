@@ -15,10 +15,14 @@
   "repository": "https://github.com/rwdocs/backstage-plugins/tree/HEAD/plugins/rw-backend-module-notifications",
   "role": "backend-plugin-module",
   "scope": "@rwdocs",
-  "updated": "2026-11-07T06:21:58.826Z",
-  "version": "0.2.0",
-  "version_count": 13,
+  "updated": "2026-12-07T11:37:03.774Z",
+  "version": "0.2.1",
+  "version_count": 14,
   "versions": [
+    {
+      "date": "2026-12-07T11:37:03.774Z",
+      "version": "0.2.1"
+    },
     {
       "date": "2026-11-07T06:21:58.826Z",
       "version": "0.2.0"

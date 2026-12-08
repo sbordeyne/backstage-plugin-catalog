@@ -1,0 +1,51 @@
+{
+  "author": "Amazon Web Services",
+  "created": "2026-12-07T21:45:30.533Z",
+  "deprecated": "",
+  "description": "Backend package for the GenAI AWS plugins for Backstage",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugins-aws-genai-backend",
+  "plugin_id": "aws-genai",
+  "readme": "",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/aws/plugins/aws-genai-backend",
+  "role": "backend-plugin",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-08T05:28:12.887Z",
+  "version": "0.10.0",
+  "version_count": 7,
+  "versions": [
+    {
+      "date": "2026-12-08T05:28:12.887Z",
+      "version": "0.10.0"
+    },
+    {
+      "date": "2026-12-08T05:03:50.690Z",
+      "version": "0.9.0"
+    },
+    {
+      "date": "2026-12-08T04:46:20.240Z",
+      "version": "0.8.0"
+    },
+    {
+      "date": "2026-12-08T04:09:48.251Z",
+      "version": "0.7.0"
+    },
+    {
+      "date": "2026-12-07T23:04:55.866Z",
+      "version": "0.6.0"
+    },
+    {
+      "date": "2026-12-07T21:46:47.047Z",
+      "version": "0.5.0"
+    },
+    {
+      "date": "2026-12-07T21:45:30.533Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

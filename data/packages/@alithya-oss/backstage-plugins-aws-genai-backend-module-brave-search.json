@@ -1,0 +1,31 @@
+{
+  "author": "",
+  "created": "2026-12-08T04:33:10.692Z",
+  "deprecated": "",
+  "description": "Brave web search action for the GenAI AWS plugins for Backstage",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins#readme",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugins-aws-genai-backend-module-brave-search",
+  "plugin_id": "aws-genai",
+  "readme": "# GenAI Brave Search module\n\nBackend module for `@alithya-oss/backstage-plugins-aws-genai-backend` that registers a `brave-web-search` action in the Backstage actions registry (ID `aws-genai:brave-web-search`).\n\n## Setup\n\n```ts\nbackend.add(\n  import(\n    '@alithya-oss/backstage-plugins-aws-genai-backend-module-brave-search'\n  ),\n);\n```\n\n```yaml\ngenai:\n  braveSearch:\n    apiKey: ${BRAVE_API_KEY}\n    # maxResults: 5\n  agents:\n    general:\n      tools:\n        include:\n          - 'aws-genai:brave-web-search'\n```\n\nActions of the `aws-genai` plugin are withheld from agents unless `tools.include` names them, so the agent must opt in. If `apiKey` is not set, the action is not registered.\n\nSearch results are third-party content. The action description tells the model to treat them as untrusted.\n",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/aws/plugins/aws-genai-backend-module-brave-search",
+  "role": "backend-plugin-module",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-08T04:40:20.797Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-08T04:40:20.797Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-08T04:33:10.692Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

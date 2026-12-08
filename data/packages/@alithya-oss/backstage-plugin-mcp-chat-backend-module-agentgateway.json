@@ -1,0 +1,39 @@
+{
+  "author": "",
+  "created": "2026-12-07T21:47:31.186Z",
+  "deprecated": "",
+  "description": "This module provides an [Agent Gateway](https://github.com/agentgateway/agentgateway) LLM provider for the `@alithya-oss/backstage-plugin-mcp-chat-backend` plugin.",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins/tree/main/workspaces/mcp-chat/plugins/mcp-chat-backend-module-agentgateway",
+  "keywords": [
+    "agentgateway",
+    "backstage",
+    "backstage-backend-module",
+    "backstage-plugin",
+    "llm",
+    "mcp",
+    "mcp-chat"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugin-mcp-chat-backend-module-agentgateway",
+  "plugin_id": "mcp-chat",
+  "readme": "# MCP Chat Backend Module - Agent Gateway\n\nThis module provides an [Agent Gateway](https://github.com/agentgateway/agentgateway) LLM provider for the `@alithya-oss/backstage-plugin-mcp-chat-backend` plugin.\n\nAgent Gateway is an open-source gateway that provides a unified OpenAI-compatible API in front of multiple LLM providers and MCP servers.\n\n## Installation\n\n```bash\n# From your Backstage root directory\nyarn --cwd packages/backend add @alithya-oss/backstage-plugin-mcp-chat-backend-module-agentgateway\n```\n\n### Add to your backend\n\n```ts\n// In packages/backend/src/index.ts\nconst backend = createBackend();\n// ... other plugins\nbackend.add(import('@alithya-oss/backstage-plugin-mcp-chat-backend'));\nbackend.add(\n  import('@alithya-oss/backstage-plugin-mcp-chat-backend-module-agentgateway'),\n);\n```\n\n## Configuration\n\nAdd the following to your `app-config.yaml`:\n\n```yaml\nmcpChat:\n  providers:\n    - id: agentgateway\n      baseUrl: 'http://localhost:4000/v1' # Agent Gateway endpoint\n      token: ${AGENT_GATEWAY_API_KEY} # Optional: API key if authentication is enabled\n      model: gpt-4o-mini # Model name as configured in Agent Gateway\n```\n\n### Environment Variables\n\n```bash\n# Optional: Only required if Agent Gateway has authentication enabled\nexport AGENT_GATEWAY_API_KEY=\"your-api-key\"\n```\n\n## How It Works\n\nAgent Gateway exposes an OpenAI-compatible API (`/v1/chat/completions`, `/v1/models`), so this module uses the same request/response format as the OpenAI provider while allowing independent configuration under the `agentgateway` provider id.\n",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/mcp-chat/plugins/mcp-chat-backend-module-agentgateway",
+  "role": "backend-plugin-module",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-07T21:49:38.577Z",
+  "version": "0.2.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-07T21:49:38.577Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-07T21:47:31.186Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

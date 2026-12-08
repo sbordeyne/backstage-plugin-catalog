@@ -12,13 +12,17 @@
   "name": "@alithya-oss/backstage-plugin-catalog-backend-module-aws-apps-entities-processor",
   "plugin_id": "catalog",
   "readme": "",
-  "repository": "https://github.com/awslabs/app-development-for-backstage-io-on-aws/tree/HEAD/backstage-plugins/plugins/catalog-backend-module-aws-apps-entities-processor",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/aws/plugins/catalog-backend-module-aws-apps-entities-processor",
   "role": "backend-plugin-module",
   "scope": "@alithya-oss",
-  "updated": "2025-05-21T04:17:14.076Z",
-  "version": "0.3.12",
-  "version_count": 3,
+  "updated": "2026-12-07T20:48:14.238Z",
+  "version": "0.4.2",
+  "version_count": 4,
   "versions": [
+    {
+      "date": "2026-12-07T20:48:14.238Z",
+      "version": "0.4.2"
+    },
     {
       "date": "2025-05-21T04:17:14.076Z",
       "version": "0.3.12"

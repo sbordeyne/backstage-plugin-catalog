@@ -1,0 +1,39 @@
+{
+  "author": "",
+  "created": "2026-12-07T21:48:12.030Z",
+  "deprecated": "",
+  "description": "The openai backend module for the mcp-chat plugin.",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins/tree/main/workspaces/mcp-chat/plugins/mcp-chat-backend-module-openai",
+  "keywords": [
+    "backstage",
+    "backstage-backend-module",
+    "backstage-plugin",
+    "llm",
+    "mcp",
+    "mcp-chat",
+    "openai"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugin-mcp-chat-backend-module-openai",
+  "plugin_id": "mcp-chat",
+  "readme": "# @alithya-oss/backstage-plugin-mcp-chat-backend-module-openai\n\nThe openai backend module for the mcp-chat plugin.\n\n_This plugin was created through the Backstage CLI_\n\n## Chat Completions API\n\n`openai` backend module uses the standard Chat Completions API (`/v1/chat/completions`).\nThe classic request/response flow where MCP tool calls are handled by the Backstage backend (it receives tool call requests, executes them locally, sends results back).\n",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/mcp-chat/plugins/mcp-chat-backend-module-openai",
+  "role": "backend-plugin-module",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-07T21:49:49.194Z",
+  "version": "0.2.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-07T21:49:49.194Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-07T21:48:12.030Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

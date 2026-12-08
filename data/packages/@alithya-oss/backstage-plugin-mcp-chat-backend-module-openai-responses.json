@@ -1,0 +1,40 @@
+{
+  "author": "",
+  "created": "2026-12-07T21:48:17.441Z",
+  "deprecated": "",
+  "description": "The openai-responses backend module for the mcp-chat plugin.",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins/tree/main/workspaces/mcp-chat/plugins/mcp-chat-backend-module-openai-responses",
+  "keywords": [
+    "backstage",
+    "backstage-backend-module",
+    "backstage-plugin",
+    "llm",
+    "mcp",
+    "mcp-chat",
+    "openai",
+    "openai-responses"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugin-mcp-chat-backend-module-openai-responses",
+  "plugin_id": "mcp-chat",
+  "readme": "# @alithya-oss/backstage-plugin-mcp-chat-backend-module-openai-responses\n\nThe openai-responses backend module for the mcp-chat plugin.\n\n_This plugin was created through the Backstage CLI_\n\n## Reponses API\n\n`openai-responses` backend module uses the newer Responses API (`/v1/responses`) which supports native MCP.\nOpenAI's servers connect directly to MCP servers and execute tool calls themselves\n",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/mcp-chat/plugins/mcp-chat-backend-module-openai-responses",
+  "role": "backend-plugin-module",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-07T21:52:27.080Z",
+  "version": "0.2.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-07T21:52:27.080Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-07T21:48:17.441Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

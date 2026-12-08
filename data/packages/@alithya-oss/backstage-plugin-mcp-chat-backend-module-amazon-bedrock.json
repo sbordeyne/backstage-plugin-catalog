@@ -1,0 +1,41 @@
+{
+  "author": "",
+  "created": "2026-12-07T21:47:37.083Z",
+  "deprecated": "",
+  "description": "This plugin is a submodule for the `@alithya-oss/backstage-plugin-mcp-chat-backend` module, which provides the chat interface with Amazon Bedrock.",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins/tree/main/workspaces/mcp-chat/plugins/mcp-chat-backend-module-amazon-bedrock",
+  "keywords": [
+    "amazon-bedrock",
+    "aws",
+    "backstage",
+    "backstage-backend-module",
+    "backstage-plugin",
+    "bedrock",
+    "llm",
+    "mcp",
+    "mcp-chat"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugin-mcp-chat-backend-module-amazon-bedrock",
+  "plugin_id": "mcp-chat",
+  "readme": "# @alithya-oss/backstage-plugin-mcp-chat-backend-module-amazon-bedrock\n\nThis plugin is a submodule for the `@alithya-oss/backstage-plugin-mcp-chat-backend` module, which provides the chat interface with Amazon Bedrock.\n\n## Configuration\n\nTwo configuration sections requires the following configuraiton sections:\n\n1. [AWS integration](#aws-integration) section to manage AWS credentials\n2. [Amazon Bedrock integration](#amazon-bedrock-integration) to manage the model configuration\n\n### AWS Integration\n\nThe module depends on the [@backstage/integration-aws-node](https://backstage.io/api/next/modules/_backstage_integration-aws-node.html) package to fetch AWS account credentials for the AWS SDK client included in this submodule. IAM user credentail, IAM roles, AWS CLI profile name and [IRSA](#iam-role-for-service-account) is supported.\n\n```yaml\naws:\n  mainAccount:\n    accessKeyId: ${MY_ACCESS_KEY_ID}\n    secretAccessKey: ${MY_SECRET_ACCESS_KEY}\n  accounts:\n    - accountId: '111111111111'\n      roleName: 'my-iam-role-name'\n      externalId: 'my-external-id'\n    - accountId: '222222222222'\n      partition: 'aws-other'\n      roleName: 'my-iam-role-name'\n      region: 'not-us-east-1'\n      accessKeyId: ${MY_ACCESS_KEY_ID_FOR_ANOTHER_PARTITION}\n      secretAccessKey: ${MY_SECRET_ACCESS_KEY_FOR_ANOTHER_PARTITION}\n    - accountId: '333333333333'\n      accessKeyId: ${MY_OTHER_ACCESS_KEY_ID}\n      secretAccessKey: ${MY_OTHER_SECRET_ACCESS_KEY}\n    - accountId: '444444444444'\n      profile: my-profile-name\n    - accountId: '555555555555'\n  accountDefaults:\n    roleName: 'my-backstage-role'\n    externalId: 'my-id'\n```\n\n#### IAM Role for Service Account\n\nWhen Backstage is deployed in a Amazon EKS cluster, [IRSA](https://docs.aws.amazon.com/eks/latest/userguide/iam-roles-for-service-accounts.html) is typically enabled to support the injection of AWS credential at pod startup. In this specific case the app-config should only contain the account id where bedrock will be accessed\n\n```yaml\naws:\n  accounts:\n    - accountId: '123456789012'\n```\n\n### Amazon Bedrock integration\n\nThe ID of the model have to be `amazon-bedrock` and expects a model ID or an inference profile ID.\nIf not interrested by Amazon Bedrock in `us-east-1`, you should **always configure the region** as the model ID can varies depending on target AWS region.\n\n```yaml\nmcpChat:\n  providers:\n    - id: amazon-bedrock\n      model: ca.amazon.nova-lite-v1:0\n      auth:\n        region: ca-central-1\n```\n",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/mcp-chat/plugins/mcp-chat-backend-module-amazon-bedrock",
+  "role": "backend-plugin-module",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-07T21:48:53.715Z",
+  "version": "0.2.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-07T21:48:53.715Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-07T21:47:37.083Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

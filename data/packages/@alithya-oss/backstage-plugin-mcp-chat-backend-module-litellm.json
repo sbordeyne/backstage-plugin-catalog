@@ -1,0 +1,39 @@
+{
+  "author": "",
+  "created": "2026-12-07T21:48:00.365Z",
+  "deprecated": "",
+  "description": "The litellm backend module for the mcp-chat plugin.",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins/tree/main/workspaces/mcp-chat/plugins/mcp-chat-backend-module-litellm",
+  "keywords": [
+    "backstage",
+    "backstage-backend-module",
+    "backstage-plugin",
+    "litellm",
+    "llm",
+    "mcp",
+    "mcp-chat"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugin-mcp-chat-backend-module-litellm",
+  "plugin_id": "mcp-chat",
+  "readme": "# @alithya-oss/backstage-plugin-mcp-chat-backend-module-litellm\n\nThe litellm backend module for the mcp-chat plugin.\n\n_This plugin was created through the Backstage CLI_\n",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/mcp-chat/plugins/mcp-chat-backend-module-litellm",
+  "role": "backend-plugin-module",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-07T21:50:37.756Z",
+  "version": "0.2.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-07T21:50:37.756Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-07T21:48:00.365Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

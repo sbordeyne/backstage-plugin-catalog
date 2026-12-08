@@ -24,10 +24,14 @@
   "repository": "https://github.com/rios0rios0/backstage-plugin-code-health/tree/HEAD/plugins/code-health",
   "role": "frontend-plugin",
   "scope": "@rios0rios0",
-  "updated": "2026-11-16T21:43:06.748Z",
-  "version": "6.1.0",
-  "version_count": 16,
+  "updated": "2026-12-07T20:34:55.781Z",
+  "version": "7.0.0",
+  "version_count": 17,
   "versions": [
+    {
+      "date": "2026-12-07T20:34:55.781Z",
+      "version": "7.0.0"
+    },
     {
       "date": "2026-11-16T21:43:06.748Z",
       "version": "6.1.0"
@@ -83,10 +87,6 @@
     {
       "date": "2026-08-10T22:04:24.449Z",
       "version": "2.0.0"
-    },
-    {
-      "date": "2026-07-29T18:46:45.556Z",
-      "version": "1.0.1"
     }
   ]
 }

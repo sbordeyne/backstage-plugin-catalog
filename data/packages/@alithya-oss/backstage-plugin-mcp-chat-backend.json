@@ -1,0 +1,50 @@
+{
+  "author": "Avik Kundu",
+  "created": "2026-12-07T21:47:24.700Z",
+  "deprecated": "",
+  "description": "",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins/tree/main/workspaces/mcp-chat/plugins/mcp-chat-backend",
+  "keywords": [
+    "ai",
+    "backstage",
+    "backstage-backend-plugin",
+    "backstage-plugin",
+    "chat",
+    "claude",
+    "gemini",
+    "litellm",
+    "llm",
+    "llm-integration",
+    "mcp",
+    "model-context-protocol",
+    "ollama",
+    "openai"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugin-mcp-chat-backend",
+  "plugin_id": "mcp-chat-backend",
+  "readme": "",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/mcp-chat/plugins/mcp-chat-backend",
+  "role": "backend-plugin",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-07T22:08:50.723Z",
+  "version": "2.1.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-07T22:08:50.723Z",
+      "version": "2.1.0"
+    },
+    {
+      "date": "2026-12-07T21:48:41.303Z",
+      "version": "2.0.0"
+    },
+    {
+      "date": "2026-12-07T21:47:24.700Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "author": "",
+  "created": "2026-12-07T21:47:42.831Z",
+  "deprecated": "",
+  "description": "The anthropic backend module for the mcp-chat plugin.",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins/tree/main/workspaces/mcp-chat/plugins/mcp-chat-backend-module-anthropic",
+  "keywords": [
+    "anthropic",
+    "backstage",
+    "backstage-backend-module",
+    "backstage-plugin",
+    "claude",
+    "llm",
+    "mcp",
+    "mcp-chat"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugin-mcp-chat-backend-module-anthropic",
+  "plugin_id": "mcp-chat",
+  "readme": "# @alithya-oss/backstage-plugin-mcp-chat-backend-module-anthropic\n\nThe anthropic backend module for the mcp-chat plugin.\n\n_This plugin was created through the Backstage CLI_\n",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/mcp-chat/plugins/mcp-chat-backend-module-anthropic",
+  "role": "backend-plugin-module",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-07T21:49:50.362Z",
+  "version": "0.2.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-07T21:49:50.362Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-07T21:47:42.831Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

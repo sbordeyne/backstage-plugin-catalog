@@ -24,10 +24,14 @@
   "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/changelog/plugins/changelog-backend",
   "role": "backend-plugin",
   "scope": "@alithya-oss",
-  "updated": "2025-05-21T04:14:53.901Z",
-  "version": "1.0.3",
-  "version_count": 4,
+  "updated": "2026-12-07T20:48:03.985Z",
+  "version": "1.0.5",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2026-12-07T20:48:03.985Z",
+      "version": "1.0.5"
+    },
     {
       "date": "2025-05-21T04:14:53.901Z",
       "version": "1.0.3"

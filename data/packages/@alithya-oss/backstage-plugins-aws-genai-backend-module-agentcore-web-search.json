@@ -1,0 +1,31 @@
+{
+  "author": "",
+  "created": "2026-12-08T04:33:04.302Z",
+  "deprecated": "",
+  "description": "Amazon Bedrock AgentCore web search action for the GenAI AWS plugins for Backstage",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins#readme",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugins-aws-genai-backend-module-agentcore-web-search",
+  "plugin_id": "aws-genai",
+  "readme": "# GenAI AgentCore Web Search module\n\nBackend module for `@alithya-oss/backstage-plugins-aws-genai-backend` that registers an `agentcore-web-search` action in the Backstage actions registry (ID `aws-genai:agentcore-web-search`). It calls the [Amazon Bedrock AgentCore Web Search API](https://aws.amazon.com/blogs/machine-learning/introducing-the-web-search-api-on-amazon-bedrock-agentcore/) (`InvokeWebSearch`). Requests are signed with credentials resolved by `@backstage/integration-aws-node` from the `aws` config section (`aws.mainAccount`, or `aws.accounts` selected with `accountId`), so there is no API key.\n\n## Setup\n\n```ts\nbackend.add(\n  import(\n    '@alithya-oss/backstage-plugins-aws-genai-backend-module-agentcore-web-search'\n  ),\n);\n```\n\n```yaml\ngenai:\n  agentcoreWebSearch:\n    region: us-west-2 # must be a Region where the Web Search API is available\n    # accountId: '123456789012' # an entry of aws.accounts, defaults to aws.mainAccount\n    # maxResults: 5\n    # includeDomains: [aws.amazon.com]\n    # excludeDomains: []\n  agents:\n    general:\n      tools:\n        include:\n          - 'aws-genai:agentcore-web-search'\n```\n\nThe credentials need this IAM permission:\n\n```json\n{\n  \"Effect\": \"Allow\",\n  \"Action\": \"bedrock-agentcore:InvokeWebSearch\",\n  \"Resource\": \"arn:aws:bedrock-agentcore:<region>:aws:tool/web-search.v1\"\n}\n```\n\nThe API is available in us-east-1, us-east-2, us-west-2, eu-west-1, ap-northeast-1 and ap-southeast-2, and is billed per query. The `region` is independent of the Region of your other AWS resources.\n\nDomain filters come from config so the model cannot change them. Actions of the `aws-genai` plugin are withheld from agents unless `tools.include` names them. If `region` is not set, the action is not registered. Search results are third-party content, and the action description tells the model to treat them as untrusted.\n",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/aws/plugins/aws-genai-backend-module-agentcore-web-search",
+  "role": "backend-plugin-module",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-08T04:35:41.522Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-08T04:35:41.522Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-08T04:33:04.302Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

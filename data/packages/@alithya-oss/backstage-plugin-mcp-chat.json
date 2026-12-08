@@ -1,0 +1,40 @@
+{
+  "author": "Avik Kundu",
+  "created": "2026-12-07T21:47:18.842Z",
+  "deprecated": "",
+  "description": "A Backstage plugin that provides a chat interface for interacting with the MCP Servers.",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins/tree/main/workspaces/mcp-chat/plugins/mcp-chat",
+  "keywords": [
+    "backstage-plugin",
+    "chat-interface",
+    "mcp",
+    "model-context-protocol"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugin-mcp-chat",
+  "plugin_id": "mcp-chat",
+  "readme": "",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/mcp-chat/plugins/mcp-chat",
+  "role": "frontend-plugin",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-07T22:08:42.867Z",
+  "version": "0.10.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-07T22:08:42.867Z",
+      "version": "0.10.0"
+    },
+    {
+      "date": "2026-12-07T21:48:35.753Z",
+      "version": "0.9.0"
+    },
+    {
+      "date": "2026-12-07T21:47:18.842Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "author": "",
+  "created": "2026-12-07T21:48:06.261Z",
+  "deprecated": "",
+  "description": "The ollama backend module for the mcp-chat plugin.",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins/tree/main/workspaces/mcp-chat/plugins/mcp-chat-backend-module-ollama",
+  "keywords": [
+    "backstage",
+    "backstage-backend-module",
+    "backstage-plugin",
+    "llm",
+    "mcp",
+    "mcp-chat",
+    "ollama"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugin-mcp-chat-backend-module-ollama",
+  "plugin_id": "mcp-chat",
+  "readme": "# @alithya-oss/backstage-plugin-mcp-chat-backend-module-ollama\n\nThe ollama backend module for the mcp-chat plugin.\n\n_This plugin was created through the Backstage CLI_\n",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/mcp-chat/plugins/mcp-chat-backend-module-ollama",
+  "role": "backend-plugin-module",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-07T21:50:13.348Z",
+  "version": "0.2.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-07T21:50:13.348Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-07T21:48:06.261Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}
