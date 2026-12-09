@@ -22,10 +22,14 @@
   "repository": "https://github.com/RoadieHQ/roadie-backstage-plugins/tree/HEAD/plugins/frontend/backstage-plugin-argo-cd",
   "role": "frontend-plugin",
   "scope": "@roadiehq",
-  "updated": "2026-12-04T09:50:48.479Z",
-  "version": "2.13.2",
-  "version_count": 134,
+  "updated": "2026-12-08T09:14:13.582Z",
+  "version": "2.14.0",
+  "version_count": 135,
   "versions": [
+    {
+      "date": "2026-12-08T09:14:13.582Z",
+      "version": "2.14.0"
+    },
     {
       "date": "2026-12-04T09:50:48.479Z",
       "version": "2.13.2"
@@ -81,10 +85,6 @@
     {
       "date": "2025-03-07T13:53:58.680Z",
       "version": "2.8.7"
-    },
-    {
-      "date": "2024-12-23T08:46:35.219Z",
-      "version": "2.8.6"
     }
   ]
 }

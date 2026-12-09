@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/ocm/plugins/ocm-common",
   "role": "common-library",
   "scope": "@backstage-community",
-  "updated": "2026-11-21T23:54:58.301Z",
-  "version": "5.22.1",
-  "version_count": 30,
+  "updated": "2026-12-08T23:49:29.674Z",
+  "version": "5.23.0",
+  "version_count": 31,
   "versions": [
+    {
+      "date": "2026-12-08T23:49:29.674Z",
+      "version": "5.23.0"
+    },
     {
       "date": "2026-11-21T23:54:58.301Z",
       "version": "5.22.1"
@@ -77,10 +81,6 @@
     {
       "date": "2026-01-27T13:03:05.512Z",
       "version": "3.16.0"
-    },
-    {
-      "date": "2025-12-19T13:18:59.187Z",
-      "version": "3.15.0"
     }
   ]
 }

@@ -22,10 +22,14 @@
   "repository": "https://github.com/RoadieHQ/roadie-backstage-plugins/tree/HEAD/plugins/frontend/backstage-plugin-iframe",
   "role": "frontend-plugin",
   "scope": "@roadiehq",
-  "updated": "2026-09-29T13:25:37.895Z",
-  "version": "1.8.0",
-  "version_count": 43,
+  "updated": "2026-12-08T09:14:26.696Z",
+  "version": "1.9.0",
+  "version_count": 44,
   "versions": [
+    {
+      "date": "2026-12-08T09:14:26.696Z",
+      "version": "1.9.0"
+    },
     {
       "date": "2026-09-29T13:25:37.895Z",
       "version": "1.8.0"
@@ -81,10 +85,6 @@
     {
       "date": "2024-02-27T12:27:14.959Z",
       "version": "1.3.14"
-    },
-    {
-      "date": "2023-12-01T07:43:35.617Z",
-      "version": "1.3.11"
     }
   ]
 }

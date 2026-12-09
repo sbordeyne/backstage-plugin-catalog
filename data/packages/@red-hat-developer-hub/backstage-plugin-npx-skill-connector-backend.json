@@ -20,10 +20,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/ai-integrations/plugins/npx-skill-connector-backend",
   "role": "backend-plugin",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-11-20T17:21:23.323Z",
-  "version": "0.5.0",
-  "version_count": 6,
+  "updated": "2026-12-08T16:34:37.534Z",
+  "version": "0.5.1",
+  "version_count": 7,
   "versions": [
+    {
+      "date": "2026-12-08T16:34:37.534Z",
+      "version": "0.5.1"
+    },
     {
       "date": "2026-11-20T17:21:23.323Z",
       "version": "0.5.0"

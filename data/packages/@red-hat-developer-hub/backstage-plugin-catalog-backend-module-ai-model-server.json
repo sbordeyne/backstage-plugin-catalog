@@ -20,10 +20,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/ai-integrations/plugins/catalog-backend-module-ai-model-server",
   "role": "backend-plugin-module",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-10-26T14:11:29.388Z",
-  "version": "0.4.0",
-  "version_count": 4,
+  "updated": "2026-12-08T16:36:03.179Z",
+  "version": "0.4.1",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2026-12-08T16:36:03.179Z",
+      "version": "0.4.1"
+    },
     {
       "date": "2026-10-26T14:11:29.388Z",
       "version": "0.4.0"

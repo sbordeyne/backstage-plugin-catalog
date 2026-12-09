@@ -1,7 +1,7 @@
 {
   "author": "",
   "created": "2026-09-23T07:26:51.112Z",
-  "deprecated": "",
+  "deprecated": "This package has been archived from the redhat-developer/rhdh-plugins repository (plugin: augment). Reason: No longer maintained.",
   "description": "Frontend plugin for Augment - AI assistant with RAG, tool calling, and safety guardrails",
   "homepage": "",
   "keywords": [

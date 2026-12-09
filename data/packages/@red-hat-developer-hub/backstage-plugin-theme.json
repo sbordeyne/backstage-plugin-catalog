@@ -1,7 +1,7 @@
 {
   "author": "Red Hat",
   "created": "2024-12-03T23:49:35.969Z",
-  "deprecated": "",
+  "deprecated": "This package has been archived from the redhat-developer/rhdh-plugins repository (plugin: theme). Reason: Merged into @red-hat-developer-hub/backstage-plugin-app-defaults.",
   "description": "Red Hat Developer Hub Theme",
   "homepage": "https://red.ht/rhdh",
   "keywords": [

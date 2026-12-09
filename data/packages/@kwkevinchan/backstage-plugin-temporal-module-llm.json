@@ -22,10 +22,14 @@
   "repository": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/HEAD/plugins/temporal-module-llm",
   "role": "frontend-plugin-module",
   "scope": "@kwkevinchan",
-  "updated": "2026-12-05T14:22:13.970Z",
-  "version": "0.2.0",
-  "version_count": 3,
+  "updated": "2026-12-08T17:13:12.997Z",
+  "version": "0.2.1",
+  "version_count": 4,
   "versions": [
+    {
+      "date": "2026-12-08T17:13:12.997Z",
+      "version": "0.2.1"
+    },
     {
       "date": "2026-12-05T14:22:13.970Z",
       "version": "0.2.0"

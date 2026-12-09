@@ -15,10 +15,14 @@
   "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/aws/plugins/aws-genai",
   "role": "frontend-plugin",
   "scope": "@alithya-oss",
-  "updated": "2026-12-08T05:27:33.968Z",
-  "version": "0.9.0",
-  "version_count": 9,
+  "updated": "2026-12-08T20:03:48.119Z",
+  "version": "0.9.1",
+  "version_count": 10,
   "versions": [
+    {
+      "date": "2026-12-08T20:03:48.119Z",
+      "version": "0.9.1"
+    },
     {
       "date": "2026-12-08T05:27:33.968Z",
       "version": "0.9.0"
