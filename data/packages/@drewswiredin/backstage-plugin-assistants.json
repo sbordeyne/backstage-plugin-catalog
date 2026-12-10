@@ -2,7 +2,7 @@
   "author": "drewswiredin",
   "created": "2026-06-04T06:35:18.262Z",
   "deprecated": "",
-  "description": "Chat assistants for Backstage that answer from your catalog and TechDocs, and run Backstage actions and MCP tools as the signed-in user.",
+  "description": "Frontend plugin for AI Assistants for Backstage: chat page, collapsible side panel, homepage composer, and in-app assistant editor.",
   "homepage": "https://github.com/drewswiredin/backstage-assistants#readme",
   "keywords": [
     "ai",
@@ -19,14 +19,18 @@
   ],
   "name": "@drewswiredin/backstage-plugin-assistants",
   "plugin_id": "assistants",
-  "readme": "# @drewswiredin/backstage-plugin-assistants\n\nThe frontend plugin of\n[AI Assistants for Backstage](https://github.com/drewswiredin/backstage-assistants):\nchat assistants that answer from your catalog and TechDocs, and run Backstage\nactions and MCP tools as the signed-in user.\n\nIt adds a chat page at `/assistants`, an optional panel that opens beside any\npage, an optional composer for the home page, and the in-app editor where\nadmins create assistants. It needs the backend plugin,\n[`@drewswiredin/backstage-plugin-assistants-backend`](https://www.npmjs.com/package/@drewswiredin/backstage-plugin-assistants-backend).\n\n**Docs: [drewswiredin.github.io/backstage-assistants](https://drewswiredin.github.io/backstage-assistants/)**\n\n[![Explaining a system in the panel (watch the video)](https://raw.githubusercontent.com/drewswiredin/backstage-assistants/main/docs/images/explain-system.png)](https://github.com/user-attachments/assets/5891c498-5181-42d7-81bb-1af57e4d465c)\n\n## Requirements\n\n- Backstage 1.56 or later, on the new frontend system\n  (`@backstage/frontend-defaults` `createApp`). It does not mount in a legacy\n  app built on `@backstage/app-defaults`.\n- Node 22.12 or later.\n- React 18 and `react-router-dom` ^6.30.2 (peer dependencies).\n\n## Install\n\n```bash\nyarn --cwd packages/app add @drewswiredin/backstage-plugin-assistants\nyarn --cwd packages/backend add @drewswiredin/backstage-plugin-assistants-backend\n```\n\n```ts\n// packages/app/src/App.tsx\nimport { createApp } from '@backstage/frontend-defaults';\nimport assistantsPlugin, {\n  assistantsPanelModule, // optional: the panel beside every page\n} from '@drewswiredin/backstage-plugin-assistants/alpha';\n\nexport default createApp({\n  features: [assistantsPlugin, assistantsPanelModule],\n});\n```\n\nThen add the backend plugin and an `assistants` block to `app-config.yaml`;\n[Getting started](https://drewswiredin.github.io/backstage-assistants/getting-started/)\nhas the steps.\n\n## Documentation\n\n- [Getting started](https://drewswiredin.github.io/backstage-assistants/getting-started/)\n- [Chat page, panel, and homepage](https://drewswiredin.github.io/backstage-assistants/frontend/):\n  turning on the panel and the homepage composer, and customizing the sidebar\n- [Client tools](https://drewswiredin.github.io/backstage-assistants/client-tools/):\n  contribute a tool that runs in the browser as the user\n- [Frontend exports](https://drewswiredin.github.io/backstage-assistants/reference/#frontend-exports)\n\n## License\n\nApache-2.0. Includes MIT-licensed components from assistant-ui, listed in\n`THIRD_PARTY_NOTICES.md`, shipped with this package.\n",
+  "readme": "# @drewswiredin/backstage-plugin-assistants\n\nFrontend plugin for [AI Assistants for Backstage](https://github.com/drewswiredin/backstage-assistants).\n\nProvides the `/assistants` chat page, an optional collapsible side panel that works alongside any Backstage page, an optional homepage composer widget, and the in-app admin editor for creating and managing assistants. Requires the companion backend plugin, [`@drewswiredin/backstage-plugin-assistants-backend`](https://www.npmjs.com/package/@drewswiredin/backstage-plugin-assistants-backend).\n\n**Documentation:** [drewswiredin.github.io/backstage-assistants](https://drewswiredin.github.io/backstage-assistants/)\n\n[![Explaining a system in the side panel (watch video)](https://raw.githubusercontent.com/drewswiredin/backstage-assistants/main/docs/images/explain-system.png)](https://github.com/user-attachments/assets/5891c498-5181-42d7-81bb-1af57e4d465c)\n\n## Requirements\n\n- Backstage 1.56 or later using the new frontend system (`createApp` from `@backstage/frontend-defaults`). Legacy apps built on `@backstage/app-defaults` are not supported.\n- Node 22.12 or later.\n- React 18 and `react-router-dom` ^6.30.2 (peer dependencies).\n\n## Install\n\n```bash\nyarn --cwd packages/app add @drewswiredin/backstage-plugin-assistants\nyarn --cwd packages/backend add @drewswiredin/backstage-plugin-assistants-backend\n```\n\n```ts\n// packages/app/src/App.tsx\nimport { createApp } from '@backstage/frontend-defaults';\nimport assistantsPlugin, {\n  assistantsPanelModule, // optional: side panel available on every page\n} from '@drewswiredin/backstage-plugin-assistants/alpha';\n\nexport default createApp({\n  features: [assistantsPlugin, assistantsPanelModule],\n});\n```\n\nNext, register the backend plugin and add an `assistants` section to `app-config.yaml`. See [Getting started](https://drewswiredin.github.io/backstage-assistants/getting-started/) for the complete walkthrough.\n\n## Documentation\n\n- [Getting started](https://drewswiredin.github.io/backstage-assistants/getting-started/)\n- [Chat page, panel, and homepage](https://drewswiredin.github.io/backstage-assistants/frontend/): Enable the side panel and homepage composer, or customize the sidebar item.\n- [Client tools](https://drewswiredin.github.io/backstage-assistants/client-tools/): Register custom tools that execute in the browser using the user's credentials.\n- [Frontend exports](https://drewswiredin.github.io/backstage-assistants/reference/#frontend-exports)\n\n## License\n\nApache-2.0. Includes MIT-licensed components from `assistant-ui`, listed in `THIRD_PARTY_NOTICES.md`.\n",
   "repository": "https://github.com/drewswiredin/backstage-assistants/tree/HEAD/packages/assistants",
   "role": "frontend-plugin",
   "scope": "@drewswiredin",
-  "updated": "2026-11-25T00:30:08.255Z",
-  "version": "0.29.0",
-  "version_count": 64,
+  "updated": "2026-12-09T14:25:36.680Z",
+  "version": "0.29.1",
+  "version_count": 65,
   "versions": [
+    {
+      "date": "2026-12-09T14:25:36.680Z",
+      "version": "0.29.1"
+    },
     {
       "date": "2026-11-25T00:30:08.255Z",
       "version": "0.29.0"
@@ -82,10 +86,6 @@
     {
       "date": "2026-10-23T14:12:03.488Z",
       "version": "0.22.1"
-    },
-    {
-      "date": "2026-10-23T12:43:46.932Z",
-      "version": "0.22.0"
     }
   ]
 }

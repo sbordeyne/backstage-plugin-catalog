@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-09T22:56:11.161Z",
+  "deprecated": "",
+  "description": "RSS feed page and home page widget for Backstage",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-rss",
+  "plugin_id": "rss",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/rss",
+  "role": "frontend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-09T23:28:18.443Z",
+  "version": "0.1.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-09T23:28:18.443Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-09T23:00:19.707Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-09T22:56:11.161Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

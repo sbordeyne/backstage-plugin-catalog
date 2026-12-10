@@ -1,0 +1,39 @@
+{
+  "author": "",
+  "created": "2026-12-09T15:46:58.756Z",
+  "deprecated": "",
+  "description": "Indexes glossary terms for Backstage search",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-search-backend-module-glossary",
+  "plugin_id": "search",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/search-backend-module-glossary",
+  "role": "backend-plugin-module",
+  "scope": "@beverts312",
+  "updated": "2026-12-09T16:27:26.773Z",
+  "version": "0.3.0",
+  "version_count": 4,
+  "versions": [
+    {
+      "date": "2026-12-09T16:27:26.773Z",
+      "version": "0.3.0"
+    },
+    {
+      "date": "2026-12-09T16:25:13.265Z",
+      "version": "0.2.1"
+    },
+    {
+      "date": "2026-12-09T15:49:37.688Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-09T15:46:58.756Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "author": "",
+  "created": "2026-12-09T15:46:58.009Z",
+  "deprecated": "",
+  "description": "",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-glossary-backend",
+  "plugin_id": "glossary",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/glossary-backend",
+  "role": "backend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-09T16:28:57.005Z",
+  "version": "0.3.0",
+  "version_count": 4,
+  "versions": [
+    {
+      "date": "2026-12-09T16:28:57.005Z",
+      "version": "0.3.0"
+    },
+    {
+      "date": "2026-12-09T16:23:51.692Z",
+      "version": "0.2.1"
+    },
+    {
+      "date": "2026-12-09T15:48:15.028Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-09T15:46:58.009Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

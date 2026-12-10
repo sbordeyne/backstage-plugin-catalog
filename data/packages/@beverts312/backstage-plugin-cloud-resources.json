@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-09T19:26:39.777Z",
+  "deprecated": "",
+  "description": "Pages and cards for cloud resources in the Backstage catalog",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-cloud-resources",
+  "plugin_id": "cloud-resources",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/cloud-resources",
+  "role": "frontend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-09T19:37:15.706Z",
+  "version": "0.1.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-09T19:37:15.706Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-09T19:28:16.236Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-09T19:26:39.777Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

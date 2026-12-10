@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-09T22:55:20.490Z",
+  "deprecated": "",
+  "description": "Backend for the RSS feed plugin: fetches, parses and caches feeds",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-rss-backend",
+  "plugin_id": "rss",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/rss-backend",
+  "role": "backend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-09T23:22:33.600Z",
+  "version": "0.1.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-09T23:22:33.600Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-09T22:56:37.292Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-09T22:55:20.490Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

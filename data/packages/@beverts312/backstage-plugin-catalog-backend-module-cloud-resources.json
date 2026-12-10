@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-09T19:26:35.941Z",
+  "deprecated": "",
+  "description": "Validates cloud resource entities and emits their relations in the Backstage catalog",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-catalog-backend-module-cloud-resources",
+  "plugin_id": "catalog",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/catalog-backend-module-cloud-resources",
+  "role": "backend-plugin-module",
+  "scope": "@beverts312",
+  "updated": "2026-12-09T19:39:07.017Z",
+  "version": "0.1.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-09T19:39:07.017Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-09T19:27:51.711Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-09T19:26:35.941Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

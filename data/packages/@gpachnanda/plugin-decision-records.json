@@ -17,14 +17,18 @@
   ],
   "name": "@gpachnanda/plugin-decision-records",
   "plugin_id": "decision-records",
-  "readme": "# @gpachnanda/plugin-decision-records\n\nFrontend for decision records (ADRs and RFCs), for the new Backstage frontend system.\n\n- **Decisions page** at `/decisions`, with sub-pages Explore, Dashboard, Health and Adoption.\n- **Record page** (entity tab) for ADR and RFC entities: facts, health with reasons, the document from git, activity, relations. \"Decided on\" comes from the record, else from git, and says which.\n- Cards for entities that decisions can be about, and two home page widgets.\n- Needs `@gpachnanda/plugin-decision-records-backend` and the catalog module. Reads the organisation tree through the backend; install `plugin-org-units` to edit it.\n\nUses only public Backstage APIs and never changes other plugins (ADR023). Every visual has a text form, and tests run an accessibility check (ADR017).\n\n## Install\n\n```sh\nyarn --cwd packages/app add @gpachnanda/plugin-decision-records\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
+  "readme": "# @gpachnanda/plugin-decision-records\n\nFrontend for decision records (ADRs and RFCs), for the new Backstage frontend system.\n\n- **Decisions page** at `/decisions`, with sub-pages Explore, Dashboard, Health, Adoption, Engagement, Quality and Repository insights.\n- **Record page** (entity tab) for ADR and RFC entities: facts, health with reasons, the document from git, activity, relations. \"Decided on\" comes from the record, else from git, and says which.\n- Cards for entities that decisions can be about, and two home page widgets.\n- Needs `@gpachnanda/plugin-decision-records-backend` and the catalog module. Reads the organisation tree through the backend; install `plugin-org-units` to edit it.\n\nUses only public Backstage APIs and never changes other plugins (ADR023). Every visual has a text form, and tests run an accessibility check (ADR017).\n\n## Install\n\n```sh\nyarn --cwd packages/app add @gpachnanda/plugin-decision-records\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
   "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/decision-records",
   "role": "frontend-plugin",
   "scope": "@gpachnanda",
-  "updated": "2026-12-05T00:36:14.843Z",
-  "version": "0.0.2",
-  "version_count": 4,
+  "updated": "2026-12-09T22:11:07.906Z",
+  "version": "0.1.0",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2026-12-09T22:11:07.906Z",
+      "version": "0.1.0"
+    },
     {
       "date": "2026-12-05T00:36:14.843Z",
       "version": "0.0.2"
