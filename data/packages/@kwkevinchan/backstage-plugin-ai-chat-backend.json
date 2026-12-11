@@ -1,0 +1,41 @@
+{
+  "author": "",
+  "created": "2026-12-10T06:53:38.660Z",
+  "deprecated": "",
+  "description": "Unofficial Backstage backend plugin for an AI chat: an LLM that calls Backstage actions as the signed-in user and tools of configured MCP servers, with approval for every tool that is not read-only",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/main/plugins/ai-chat-backend",
+  "keywords": [
+    "ai",
+    "backstage",
+    "backstage-plugin",
+    "chat",
+    "llm"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-ai-chat-backend",
+  "plugin_id": "ai-chat",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/HEAD/plugins/ai-chat-backend",
+  "role": "backend-plugin",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-11T02:10:22.998Z",
+  "version": "0.2.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-11T02:10:22.998Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-10T06:55:46.757Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-10T06:53:38.660Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

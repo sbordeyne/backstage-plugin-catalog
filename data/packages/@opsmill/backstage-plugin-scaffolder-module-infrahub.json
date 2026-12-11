@@ -1,0 +1,31 @@
+{
+  "author": "",
+  "created": "2026-12-10T17:51:16.068Z",
+  "deprecated": "",
+  "description": "Scaffolder form fields that list Infrahub nodes and branches",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "opsmill"
+  ],
+  "name": "@opsmill/backstage-plugin-scaffolder-module-infrahub",
+  "plugin_id": "scaffolder",
+  "readme": "",
+  "repository": "https://github.com/opsmill/infrahub-backstage/tree/HEAD/plugins/scaffolder-module-infrahub",
+  "role": "frontend-plugin-module",
+  "scope": "@opsmill",
+  "updated": "2026-12-10T17:53:53.942Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-10T17:53:53.942Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-10T17:51:16.068Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

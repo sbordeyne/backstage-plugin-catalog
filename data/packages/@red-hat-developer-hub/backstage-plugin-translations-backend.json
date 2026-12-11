@@ -1,7 +1,7 @@
 {
   "author": "",
   "created": "2025-09-26T13:48:07.874Z",
-  "deprecated": "",
+  "deprecated": "This package has been archived from the redhat-developer/rhdh-plugins repository (plugin: translations-backend). Reason: Moved into RHDH foundation stack.",
   "description": "",
   "homepage": "",
   "keywords": [],

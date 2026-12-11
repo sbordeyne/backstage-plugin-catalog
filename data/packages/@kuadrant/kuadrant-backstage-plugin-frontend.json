@@ -18,10 +18,14 @@
   "repository": "https://github.com/Kuadrant/kuadrant-backstage-plugin/tree/HEAD/plugins/kuadrant",
   "role": "frontend-plugin",
   "scope": "@kuadrant",
-  "updated": "2026-11-23T17:39:16.154Z",
-  "version": "0.5.1",
-  "version_count": 80,
+  "updated": "2026-12-10T16:50:08.001Z",
+  "version": "0.5.2",
+  "version_count": 81,
   "versions": [
+    {
+      "date": "2026-12-10T16:50:08.001Z",
+      "version": "0.5.2"
+    },
     {
       "date": "2026-11-23T17:39:16.154Z",
       "version": "0.5.1"
@@ -77,10 +81,6 @@
     {
       "date": "2026-02-13T17:43:27.051Z",
       "version": "0.0.2-dev-8f9aa1e"
-    },
-    {
-      "date": "2026-02-12T17:14:28.971Z",
-      "version": "0.0.2-dev-8189c1c"
     }
   ]
 }

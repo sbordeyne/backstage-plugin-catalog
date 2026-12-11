@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/code-climate/plugins/code-climate",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T13:45:11.106Z",
-  "version": "0.25.0",
-  "version_count": 31,
+  "updated": "2026-12-10T19:04:22.177Z",
+  "version": "0.25.1",
+  "version_count": 32,
   "versions": [
+    {
+      "date": "2026-12-10T19:04:22.177Z",
+      "version": "0.25.1"
+    },
     {
       "date": "2026-11-25T13:45:11.106Z",
       "version": "0.25.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-11-26T13:27:38.996Z",
       "version": "0.13.0"
-    },
-    {
-      "date": "2025-10-17T17:27:22.530Z",
-      "version": "0.12.0"
     }
   ]
 }

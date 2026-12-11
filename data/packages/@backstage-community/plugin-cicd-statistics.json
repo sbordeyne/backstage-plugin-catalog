@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/cicd-statistics/plugins/cicd-statistics",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T13:45:36.231Z",
-  "version": "0.23.0",
-  "version_count": 32,
+  "updated": "2026-12-10T16:22:51.339Z",
+  "version": "0.23.1",
+  "version_count": 33,
   "versions": [
+    {
+      "date": "2026-12-10T16:22:51.339Z",
+      "version": "0.23.1"
+    },
     {
       "date": "2026-11-25T13:45:36.231Z",
       "version": "0.23.0"
@@ -76,10 +80,6 @@
     {
       "date": "2025-12-08T13:35:20.545Z",
       "version": "0.13.1"
-    },
-    {
-      "date": "2025-11-27T17:10:19.425Z",
-      "version": "0.13.0"
     }
   ]
 }

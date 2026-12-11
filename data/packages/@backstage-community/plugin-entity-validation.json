@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/entity-validation/plugins/entity-validation",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T13:47:13.238Z",
-  "version": "0.26.0",
-  "version_count": 36,
+  "updated": "2026-12-10T18:58:07.078Z",
+  "version": "0.26.1",
+  "version_count": 37,
   "versions": [
+    {
+      "date": "2026-12-10T18:58:07.078Z",
+      "version": "0.26.1"
+    },
     {
       "date": "2026-11-25T13:47:13.238Z",
       "version": "0.26.0"
@@ -74,10 +78,6 @@
     {
       "date": "2026-01-07T02:55:09.253Z",
       "version": "0.15.1"
-    },
-    {
-      "date": "2025-12-24T22:03:38.803Z",
-      "version": "0.15.0"
     }
   ]
 }

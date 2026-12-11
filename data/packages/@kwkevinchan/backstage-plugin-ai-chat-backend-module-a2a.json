@@ -1,0 +1,41 @@
+{
+  "author": "",
+  "created": "2026-12-10T06:53:46.959Z",
+  "deprecated": "",
+  "description": "Optional Backstage AI chat backend module that registers an A2A Protocol external AgentRuntime.",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/main/plugins/ai-chat-backend-module-a2a",
+  "keywords": [
+    "a2a",
+    "agent",
+    "ai",
+    "backstage",
+    "chat"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-ai-chat-backend-module-a2a",
+  "plugin_id": "ai-chat",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/HEAD/plugins/ai-chat-backend-module-a2a",
+  "role": "backend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-11T02:09:40.276Z",
+  "version": "0.2.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-11T02:09:40.276Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-10T06:56:24.809Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-10T06:53:46.959Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

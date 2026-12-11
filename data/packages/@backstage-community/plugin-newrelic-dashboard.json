@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/newrelic/plugins/newrelic-dashboard",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T18:19:44.648Z",
-  "version": "0.30.0",
-  "version_count": 36,
+  "updated": "2026-12-10T16:18:34.647Z",
+  "version": "0.30.1",
+  "version_count": 37,
   "versions": [
+    {
+      "date": "2026-12-10T16:18:34.647Z",
+      "version": "0.30.1"
+    },
     {
       "date": "2026-11-25T18:19:44.648Z",
       "version": "0.30.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-12-24T22:06:44.123Z",
       "version": "0.18.0"
-    },
-    {
-      "date": "2025-11-27T17:07:24.318Z",
-      "version": "0.17.0"
     }
   ]
 }

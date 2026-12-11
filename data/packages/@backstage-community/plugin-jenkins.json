@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/jenkins/plugins/jenkins",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T13:55:55.494Z",
-  "version": "0.37.0",
-  "version_count": 38,
+  "updated": "2026-12-10T16:11:50.711Z",
+  "version": "0.37.1",
+  "version_count": 39,
   "versions": [
+    {
+      "date": "2026-12-10T16:11:50.711Z",
+      "version": "0.37.1"
+    },
     {
       "date": "2026-11-25T13:55:55.494Z",
       "version": "0.37.0"
@@ -77,10 +81,6 @@
     {
       "date": "2025-11-27T17:11:39.833Z",
       "version": "0.25.1"
-    },
-    {
-      "date": "2025-10-17T18:00:18.838Z",
-      "version": "0.25.0"
     }
   ]
 }

@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/linguist/plugins/linguist",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-24T17:02:13.287Z",
-  "version": "0.27.0",
-  "version_count": 38,
+  "updated": "2026-12-10T13:56:14.187Z",
+  "version": "0.27.1",
+  "version_count": 39,
   "versions": [
+    {
+      "date": "2026-12-10T13:56:14.187Z",
+      "version": "0.27.1"
+    },
     {
       "date": "2026-11-24T17:02:13.287Z",
       "version": "0.27.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-12-24T22:51:41.977Z",
       "version": "0.15.0"
-    },
-    {
-      "date": "2025-11-27T15:33:37.087Z",
-      "version": "0.14.0"
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+  "author": "",
+  "created": "2026-12-10T06:53:53.165Z",
+  "deprecated": "",
+  "description": "Optional Backstage AI chat backend module that registers a Dify Chat App external AgentRuntime.",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/main/plugins/ai-chat-backend-module-dify",
+  "keywords": [
+    "agent",
+    "ai",
+    "backstage",
+    "chat",
+    "dify"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-ai-chat-backend-module-dify",
+  "plugin_id": "ai-chat",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/HEAD/plugins/ai-chat-backend-module-dify",
+  "role": "backend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-11T02:11:09.083Z",
+  "version": "0.2.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-11T02:11:09.083Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-10T06:55:09.289Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-10T06:53:53.165Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

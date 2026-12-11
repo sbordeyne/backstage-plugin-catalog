@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/gocd/plugins/gocd",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T13:49:29.985Z",
-  "version": "0.25.0",
-  "version_count": 33,
+  "updated": "2026-12-10T19:07:29.052Z",
+  "version": "0.25.1",
+  "version_count": 34,
   "versions": [
+    {
+      "date": "2026-12-10T19:07:29.052Z",
+      "version": "0.25.1"
+    },
     {
       "date": "2026-11-25T13:49:29.985Z",
       "version": "0.25.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-12-24T16:34:59.856Z",
       "version": "0.14.0"
-    },
-    {
-      "date": "2025-11-26T13:16:10.178Z",
-      "version": "0.13.0"
     }
   ]
 }

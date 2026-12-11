@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/cost-insights/plugins/cost-insights",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-24T17:01:39.098Z",
-  "version": "0.34.0",
-  "version_count": 33,
+  "updated": "2026-12-10T16:21:56.053Z",
+  "version": "0.34.1",
+  "version_count": 34,
   "versions": [
+    {
+      "date": "2026-12-10T16:21:56.053Z",
+      "version": "0.34.1"
+    },
     {
       "date": "2026-11-24T17:01:39.098Z",
       "version": "0.34.0"
@@ -76,10 +80,6 @@
     {
       "date": "2025-11-28T21:03:35.407Z",
       "version": "0.23.0"
-    },
-    {
-      "date": "2025-11-13T15:16:26.223Z",
-      "version": "0.22.1"
     }
   ]
 }

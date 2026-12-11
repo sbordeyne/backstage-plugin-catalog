@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/stack-overflow/plugins/stack-overflow",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-12-09T05:31:22.567Z",
-  "version": "0.24.1",
-  "version_count": 30,
+  "updated": "2026-12-10T18:50:21.277Z",
+  "version": "0.24.2",
+  "version_count": 31,
   "versions": [
+    {
+      "date": "2026-12-10T18:50:21.277Z",
+      "version": "0.24.2"
+    },
     {
       "date": "2026-12-09T05:31:22.567Z",
       "version": "0.24.1"
@@ -74,10 +78,6 @@
     {
       "date": "2025-12-24T22:07:32.945Z",
       "version": "0.13.0"
-    },
-    {
-      "date": "2025-11-27T17:02:44.761Z",
-      "version": "0.12.0"
     }
   ]
 }

@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/allure/plugins/allure",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T13:41:16.861Z",
-  "version": "0.25.0",
-  "version_count": 31,
+  "updated": "2026-12-10T19:08:35.022Z",
+  "version": "0.25.1",
+  "version_count": 32,
   "versions": [
+    {
+      "date": "2026-12-10T19:08:35.022Z",
+      "version": "0.25.1"
+    },
     {
       "date": "2026-11-25T13:41:16.861Z",
       "version": "0.25.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-11-26T13:24:32.374Z",
       "version": "0.13.0"
-    },
-    {
-      "date": "2025-10-17T17:41:39.722Z",
-      "version": "0.12.0"
     }
   ]
 }

@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/todo/plugins/todo",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T17:33:36.807Z",
-  "version": "0.27.0",
-  "version_count": 34,
+  "updated": "2026-12-10T18:59:06.124Z",
+  "version": "0.27.1",
+  "version_count": 35,
   "versions": [
+    {
+      "date": "2026-12-10T18:59:06.124Z",
+      "version": "0.27.1"
+    },
     {
       "date": "2026-11-25T17:33:36.807Z",
       "version": "0.27.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-12-24T22:08:05.600Z",
       "version": "0.15.0"
-    },
-    {
-      "date": "2025-11-27T17:02:15.739Z",
-      "version": "0.14.0"
     }
   ]
 }

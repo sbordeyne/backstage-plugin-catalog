@@ -1,0 +1,31 @@
+{
+  "author": "",
+  "created": "2026-12-10T17:51:00.462Z",
+  "deprecated": "",
+  "description": "Scaffolder actions that write to Infrahub",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "opsmill"
+  ],
+  "name": "@opsmill/backstage-plugin-scaffolder-backend-module-infrahub",
+  "plugin_id": "scaffolder",
+  "readme": "",
+  "repository": "https://github.com/opsmill/infrahub-backstage/tree/HEAD/plugins/scaffolder-backend-module-infrahub",
+  "role": "backend-plugin-module",
+  "scope": "@opsmill",
+  "updated": "2026-12-10T17:53:08.222Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-10T17:53:08.222Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-10T17:51:00.462Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

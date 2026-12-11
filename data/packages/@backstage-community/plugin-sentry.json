@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/sentry/plugins/sentry",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T17:32:48.958Z",
-  "version": "1.24.0",
-  "version_count": 36,
+  "updated": "2026-12-10T19:02:52.108Z",
+  "version": "1.24.1",
+  "version_count": 37,
   "versions": [
+    {
+      "date": "2026-12-10T19:02:52.108Z",
+      "version": "1.24.1"
+    },
     {
       "date": "2026-11-25T17:32:48.958Z",
       "version": "1.24.0"
@@ -77,10 +81,6 @@
     {
       "date": "2026-01-28T22:26:28.844Z",
       "version": "1.14.0"
-    },
-    {
-      "date": "2026-01-07T02:27:24.745Z",
-      "version": "1.13.0"
     }
   ]
 }

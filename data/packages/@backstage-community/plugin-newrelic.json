@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/newrelic/plugins/newrelic",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T18:19:05.528Z",
-  "version": "0.28.0",
-  "version_count": 32,
+  "updated": "2026-12-10T16:19:21.831Z",
+  "version": "0.28.1",
+  "version_count": 33,
   "versions": [
+    {
+      "date": "2026-12-10T16:19:21.831Z",
+      "version": "0.28.1"
+    },
     {
       "date": "2026-11-25T18:19:05.528Z",
       "version": "0.28.0"
@@ -77,10 +81,6 @@
     {
       "date": "2025-11-12T19:50:52.255Z",
       "version": "0.15.1"
-    },
-    {
-      "date": "2025-10-17T17:37:15.237Z",
-      "version": "0.15.0"
     }
   ]
 }

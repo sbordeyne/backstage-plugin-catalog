@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/tech-radar/plugins/tech-radar-backend",
   "role": "backend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T17:34:02.503Z",
-  "version": "1.24.0",
-  "version_count": 29,
+  "updated": "2026-12-10T18:26:54.325Z",
+  "version": "1.24.1",
+  "version_count": 30,
   "versions": [
+    {
+      "date": "2026-12-10T18:26:54.325Z",
+      "version": "1.24.1"
+    },
     {
       "date": "2026-11-25T17:34:02.503Z",
       "version": "1.24.0"
@@ -74,10 +78,6 @@
     {
       "date": "2026-01-07T02:40:37.021Z",
       "version": "1.13.0"
-    },
-    {
-      "date": "2025-11-27T17:03:19.860Z",
-      "version": "1.12.0"
     }
   ]
 }

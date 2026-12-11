@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/dynatrace/plugins/dynatrace",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T13:45:38.141Z",
-  "version": "10.26.0",
-  "version_count": 35,
+  "updated": "2026-12-10T18:20:58.986Z",
+  "version": "11.0.0",
+  "version_count": 36,
   "versions": [
+    {
+      "date": "2026-12-10T18:20:58.986Z",
+      "version": "11.0.0"
+    },
     {
       "date": "2026-11-25T13:45:38.141Z",
       "version": "10.26.0"
@@ -74,10 +78,6 @@
     {
       "date": "2026-01-27T00:46:39.845Z",
       "version": "10.14.0"
-    },
-    {
-      "date": "2026-01-16T17:51:08.712Z",
-      "version": "10.13.1"
     }
   ]
 }

@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/bitrise/plugins/bitrise",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T13:47:49.301Z",
-  "version": "0.15.0",
-  "version_count": 22,
+  "updated": "2026-12-10T18:38:45.433Z",
+  "version": "0.15.1",
+  "version_count": 23,
   "versions": [
+    {
+      "date": "2026-12-10T18:38:45.433Z",
+      "version": "0.15.1"
+    },
     {
       "date": "2026-11-25T13:47:49.301Z",
       "version": "0.15.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-03-22T21:49:40.490Z",
       "version": "0.4.0"
-    },
-    {
-      "date": "2025-02-02T16:50:11.065Z",
-      "version": "0.3.0"
     }
   ]
 }

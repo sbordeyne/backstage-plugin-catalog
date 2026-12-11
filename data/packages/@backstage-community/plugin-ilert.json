@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/ilert/plugins/ilert",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T15:17:16.905Z",
-  "version": "0.26.0",
-  "version_count": 33,
+  "updated": "2026-12-10T18:21:57.500Z",
+  "version": "0.26.1",
+  "version_count": 34,
   "versions": [
+    {
+      "date": "2026-12-10T18:21:57.500Z",
+      "version": "0.26.1"
+    },
     {
       "date": "2026-11-25T15:17:16.905Z",
       "version": "0.26.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-11-26T13:16:33.353Z",
       "version": "0.15.0"
-    },
-    {
-      "date": "2025-10-17T17:31:43.026Z",
-      "version": "0.14.0"
     }
   ]
 }

@@ -23,10 +23,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/intelligent-assistant/plugins/intelligent-assistant",
   "role": "frontend-plugin",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-11-27T15:10:38.957Z",
-  "version": "5.4.0",
-  "version_count": 28,
+  "updated": "2026-12-10T14:34:46.980Z",
+  "version": "5.5.0",
+  "version_count": 29,
   "versions": [
+    {
+      "date": "2026-12-10T14:34:46.980Z",
+      "version": "5.5.0"
+    },
     {
       "date": "2026-11-27T20:08:35.037Z",
       "version": "5.3.11"
@@ -82,10 +86,6 @@
     {
       "date": "2026-09-16T14:07:45.189Z",
       "version": "5.2.0"
-    },
-    {
-      "date": "2026-09-15T14:42:04.987Z",
-      "version": "5.1.0"
     }
   ]
 }

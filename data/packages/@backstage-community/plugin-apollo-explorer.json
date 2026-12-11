@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/apollo-explorer/plugins/apollo-explorer",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T13:41:27.043Z",
-  "version": "0.27.0",
-  "version_count": 32,
+  "updated": "2026-12-10T18:23:34.839Z",
+  "version": "0.27.1",
+  "version_count": 33,
   "versions": [
+    {
+      "date": "2026-12-10T18:23:34.839Z",
+      "version": "0.27.1"
+    },
     {
       "date": "2026-11-25T13:41:27.043Z",
       "version": "0.27.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-12-24T16:33:46.649Z",
       "version": "0.15.0"
-    },
-    {
-      "date": "2025-11-26T13:24:10.393Z",
-      "version": "0.14.0"
     }
   ]
 }

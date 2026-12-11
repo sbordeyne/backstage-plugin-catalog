@@ -1,0 +1,31 @@
+{
+  "author": "",
+  "created": "2026-12-10T17:49:43.107Z",
+  "deprecated": "",
+  "description": "Infrahub panels for Backstage, and the hooks and components to build your own",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "opsmill"
+  ],
+  "name": "@opsmill/backstage-plugin-catalog-module-infrahub",
+  "plugin_id": "catalog",
+  "readme": "",
+  "repository": "https://github.com/opsmill/infrahub-backstage/tree/HEAD/plugins/catalog-module-infrahub",
+  "role": "frontend-plugin-module",
+  "scope": "@opsmill",
+  "updated": "2026-12-10T17:52:21.576Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-10T17:52:21.576Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-10T17:49:43.107Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

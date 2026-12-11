@@ -21,10 +21,14 @@
   "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/decision-records-backend",
   "role": "backend-plugin",
   "scope": "@gpachnanda",
-  "updated": "2026-12-09T22:11:17.325Z",
-  "version": "0.1.0",
-  "version_count": 6,
+  "updated": "2026-12-10T16:16:10.634Z",
+  "version": "0.1.1",
+  "version_count": 7,
   "versions": [
+    {
+      "date": "2026-12-10T16:16:10.634Z",
+      "version": "0.1.1"
+    },
     {
       "date": "2026-12-09T22:11:17.325Z",
       "version": "0.1.0"

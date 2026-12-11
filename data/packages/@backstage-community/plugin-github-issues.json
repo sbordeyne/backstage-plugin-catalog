@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/github/plugins/github-issues",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T13:53:25.569Z",
-  "version": "1.7.0",
-  "version_count": 40,
+  "updated": "2026-12-10T19:01:45.796Z",
+  "version": "1.7.1",
+  "version_count": 41,
   "versions": [
+    {
+      "date": "2026-12-10T19:01:45.796Z",
+      "version": "1.7.1"
+    },
     {
       "date": "2026-11-25T13:53:25.569Z",
       "version": "1.7.0"
@@ -74,10 +78,6 @@
     {
       "date": "2026-04-03T00:28:48.788Z",
       "version": "0.21.0"
-    },
-    {
-      "date": "2026-03-25T07:35:38.908Z",
-      "version": "0.20.0"
     }
   ]
 }

@@ -1,0 +1,31 @@
+{
+  "author": "",
+  "created": "2026-12-10T17:50:44.787Z",
+  "deprecated": "",
+  "description": "Mirror Infrahub into the Backstage catalog, with a generated scaffolder template per kind",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "opsmill"
+  ],
+  "name": "@opsmill/backstage-plugin-catalog-backend-module-infrahub",
+  "plugin_id": "catalog",
+  "readme": "",
+  "repository": "https://github.com/opsmill/infrahub-backstage/tree/HEAD/plugins/catalog-backend-module-infrahub",
+  "role": "backend-plugin-module",
+  "scope": "@opsmill",
+  "updated": "2026-12-10T17:53:22.395Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-10T17:53:22.395Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-10T17:50:44.787Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/xcmetrics/plugins/xcmetrics",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T17:33:28.549Z",
-  "version": "0.23.0",
-  "version_count": 28,
+  "updated": "2026-12-10T18:51:10.849Z",
+  "version": "0.23.1",
+  "version_count": 29,
   "versions": [
+    {
+      "date": "2026-12-10T18:51:10.849Z",
+      "version": "0.23.1"
+    },
     {
       "date": "2026-11-25T17:33:28.549Z",
       "version": "0.23.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-07-24T12:17:40.139Z",
       "version": "0.10.0"
-    },
-    {
-      "date": "2025-07-04T09:31:38.283Z",
-      "version": "0.9.0"
     }
   ]
 }
