@@ -20,10 +20,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/scorecard/plugins/scorecard-backend-module-openssf",
   "role": "backend-plugin-module",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-12-02T13:51:22.803Z",
-  "version": "2.2.0",
-  "version_count": 39,
+  "updated": "2026-12-11T16:15:59.425Z",
+  "version": "2.3.0",
+  "version_count": 40,
   "versions": [
+    {
+      "date": "2026-12-11T16:15:59.425Z",
+      "version": "2.3.0"
+    },
     {
       "date": "2026-12-02T13:51:22.803Z",
       "version": "2.2.0"
@@ -79,10 +83,6 @@
     {
       "date": "2026-08-03T16:17:07.885Z",
       "version": "1.0.0"
-    },
-    {
-      "date": "2026-07-31T15:41:37.510Z",
-      "version": "0.4.1"
     }
   ]
 }

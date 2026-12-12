@@ -20,10 +20,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/boost/plugins/ogx-entity-provider",
   "role": "backend-plugin-module",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-12-10T16:37:20.376Z",
-  "version": "1.3.0",
-  "version_count": 16,
+  "updated": "2026-12-11T22:32:50.236Z",
+  "version": "2.0.0",
+  "version_count": 17,
   "versions": [
+    {
+      "date": "2026-12-11T22:32:50.236Z",
+      "version": "2.0.0"
+    },
     {
       "date": "2026-12-10T16:37:20.376Z",
       "version": "1.3.0"
@@ -79,10 +83,6 @@
     {
       "date": "2026-09-03T13:53:45.238Z",
       "version": "0.4.0"
-    },
-    {
-      "date": "2026-08-18T00:46:42.759Z",
-      "version": "0.3.0"
     }
   ]
 }

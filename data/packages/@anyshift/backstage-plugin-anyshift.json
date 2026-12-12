@@ -22,10 +22,14 @@
   "repository": "https://github.com/anyshift-io/backstage-plugins/tree/HEAD/plugins/anyshift",
   "role": "frontend-plugin",
   "scope": "@anyshift",
-  "updated": "2026-09-23T08:09:30.999Z",
-  "version": "0.1.0-beta.26",
-  "version_count": 25,
+  "updated": "2026-12-11T14:30:58.012Z",
+  "version": "0.1.0-beta.27",
+  "version_count": 26,
   "versions": [
+    {
+      "date": "2026-12-11T14:30:58.012Z",
+      "version": "0.1.0-beta.27"
+    },
     {
       "date": "2026-09-23T08:09:30.999Z",
       "version": "0.1.0-beta.26"
@@ -81,10 +85,6 @@
     {
       "date": "2026-08-07T13:43:36.996Z",
       "version": "0.1.0-beta.13"
-    },
-    {
-      "date": "2026-08-07T11:55:06.293Z",
-      "version": "0.1.0-beta.12"
     }
   ]
 }

@@ -19,10 +19,14 @@
   "repository": "https://github.com/acarmisc/backstage-plugin-ai-agents/tree/HEAD/packages/plugin-ai-agents-backend-module-agentcore",
   "role": "backend-plugin-module",
   "scope": "@acarmisc",
-  "updated": "2026-10-11T09:03:52.020Z",
-  "version": "0.5.4",
-  "version_count": 10,
+  "updated": "2026-12-11T21:26:24.536Z",
+  "version": "0.5.5",
+  "version_count": 11,
   "versions": [
+    {
+      "date": "2026-12-11T21:26:24.536Z",
+      "version": "0.5.5"
+    },
     {
       "date": "2026-10-11T09:03:52.020Z",
       "version": "0.5.4"

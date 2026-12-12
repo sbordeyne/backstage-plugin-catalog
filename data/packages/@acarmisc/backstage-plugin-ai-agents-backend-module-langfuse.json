@@ -21,10 +21,14 @@
   "repository": "https://github.com/acarmisc/backstage-plugin-ai-agents/tree/HEAD/packages/plugin-ai-agents-backend-module-langfuse",
   "role": "backend-plugin-module",
   "scope": "@acarmisc",
-  "updated": "2026-10-04T17:27:55.001Z",
-  "version": "0.3.1",
-  "version_count": 5,
+  "updated": "2026-12-11T21:25:19.678Z",
+  "version": "0.3.2",
+  "version_count": 6,
   "versions": [
+    {
+      "date": "2026-12-11T21:25:19.678Z",
+      "version": "0.3.2"
+    },
     {
       "date": "2026-10-04T17:27:55.001Z",
       "version": "0.3.1"

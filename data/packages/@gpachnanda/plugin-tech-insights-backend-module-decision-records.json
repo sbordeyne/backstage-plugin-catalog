@@ -22,10 +22,14 @@
   "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/tech-insights-backend-module-decision-records",
   "role": "backend-plugin-module",
   "scope": "@gpachnanda",
-  "updated": "2026-12-09T22:13:14.985Z",
-  "version": "0.2.0",
-  "version_count": 6,
+  "updated": "2026-12-11T11:35:07.741Z",
+  "version": "0.2.1",
+  "version_count": 7,
   "versions": [
+    {
+      "date": "2026-12-11T11:35:07.741Z",
+      "version": "0.2.1"
+    },
     {
       "date": "2026-12-09T22:13:14.985Z",
       "version": "0.2.0"

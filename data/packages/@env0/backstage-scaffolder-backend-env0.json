@@ -14,14 +14,22 @@
   ],
   "name": "@env0/backstage-scaffolder-backend-env0",
   "plugin_id": "scaffolder",
-  "readme": "",
+  "readme": "# env0 Scaffolded Backend Module\n\n## Prerequisites\n\n### env0 Access Token\n\nPlease refer to the root [README](https://github.com/env0/env0-backstage-plugin/blob/main/README.md#authentication) for instructions on how to set up the env0 access token.\n\n## Getting Started\n\n#### 1. Install the plugin into your Backstage instance:\n\n```bash\n# From your Backstage root directory\nyarn --cwd packages/backend add @env0/backstage-scaffolder-backend-env0\n```\n\n#### 2. Configure the plugin in your Backstage instance ([docs](https://backstage.io/docs/features/software-templates/writing-custom-actions/#registering-custom-actions)):\n\n```ts\n// In packages/backend/src/index.ts\nconst backend = createBackend();\nbackend.add(import('@env0/backstage-scaffolder-backend-env0'));\n```\n\n## Available Actions\n\n### env0 Environment Create\n\nCreate a new env0 environment.\n\n`env0:environment:create`\n\n#### Inputs\n\n| Input      | Description                                           | Type                      | Required |\n| ---------- | ----------------------------------------------------- | ------------------------- | -------- |\n| name       | The name of the environment to be created.            | string                    | Yes      |\n| projectId  | The Project ID in which to create the environment.    | string                    | Yes      |\n| templateId | The Template ID from which to create the environment. | string                    | Yes      |\n| comment    | A comment to the initial deployment.                  | string                    | No       |\n| variables  | A list of variables to add to the environment.        | array(env0VariableObject) | No       |\n\nThe `env0VariableObject` schema is defined as:\n\n```ts\n{\n  id?: string; // Optional. The variable id. Used to update an existing variable.\n  name: string; // The variable name.\n  value: string; // The variable value.\n}\n```\n\n#### Outputs\n\n| Output         | Description                                                  |\n| -------------- | ------------------------------------------------------------ |\n| environmentId  | The environment's ID.                                        |\n| organizationId | The ID of the organization to which the environment belongs. |\n| environmentUrl | The environment's URL.                                       |\n\n#### Example\n\n```yaml\nsteps:\n  - id: create-env0-environment\n    name: Create env0 Environment\n    action: env0:environment:create\n    input:\n      name: my-env\n      projectId: my-project-id\n      templateId: my-template-id\n      comment: Initial deployment\n      variables:\n        - name: MY_VAR\n          value: my-value\n```\n\n### env0 Environment Redeploy\n\nRedeploy an existing env0 environment.\n\n`env0:environment:redeploy`\n\n#### Inputs\n\n| Input     | Description                                           | Type                      | Required |\n| --------- | ----------------------------------------------------- | ------------------------- | -------- |\n| id        | The environment's ID to redeploy.                     | string                    | Yes      |\n| comment   | A comment to the new deployment.                      | string                    | No       |\n| variables | A list of variables to add/modify to the environment. | array(env0VariableObject) | No       |\n\n### Outputs\n\n| Output        | Description                      |\n| ------------- | -------------------------------- |\n| environmentId | The environment's ID.            |\n| deploymentId  | The newly created deployment ID. |\n| deploymentUrl | The deployment's URL.            |\n\n#### Example\n\n```yaml\nsteps:\n  - id: redeploy-env0-environment\n    name: Redeploy env0 Environment\n    action: env0:environment:redeploy\n    input:\n      id: my-env-id\n      comment: New deployment\n      variables:\n        - name: MY_VAR\n          value: my-new-value\n```\n",
   "repository": "https://github.com/env0/env0-backstage-plugin",
   "role": "backend-plugin-module",
   "scope": "@env0",
-  "updated": "2025-02-11T13:53:50.356Z",
-  "version": "0.2.1",
-  "version_count": 3,
+  "updated": "2026-12-11T18:05:36.330Z",
+  "version": "0.2.3",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2026-12-11T18:05:36.330Z",
+      "version": "0.2.3"
+    },
+    {
+      "date": "2026-12-11T09:16:39.683Z",
+      "version": "0.2.2"
+    },
     {
       "date": "2025-02-11T13:53:50.356Z",
       "version": "0.2.1"

@@ -19,10 +19,14 @@
   "repository": "https://github.com/acarmisc/backstage-plugin-ai-agents/tree/HEAD/packages/plugin-ai-agents-backend",
   "role": "backend-plugin",
   "scope": "@acarmisc",
-  "updated": "2026-10-11T09:03:24.914Z",
-  "version": "0.9.9",
-  "version_count": 22,
+  "updated": "2026-12-11T21:32:48.308Z",
+  "version": "0.9.10",
+  "version_count": 23,
   "versions": [
+    {
+      "date": "2026-12-11T21:32:48.308Z",
+      "version": "0.9.10"
+    },
     {
       "date": "2026-10-11T09:03:24.914Z",
       "version": "0.9.9"
@@ -78,10 +82,6 @@
     {
       "date": "2026-09-19T12:43:49.412Z",
       "version": "0.7.0"
-    },
-    {
-      "date": "2026-08-25T10:37:37.458Z",
-      "version": "0.6.0"
     }
   ]
 }

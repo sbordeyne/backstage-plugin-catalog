@@ -19,10 +19,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/tech-insights/plugins/tech-insights-maturity",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-05T09:40:44.218Z",
-  "version": "0.10.1",
-  "version_count": 20,
+  "updated": "2026-12-11T15:50:16.844Z",
+  "version": "0.10.2",
+  "version_count": 21,
   "versions": [
+    {
+      "date": "2026-12-11T15:50:16.844Z",
+      "version": "0.10.2"
+    },
     {
       "date": "2026-11-05T09:40:44.218Z",
       "version": "0.10.1"
@@ -78,10 +82,6 @@
     {
       "date": "2025-10-27T08:21:16.662Z",
       "version": "0.5.0"
-    },
-    {
-      "date": "2025-08-22T21:11:37.817Z",
-      "version": "0.4.1"
     }
   ]
 }

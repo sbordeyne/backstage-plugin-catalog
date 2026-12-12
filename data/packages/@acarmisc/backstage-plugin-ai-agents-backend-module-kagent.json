@@ -19,10 +19,14 @@
   "repository": "https://github.com/acarmisc/backstage-plugin-ai-agents/tree/HEAD/packages/plugin-ai-agents-backend-module-kagent",
   "role": "backend-plugin-module",
   "scope": "@acarmisc",
-  "updated": "2026-10-11T18:54:02.316Z",
-  "version": "0.3.5",
-  "version_count": 8,
+  "updated": "2026-12-11T21:31:58.563Z",
+  "version": "0.3.6",
+  "version_count": 9,
   "versions": [
+    {
+      "date": "2026-12-11T21:31:58.563Z",
+      "version": "0.3.6"
+    },
     {
       "date": "2026-10-11T18:54:02.316Z",
       "version": "0.3.5"

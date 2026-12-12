@@ -20,10 +20,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/scorecard/plugins/scorecard",
   "role": "frontend-plugin",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-12-02T13:51:24.204Z",
-  "version": "4.7.0",
-  "version_count": 44,
+  "updated": "2026-12-11T16:15:01.976Z",
+  "version": "4.8.0",
+  "version_count": 45,
   "versions": [
+    {
+      "date": "2026-12-11T16:15:01.976Z",
+      "version": "4.8.0"
+    },
     {
       "date": "2026-12-02T13:51:24.204Z",
       "version": "4.7.0"
@@ -79,10 +83,6 @@
     {
       "date": "2026-08-03T16:16:43.329Z",
       "version": "4.0.0"
-    },
-    {
-      "date": "2026-07-31T15:41:11.960Z",
-      "version": "3.0.1"
     }
   ]
 }
