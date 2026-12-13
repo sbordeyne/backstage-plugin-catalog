@@ -15,10 +15,14 @@
   "repository": "https://github.com/acarmisc/backstage-plugin-ai-conversation",
   "role": "frontend-plugin",
   "scope": "@acarmisc",
-  "updated": "2026-12-11T21:26:25.716Z",
-  "version": "0.20.4",
-  "version_count": 20,
+  "updated": "2026-12-12T20:04:34.095Z",
+  "version": "0.21.0",
+  "version_count": 21,
   "versions": [
+    {
+      "date": "2026-12-12T20:04:34.095Z",
+      "version": "0.21.0"
+    },
     {
       "date": "2026-12-11T21:26:25.716Z",
       "version": "0.20.4"
@@ -74,10 +78,6 @@
     {
       "date": "2026-09-04T08:07:11.329Z",
       "version": "0.14.1"
-    },
-    {
-      "date": "2026-09-04T07:03:43.017Z",
-      "version": "0.14.0"
     }
   ]
 }

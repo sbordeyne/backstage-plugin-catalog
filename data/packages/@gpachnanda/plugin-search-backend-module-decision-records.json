@@ -1,0 +1,38 @@
+{
+  "author": "",
+  "created": "2026-12-13T01:37:15.859Z",
+  "deprecated": "",
+  "description": "Search collator that indexes ADRs and RFCs, including the text inside their diagrams, so they can be found in Backstage search",
+  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "keywords": [
+    "adr",
+    "backstage",
+    "backstage-plugin",
+    "decision-records",
+    "rfc",
+    "search"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "gpachnanda"
+  ],
+  "name": "@gpachnanda/plugin-search-backend-module-decision-records",
+  "plugin_id": "search",
+  "readme": "# Search module for decision records\n\nAdds a Backstage search collator for ADRs and RFCs. It indexes the title, the text, the status, the owner, the git activity and the text inside diagrams, so a search for \"kafka\" also finds a record whose diagram has a box labelled \"Kafka\".\n\nThis module is optional. The other decision-records packages do not depend on search.\n\n## Install\n\n```bash\nyarn --cwd packages/backend add @gpachnanda/plugin-search-backend-module-decision-records\n```\n\n```ts title=\"packages/backend/src/index.ts\"\nbackend.add(import('@backstage/plugin-search-backend'));\nbackend.add(\n  import('@gpachnanda/plugin-search-backend-module-decision-records'),\n);\n```\n\n## What it does\n\n- Reads the ADR and RFC entities from the catalog, 500 at a time.\n- Asks the decision-records backend for the health score of each record, 100 at a time, and for the text of the records that changed. A record whose content hash has not changed keeps its text from the last run, so git is not read again.\n- Indexes two document types, `adr` and `rfc`. Each document carries the entity reference, so search shows a record only to people who can read it.\n\nThe run repeats every 30 minutes. Change it under `decisionRecords.search.schedule`:\n\n```yaml\ndecisionRecords:\n  search:\n    schedule:\n      frequency: { minutes: 10 }\n      timeout: { minutes: 15 }\n```\n\n## Show each record once\n\nBackstage's catalog collator indexes every catalog entity, including the ADR and RFC entities, so each record would appear twice: once from the catalog and once from this module, which adds the status, the repository and the diagram text. Limit the catalog collator to the other kinds:\n\n```yaml\nsearch:\n  collators:\n    catalog:\n      filter:\n        kind:\n          [\n            Component,\n            API,\n            System,\n            Domain,\n            Resource,\n            Group,\n            User,\n            Location,\n            Template,\n          ]\n```\n\nAdd any kinds of your own to that list.\n\n## Using it with plugin-adr\n\n`@backstage-community/plugin-adr` also shows results of the type `adr`, and it claims ours. In your app configuration, switch its result item off so the decision-records one shows the status, the repository and diagram matches. Do not run plugin-adr's search collator next to this one, because both index the type `adr`.\n\n```yaml\napp:\n  extensions:\n    - search-result-list-item:adr: false\n```\n\nThe module holds no comment text, no login and no secret.\n",
+  "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/search-backend-module-decision-records",
+  "role": "backend-plugin-module",
+  "scope": "@gpachnanda",
+  "updated": "2026-12-13T01:38:52.078Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-13T01:38:52.078Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-13T01:37:15.859Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

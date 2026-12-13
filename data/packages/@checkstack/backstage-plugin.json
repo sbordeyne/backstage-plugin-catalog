@@ -1,0 +1,31 @@
+{
+  "author": "",
+  "created": "2026-12-12T15:33:58.015Z",
+  "deprecated": "",
+  "description": "Checkstack frontend plugin for Backstage (New Frontend System): the entity tab, the status card, home page widgets, the setup checker, the Connect Checkstack flow, the link review view and the BUI-only widget renderer.",
+  "homepage": "",
+  "keywords": [],
+  "license": "Elastic-2.0",
+  "maintainers": [
+    "enyineer"
+  ],
+  "name": "@checkstack/backstage-plugin",
+  "plugin_id": "checkstack",
+  "readme": "",
+  "repository": "https://github.com/enyineer/checkstack-backstage/tree/HEAD/plugins/plugin",
+  "role": "frontend-plugin",
+  "scope": "@checkstack",
+  "updated": "2026-12-12T15:38:05.359Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-12T15:38:05.359Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-12T15:33:58.015Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

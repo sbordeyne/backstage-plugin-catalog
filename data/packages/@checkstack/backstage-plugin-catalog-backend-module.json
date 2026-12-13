@@ -1,0 +1,31 @@
+{
+  "author": "",
+  "created": "2026-12-12T15:33:55.583Z",
+  "deprecated": "",
+  "description": "Checkstack catalog backend module for Backstage: a catalog processor that reads the checkstack.dev/system-id and checkstack.dev/import annotations and makes no external calls.",
+  "homepage": "",
+  "keywords": [],
+  "license": "Elastic-2.0",
+  "maintainers": [
+    "enyineer"
+  ],
+  "name": "@checkstack/backstage-plugin-catalog-backend-module",
+  "plugin_id": "catalog",
+  "readme": "",
+  "repository": "https://github.com/enyineer/checkstack-backstage/tree/HEAD/plugins/catalog-backend-module",
+  "role": "backend-plugin-module",
+  "scope": "@checkstack",
+  "updated": "2026-12-12T15:36:02.014Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-12T15:36:02.014Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-12T15:33:55.583Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}
