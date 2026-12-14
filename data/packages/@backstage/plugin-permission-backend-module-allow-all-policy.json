@@ -19,8 +19,12 @@
   "scope": "@backstage",
   "updated": "2026-11-17T21:19:49.652Z",
   "version": "0.2.25",
-  "version_count": 984,
+  "version_count": 985,
   "versions": [
+    {
+      "date": "2026-12-08T18:00:18.634Z",
+      "version": "0.2.26-next.1"
+    },
     {
       "date": "2026-11-25T13:27:38.560Z",
       "version": "0.2.26-next.0"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-28T03:20:08.231Z",
       "version": "0.0.0-nightly-20260928023907"
-    },
-    {
-      "date": "2026-09-27T03:13:56.988Z",
-      "version": "0.0.0-nightly-20260927023342"
     }
   ]
 }

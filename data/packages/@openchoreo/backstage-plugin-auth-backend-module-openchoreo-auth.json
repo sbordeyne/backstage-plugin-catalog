@@ -16,10 +16,14 @@
   "repository": "https://github.com/openchoreo/backstage-plugins/tree/HEAD/plugins/auth-backend-module-openchoreo-auth",
   "role": "backend-plugin-module",
   "scope": "@openchoreo",
-  "updated": "2026-12-02T08:20:01.823Z",
-  "version": "1.3.4",
-  "version_count": 23,
+  "updated": "2026-12-14T04:49:19.891Z",
+  "version": "1.3.5",
+  "version_count": 24,
   "versions": [
+    {
+      "date": "2026-12-14T04:49:19.891Z",
+      "version": "1.3.5"
+    },
     {
       "date": "2026-12-02T08:20:01.823Z",
       "version": "1.3.4"
@@ -75,10 +79,6 @@
     {
       "date": "2026-09-01T08:29:26.127Z",
       "version": "1.2.1"
-    },
-    {
-      "date": "2026-09-01T08:29:21.180Z",
-      "version": "1.2.0"
     }
   ]
 }
