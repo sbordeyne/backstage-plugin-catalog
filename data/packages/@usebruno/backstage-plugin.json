@@ -1,0 +1,38 @@
+{
+  "author": "",
+  "created": "2026-12-14T12:50:48.823Z",
+  "deprecated": "",
+  "description": "Browse, add and manage Bruno API collections in the Backstage catalog, on the new or legacy frontend system",
+  "homepage": "https://github.com/usebruno/bruno-backstage-plugin/tree/main/plugins/bruno#readme",
+  "keywords": [
+    "api",
+    "backstage",
+    "backstage-plugin",
+    "bruno"
+  ],
+  "license": "MIT",
+  "maintainers": [
+    "anoopmd",
+    "bijin-bruno",
+    "sid-bruno"
+  ],
+  "name": "@usebruno/backstage-plugin",
+  "plugin_id": "bruno",
+  "readme": "",
+  "repository": "https://github.com/usebruno/bruno-backstage-plugin/tree/HEAD/plugins/bruno",
+  "role": "frontend-plugin",
+  "scope": "@usebruno",
+  "updated": "2026-12-14T12:54:57.391Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-14T12:54:57.391Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-14T12:50:48.823Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

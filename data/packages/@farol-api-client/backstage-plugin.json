@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-14T09:10:56.527Z",
+  "deprecated": "",
+  "description": "Farol API client as a Backstage frontend plugin",
+  "homepage": "",
+  "keywords": [],
+  "license": "MIT",
+  "maintainers": [
+    "jogomes"
+  ],
+  "name": "@farol-api-client/backstage-plugin",
+  "plugin_id": "farol",
+  "readme": "ERROR: No README data found!",
+  "repository": "",
+  "role": "frontend-plugin",
+  "scope": "@farol-api-client",
+  "updated": "2026-12-14T15:30:16.126Z",
+  "version": "0.4.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-14T15:30:16.126Z",
+      "version": "0.4.0"
+    },
+    {
+      "date": "2026-12-14T09:13:34.554Z",
+      "version": "0.3.0"
+    },
+    {
+      "date": "2026-12-14T09:10:56.527Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -20,10 +20,14 @@
   "repository": "https://github.com/grafana/backstage-plugin-grafana-catalog",
   "role": "backend-plugin-module",
   "scope": "@grafana",
-  "updated": "2026-11-25T19:22:08.115Z",
-  "version": "0.6.1",
-  "version_count": 14,
+  "updated": "2026-12-15T03:01:23.965Z",
+  "version": "0.7.0",
+  "version_count": 15,
   "versions": [
+    {
+      "date": "2026-12-15T03:01:23.965Z",
+      "version": "0.7.0"
+    },
     {
       "date": "2026-11-25T19:22:08.115Z",
       "version": "0.6.1"

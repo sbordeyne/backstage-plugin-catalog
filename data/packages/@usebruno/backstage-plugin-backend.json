@@ -1,0 +1,39 @@
+{
+  "author": "",
+  "created": "2026-12-14T12:56:37.717Z",
+  "deprecated": "",
+  "description": "Bruno backend plugin for Backstage",
+  "homepage": "https://github.com/usebruno/bruno-backstage-plugin/tree/main/plugins/bruno-backend#readme",
+  "keywords": [
+    "api",
+    "backstage",
+    "backstage-plugin",
+    "bruno",
+    "openapi"
+  ],
+  "license": "MIT",
+  "maintainers": [
+    "anoopmd",
+    "bijin-bruno",
+    "sid-bruno"
+  ],
+  "name": "@usebruno/backstage-plugin-backend",
+  "plugin_id": "bruno",
+  "readme": "",
+  "repository": "https://github.com/usebruno/bruno-backstage-plugin/tree/HEAD/plugins/bruno-backend",
+  "role": "backend-plugin",
+  "scope": "@usebruno",
+  "updated": "2026-12-14T12:59:14.874Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-14T12:59:14.874Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-14T12:56:37.717Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

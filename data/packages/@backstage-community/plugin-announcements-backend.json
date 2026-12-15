@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/announcements/plugins/announcements-backend",
   "role": "backend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-10-19T12:23:54.187Z",
-  "version": "0.30.0",
-  "version_count": 43,
+  "updated": "2026-12-15T02:27:41.144Z",
+  "version": "0.31.0",
+  "version_count": 44,
   "versions": [
+    {
+      "date": "2026-12-15T02:27:41.144Z",
+      "version": "0.31.0"
+    },
     {
       "date": "2026-10-19T12:23:54.187Z",
       "version": "0.30.0"
@@ -74,10 +78,6 @@
     {
       "date": "2026-02-03T20:07:30.469Z",
       "version": "0.21.0"
-    },
-    {
-      "date": "2026-01-28T07:13:58.078Z",
-      "version": "0.20.0"
     }
   ]
 }

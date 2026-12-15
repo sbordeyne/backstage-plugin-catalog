@@ -21,10 +21,14 @@
   "repository": "https://github.com/Worked-Fine-In-Dev/weirkey/tree/HEAD/backstage-plugin",
   "role": "frontend-plugin",
   "scope": "",
-  "updated": "2026-12-14T02:21:38.799Z",
-  "version": "0.2.3",
-  "version_count": 4,
+  "updated": "2026-12-15T00:22:39.155Z",
+  "version": "0.3.0",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2026-12-15T00:22:39.155Z",
+      "version": "0.3.0"
+    },
     {
       "date": "2026-12-14T02:21:38.799Z",
       "version": "0.2.3"

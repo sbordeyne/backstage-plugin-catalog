@@ -17,14 +17,30 @@
   ],
   "name": "@gpachnanda/plugin-decision-records",
   "plugin_id": "decision-records",
-  "readme": "# @gpachnanda/plugin-decision-records\n\nFrontend for decision records (ADRs and RFCs), for the new Backstage frontend system.\n\n- **Decisions page** at `/decisions`, with sub-pages Explore, Dashboard, Health, Adoption, Engagement and Quality.\n- **Record page** (entity tab) for ADR and RFC entities: facts, health with reasons, the document from git, activity, relations. \"Decided on\" comes from the record, else from git, and says which.\n- On an accepted decision, the repositories it was about and a before and after view of their pull request flow.\n- Cards for entities that decisions can be about, and two home page widgets.\n- Search results for ADRs and RFCs, with the status as text and a note when a diagram matched. Needs the [search module](https://github.com/gautampachnanda101/backstage-plugins/tree/main/plugins/search-backend-module-decision-records) to index them.\n- Needs `@gpachnanda/plugin-decision-records-backend` and the catalog module. Reads the organisation tree through the backend; install `plugin-org-units` to edit it.\n\nUses only public Backstage APIs and never changes other plugins (ADR023). Every visual has a text form, and tests run an accessibility check (ADR017).\n\n## Install\n\n```sh\nyarn --cwd packages/app add @gpachnanda/plugin-decision-records\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
+  "readme": "# @gpachnanda/plugin-decision-records\n\nFrontend for decision records (ADRs and RFCs), for the new Backstage frontend system.\n\n- **Decisions page** at `/decisions`, with sub-pages Explore, Dashboard, Attention, Health, Adoption, Engagement and Quality.\n- **Record page** (entity tab) for ADR and RFC entities: facts, health with reasons, the document from git, activity, relations. \"Decided on\" comes from the record, else from git, and says which.\n- On an accepted decision, the repositories it was about and a before and after view of their pull request flow.\n- Cards for entities that decisions can be about, and two home page widgets.\n- Search results for ADRs and RFCs, with the status as text and a note when a diagram matched. Needs the [search module](https://github.com/gautampachnanda101/backstage-plugins/tree/main/plugins/search-backend-module-decision-records) to index them.\n- Needs `@gpachnanda/plugin-decision-records-backend` and the catalog module. Reads the organisation tree through the backend; install `plugin-org-units` to edit it.\n\nUses only public Backstage APIs and never changes other plugins (ADR023). Every visual has a text form, and tests run an accessibility check (ADR017).\n\n## Install\n\n```sh\nyarn --cwd packages/app add @gpachnanda/plugin-decision-records\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
   "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/decision-records",
   "role": "frontend-plugin",
   "scope": "@gpachnanda",
-  "updated": "2026-12-13T19:06:45.874Z",
-  "version": "0.5.3",
-  "version_count": 12,
+  "updated": "2026-12-14T20:55:26.818Z",
+  "version": "0.6.3",
+  "version_count": 16,
   "versions": [
+    {
+      "date": "2026-12-14T20:55:26.818Z",
+      "version": "0.6.3"
+    },
+    {
+      "date": "2026-12-14T17:34:04.606Z",
+      "version": "0.6.2"
+    },
+    {
+      "date": "2026-12-14T13:02:57.306Z",
+      "version": "0.6.1"
+    },
+    {
+      "date": "2026-12-14T10:02:24.880Z",
+      "version": "0.6.0"
+    },
     {
       "date": "2026-12-13T19:06:45.874Z",
       "version": "0.5.3"
@@ -68,10 +84,6 @@
     {
       "date": "2026-12-04T21:25:04.457Z",
       "version": "0.0.0"
-    },
-    {
-      "date": "2026-12-04T21:23:48.687Z",
-      "version": "0.0.0-stage"
     }
   ]
 }

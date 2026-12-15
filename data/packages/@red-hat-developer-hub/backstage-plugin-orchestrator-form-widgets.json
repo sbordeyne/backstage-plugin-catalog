@@ -27,10 +27,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/orchestrator/plugins/orchestrator-form-widgets",
   "role": "frontend-plugin",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-12-09T16:16:13.748Z",
-  "version": "2.6.1",
-  "version_count": 70,
+  "updated": "2026-12-14T13:59:02.764Z",
+  "version": "2.6.2",
+  "version_count": 71,
   "versions": [
+    {
+      "date": "2026-12-14T13:59:02.764Z",
+      "version": "2.6.2"
+    },
     {
       "date": "2026-12-09T16:16:13.748Z",
       "version": "2.6.1"
@@ -86,10 +90,6 @@
     {
       "date": "2026-07-27T06:11:30.189Z",
       "version": "1.12.0"
-    },
-    {
-      "date": "2026-07-17T12:54:45.546Z",
-      "version": "1.11.3"
     }
   ]
 }
