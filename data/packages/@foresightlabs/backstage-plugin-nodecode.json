@@ -1,0 +1,37 @@
+{
+  "author": "",
+  "created": "2026-12-15T12:10:03.161Z",
+  "deprecated": "",
+  "description": "Backstage frontend plugin for Nodecode Cyber v1: ask an OpenAI-compatible LLM from a page in the developer portal",
+  "homepage": "",
+  "keywords": [
+    "ai",
+    "backstage",
+    "backstage-plugin",
+    "llm",
+    "nodecode"
+  ],
+  "license": "MIT",
+  "maintainers": [
+    "foresightlabs"
+  ],
+  "name": "@foresightlabs/backstage-plugin-nodecode",
+  "plugin_id": "",
+  "readme": "# @foresightlabs/backstage-plugin-nodecode\n\nA [Backstage](https://backstage.io) frontend plugin for [Nodecode Cyber v1](https://nodecode.ai/cyber), an OpenAI-compatible chat completions API (abliterated DeepSeek V4.1 Flash, 1M context, zero data retention).\n\nIt adds a Nodecode page to the developer portal: type a prompt, the plugin calls the Backstage proxy and shows the answer.\n\n## Install\n\n```sh\nyarn --cwd packages/app add @foresightlabs/backstage-plugin-nodecode\n```\n\n## Configure the proxy\n\nAdd a proxy endpoint to `app-config.yaml` so the API key stays on the backend:\n\n```yaml\nproxy:\n  endpoints:\n    '/nodecode':\n      target: https://api.nodecode.ai/v1\n      headers:\n        Authorization: Bearer ${NODECODE_API_KEY}\n```\n\nSet `NODECODE_API_KEY` to a key from https://nodecode.ai/account/keys.\n\n## Add the page\n\nIn `packages/app/src/App.tsx`:\n\n```tsx\nimport { NodecodePage } from '@foresightlabs/backstage-plugin-nodecode';\n\n<Route path=\"/nodecode\" element={<NodecodePage />} />\n```\n\n## License\n\nMIT\n",
+  "repository": "",
+  "role": "frontend-plugin",
+  "scope": "@foresightlabs",
+  "updated": "2026-12-15T12:12:40.190Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-15T12:12:40.190Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-15T12:10:03.161Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

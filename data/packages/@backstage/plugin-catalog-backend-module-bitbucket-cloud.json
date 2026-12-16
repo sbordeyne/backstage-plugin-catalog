@@ -19,10 +19,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/catalog-backend-module-bitbucket-cloud",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:12:59.621Z",
-  "version": "0.5.17",
-  "version_count": 1544,
+  "updated": "2026-12-15T21:01:28.782Z",
+  "version": "0.5.18",
+  "version_count": 1545,
   "versions": [
+    {
+      "date": "2026-12-15T21:01:28.782Z",
+      "version": "0.5.18"
+    },
     {
       "date": "2026-12-08T17:55:04.221Z",
       "version": "0.5.18-next.2"
@@ -78,10 +82,6 @@
     {
       "date": "2026-10-27T17:30:14.001Z",
       "version": "0.5.17-next.0"
-    },
-    {
-      "date": "2026-10-27T02:57:10.824Z",
-      "version": "0.0.0-nightly-20261027023041"
     }
   ]
 }

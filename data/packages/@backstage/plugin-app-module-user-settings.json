@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/app-module-user-settings",
   "role": "frontend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:09:22.622Z",
-  "version": "0.1.4",
-  "version_count": 96,
+  "updated": "2026-12-15T20:58:03.404Z",
+  "version": "0.1.5",
+  "version_count": 97,
   "versions": [
+    {
+      "date": "2026-12-15T20:58:03.404Z",
+      "version": "0.1.5"
+    },
     {
       "date": "2026-12-08T17:51:08.280Z",
       "version": "0.1.5-next.2"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-27T02:54:23.982Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T16:51:03.263Z",
-      "version": "0.1.3"
     }
   ]
 }

@@ -17,10 +17,18 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/notifications-backend-module-email",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:21:01.912Z",
-  "version": "0.3.27",
-  "version_count": 781,
+  "updated": "2026-12-15T21:09:11.550Z",
+  "version": "0.3.28",
+  "version_count": 783,
   "versions": [
+    {
+      "date": "2026-12-15T21:09:11.550Z",
+      "version": "0.3.28"
+    },
+    {
+      "date": "2026-12-08T17:59:45.497Z",
+      "version": "0.3.28-next.1"
+    },
     {
       "date": "2026-11-25T13:28:20.763Z",
       "version": "0.3.28-next.0"
@@ -72,14 +80,6 @@
     {
       "date": "2026-10-27T03:01:34.853Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T17:00:53.790Z",
-      "version": "0.3.26"
-    },
-    {
-      "date": "2026-09-29T12:35:05.940Z",
-      "version": "0.3.26-next.1"
     }
   ]
 }

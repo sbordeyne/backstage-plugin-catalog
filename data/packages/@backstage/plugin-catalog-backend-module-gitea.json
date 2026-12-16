@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/catalog-backend-module-gitea",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:14:50.502Z",
-  "version": "0.1.18",
-  "version_count": 437,
+  "updated": "2026-12-15T21:02:41.013Z",
+  "version": "0.1.19",
+  "version_count": 438,
   "versions": [
+    {
+      "date": "2026-12-15T21:02:41.013Z",
+      "version": "0.1.19"
+    },
     {
       "date": "2026-12-08T17:56:28.417Z",
       "version": "0.1.19-next.2"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-27T02:58:46.964Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T16:56:24.627Z",
-      "version": "0.1.17"
     }
   ]
 }

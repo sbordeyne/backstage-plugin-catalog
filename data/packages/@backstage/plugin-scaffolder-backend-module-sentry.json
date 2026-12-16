@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/scaffolder-backend-module-sentry",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:22:10.815Z",
-  "version": "0.4.2",
-  "version_count": 1325,
+  "updated": "2026-12-15T21:14:04.998Z",
+  "version": "0.4.3",
+  "version_count": 1326,
   "versions": [
+    {
+      "date": "2026-12-15T21:14:04.998Z",
+      "version": "0.4.3"
+    },
     {
       "date": "2026-12-08T18:04:10.020Z",
       "version": "0.4.3-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-20T17:06:29.259Z",
       "version": "0.4.1"
-    },
-    {
-      "date": "2026-09-29T12:38:05.983Z",
-      "version": "0.4.1-next.1"
     }
   ]
 }

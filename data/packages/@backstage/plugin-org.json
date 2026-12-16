@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/org",
   "role": "frontend-plugin",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:19:54.538Z",
-  "version": "0.8.1",
-  "version_count": 1859,
+  "updated": "2026-12-15T21:10:36.529Z",
+  "version": "0.8.2",
+  "version_count": 1860,
   "versions": [
+    {
+      "date": "2026-12-15T21:10:36.529Z",
+      "version": "0.8.2"
+    },
     {
       "date": "2026-12-08T18:00:54.512Z",
       "version": "0.8.2-next.2"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-27T17:37:51.008Z",
       "version": "0.8.1-next.0"
-    },
-    {
-      "date": "2026-10-27T03:01:55.625Z",
-      "version": "0.0.0-nightly-20261027023041"
     }
   ]
 }

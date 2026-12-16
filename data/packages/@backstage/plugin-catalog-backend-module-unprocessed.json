@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/catalog-backend-module-unprocessed",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:15:53.054Z",
-  "version": "0.6.18",
-  "version_count": 1137,
+  "updated": "2026-12-15T21:03:26.624Z",
+  "version": "0.6.19",
+  "version_count": 1138,
   "versions": [
+    {
+      "date": "2026-12-15T21:03:26.624Z",
+      "version": "0.6.19"
+    },
     {
       "date": "2026-12-08T17:58:34.889Z",
       "version": "0.6.19-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-20T16:54:18.666Z",
       "version": "0.6.17"
-    },
-    {
-      "date": "2026-09-29T12:31:22.276Z",
-      "version": "0.6.17-next.1"
     }
   ]
 }

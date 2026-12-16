@@ -17,10 +17,18 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/mui-to-bui",
   "role": "frontend-plugin",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:20:43.529Z",
-  "version": "0.2.13",
-  "version_count": 340,
+  "updated": "2026-12-15T21:09:34.614Z",
+  "version": "0.2.14",
+  "version_count": 342,
   "versions": [
+    {
+      "date": "2026-12-15T21:09:34.614Z",
+      "version": "0.2.14"
+    },
+    {
+      "date": "2026-12-08T18:00:43.010Z",
+      "version": "0.2.14-next.1"
+    },
     {
       "date": "2026-12-01T17:30:42.232Z",
       "version": "0.2.14-next.0"
@@ -72,14 +80,6 @@
     {
       "date": "2026-10-27T03:02:54.595Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T16:59:40.591Z",
-      "version": "0.2.12"
-    },
-    {
-      "date": "2026-10-13T16:18:01.412Z",
-      "version": "0.2.12-next.2"
     }
   ]
 }

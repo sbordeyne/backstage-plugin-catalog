@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/argocd/plugins/argocd-node",
   "role": "node-library",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T10:42:23.561Z",
-  "version": "1.5.1",
-  "version_count": 9,
+  "updated": "2026-12-15T09:42:24.535Z",
+  "version": "1.6.0",
+  "version_count": 10,
   "versions": [
+    {
+      "date": "2026-12-15T09:42:24.535Z",
+      "version": "1.6.0"
+    },
     {
       "date": "2026-11-25T10:42:23.561Z",
       "version": "1.5.1"

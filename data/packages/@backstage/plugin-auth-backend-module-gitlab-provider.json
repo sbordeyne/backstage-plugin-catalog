@@ -17,10 +17,18 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/auth-backend-module-gitlab-provider",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:10:52.307Z",
-  "version": "0.4.9",
-  "version_count": 1017,
+  "updated": "2026-12-15T20:58:08.636Z",
+  "version": "0.4.10",
+  "version_count": 1019,
   "versions": [
+    {
+      "date": "2026-12-15T20:58:08.636Z",
+      "version": "0.4.10"
+    },
+    {
+      "date": "2026-12-08T17:56:30.325Z",
+      "version": "0.4.10-next.1"
+    },
     {
       "date": "2026-11-25T13:18:44.260Z",
       "version": "0.4.10-next.0"
@@ -72,14 +80,6 @@
     {
       "date": "2026-09-29T12:25:39.375Z",
       "version": "0.4.8-next.1"
-    },
-    {
-      "date": "2026-09-28T03:08:51.210Z",
-      "version": "0.0.0-nightly-20260928023907"
-    },
-    {
-      "date": "2026-09-27T03:02:21.566Z",
-      "version": "0.0.0-nightly-20260927023342"
     }
   ]
 }

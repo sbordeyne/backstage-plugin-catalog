@@ -1,0 +1,37 @@
+{
+  "author": "",
+  "created": "2026-12-15T16:13:27.367Z",
+  "deprecated": "",
+  "description": "Optional Backstage AI chat backend module that provides per-user personal memory storage, lifecycle management, background extraction, and ContextProvider injection.",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/main/plugins/ai-chat-backend-module-memory",
+  "keywords": [
+    "ai",
+    "backstage",
+    "chat",
+    "memory",
+    "personal-memory"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-ai-chat-backend-module-memory",
+  "plugin_id": "ai-chat",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/HEAD/plugins/ai-chat-backend-module-memory",
+  "role": "backend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-15T16:17:35.889Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-15T16:17:35.889Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-15T16:13:27.367Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

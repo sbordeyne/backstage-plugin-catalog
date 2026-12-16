@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/scaffolder-backend-module-yeoman",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:25:12.226Z",
-  "version": "0.4.28",
-  "version_count": 1689,
+  "updated": "2026-12-15T21:14:52.749Z",
+  "version": "0.4.29",
+  "version_count": 1690,
   "versions": [
+    {
+      "date": "2026-12-15T21:14:52.749Z",
+      "version": "0.4.29"
+    },
     {
       "date": "2026-12-08T18:03:04.798Z",
       "version": "0.4.29-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-20T17:07:18.564Z",
       "version": "0.4.27"
-    },
-    {
-      "date": "2026-09-29T12:38:11.495Z",
-      "version": "0.4.27-next.1"
     }
   ]
 }

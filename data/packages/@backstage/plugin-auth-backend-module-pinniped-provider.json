@@ -17,10 +17,18 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/auth-backend-module-pinniped-provider",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:11:43.208Z",
-  "version": "0.3.20",
-  "version_count": 952,
+  "updated": "2026-12-15T21:00:37.456Z",
+  "version": "0.3.21",
+  "version_count": 954,
   "versions": [
+    {
+      "date": "2026-12-15T21:00:37.456Z",
+      "version": "0.3.21"
+    },
+    {
+      "date": "2026-12-08T17:53:44.448Z",
+      "version": "0.3.21-next.1"
+    },
     {
       "date": "2026-11-25T13:20:38.573Z",
       "version": "0.3.21-next.0"
@@ -72,14 +80,6 @@
     {
       "date": "2026-09-29T12:28:47.282Z",
       "version": "0.3.19-next.1"
-    },
-    {
-      "date": "2026-09-28T03:09:32.414Z",
-      "version": "0.0.0-nightly-20260928023907"
-    },
-    {
-      "date": "2026-09-27T03:06:54.609Z",
-      "version": "0.0.0-nightly-20260927023342"
     }
   ]
 }

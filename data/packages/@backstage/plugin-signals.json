@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/signals",
   "role": "frontend-plugin",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:24:34.434Z",
-  "version": "0.0.37",
-  "version_count": 860,
+  "updated": "2026-12-15T21:16:57.776Z",
+  "version": "0.0.38",
+  "version_count": 861,
   "versions": [
+    {
+      "date": "2026-12-15T21:16:57.776Z",
+      "version": "0.0.38"
+    },
     {
       "date": "2026-12-08T18:04:29.341Z",
       "version": "0.0.38-next.2"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-27T03:06:40.485Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T17:08:58.261Z",
-      "version": "0.0.36"
     }
   ]
 }

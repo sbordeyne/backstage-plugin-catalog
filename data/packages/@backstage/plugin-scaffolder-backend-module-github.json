@@ -17,10 +17,18 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/scaffolder-backend-module-github",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-18T11:58:05.825Z",
-  "version": "0.10.4",
-  "version_count": 984,
+  "updated": "2026-12-15T21:12:54.902Z",
+  "version": "0.10.5",
+  "version_count": 986,
   "versions": [
+    {
+      "date": "2026-12-15T21:12:54.902Z",
+      "version": "0.10.5"
+    },
+    {
+      "date": "2026-12-08T18:02:16.814Z",
+      "version": "0.10.5-next.2"
+    },
     {
       "date": "2026-12-01T17:32:56.809Z",
       "version": "0.10.5-next.1"
@@ -72,14 +80,6 @@
     {
       "date": "2026-10-29T03:07:42.824Z",
       "version": "0.0.0-nightly-20261029022347"
-    },
-    {
-      "date": "2026-10-28T03:06:06.170Z",
-      "version": "0.0.0-nightly-20261028022344"
-    },
-    {
-      "date": "2026-10-27T17:39:23.777Z",
-      "version": "0.10.2-next.0"
     }
   ]
 }

@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/scaffolder-backend-module-confluence-to-markdown",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:21:53.738Z",
-  "version": "0.3.28",
-  "version_count": 1253,
+  "updated": "2026-12-15T21:11:47.948Z",
+  "version": "0.3.29",
+  "version_count": 1254,
   "versions": [
+    {
+      "date": "2026-12-15T21:11:47.948Z",
+      "version": "0.3.29"
+    },
     {
       "date": "2026-12-08T18:01:57.824Z",
       "version": "0.3.29-next.2"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-27T03:03:29.103Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T17:03:47.788Z",
-      "version": "0.3.27"
     }
   ]
 }

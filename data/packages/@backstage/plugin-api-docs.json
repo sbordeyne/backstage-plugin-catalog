@@ -19,10 +19,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/api-docs",
   "role": "frontend-plugin",
   "scope": "@backstage",
-  "updated": "2026-11-18T11:54:56.827Z",
-  "version": "0.14.9",
-  "version_count": 1975,
+  "updated": "2026-12-15T20:55:06.295Z",
+  "version": "0.14.10",
+  "version_count": 1976,
   "versions": [
+    {
+      "date": "2026-12-15T20:55:06.295Z",
+      "version": "0.14.10"
+    },
     {
       "date": "2026-12-08T17:51:08.152Z",
       "version": "0.14.10-next.2"
@@ -78,10 +82,6 @@
     {
       "date": "2026-10-29T02:50:11.346Z",
       "version": "0.0.0-nightly-20261029022347"
-    },
-    {
-      "date": "2026-10-28T02:48:51.383Z",
-      "version": "0.0.0-nightly-20261028022344"
     }
   ]
 }

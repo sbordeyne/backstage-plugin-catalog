@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/permission-backend-module-policy-allow-all",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:19:49.652Z",
-  "version": "0.2.25",
-  "version_count": 985,
+  "updated": "2026-12-15T21:11:28.639Z",
+  "version": "0.2.26",
+  "version_count": 986,
   "versions": [
+    {
+      "date": "2026-12-15T21:11:28.639Z",
+      "version": "0.2.26"
+    },
     {
       "date": "2026-12-08T18:00:18.634Z",
       "version": "0.2.26-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:35:16.287Z",
       "version": "0.2.24-next.1"
-    },
-    {
-      "date": "2026-09-28T03:20:08.231Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

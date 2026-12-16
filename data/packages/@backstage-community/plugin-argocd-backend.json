@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/argocd/plugins/argocd-backend",
   "role": "backend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T10:42:13.131Z",
-  "version": "1.8.1",
-  "version_count": 17,
+  "updated": "2026-12-15T09:44:06.596Z",
+  "version": "1.9.0",
+  "version_count": 18,
   "versions": [
+    {
+      "date": "2026-12-15T09:44:06.596Z",
+      "version": "1.9.0"
+    },
     {
       "date": "2026-11-25T10:42:13.131Z",
       "version": "1.8.1"
@@ -77,10 +81,6 @@
     {
       "date": "2026-02-12T11:14:04.687Z",
       "version": "1.0.3"
-    },
-    {
-      "date": "2026-01-16T13:40:58.245Z",
-      "version": "1.0.2"
     }
   ]
 }

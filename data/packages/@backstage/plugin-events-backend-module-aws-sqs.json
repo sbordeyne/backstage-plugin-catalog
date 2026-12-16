@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/events-backend-module-aws-sqs",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:16:42.008Z",
-  "version": "0.4.28",
-  "version_count": 1300,
+  "updated": "2026-12-15T21:07:28.764Z",
+  "version": "0.4.29",
+  "version_count": 1301,
   "versions": [
+    {
+      "date": "2026-12-15T21:07:28.764Z",
+      "version": "0.4.29"
+    },
     {
       "date": "2026-11-25T13:24:36.890Z",
       "version": "0.4.29-next.0"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:32:32.660Z",
       "version": "0.4.27-next.1"
-    },
-    {
-      "date": "2026-09-28T03:16:00.652Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

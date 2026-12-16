@@ -20,10 +20,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/techdocs-backend",
   "role": "backend-plugin",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:24:55.577Z",
-  "version": "2.4.3",
-  "version_count": 1938,
+  "updated": "2026-12-15T21:17:25.221Z",
+  "version": "2.5.0",
+  "version_count": 1939,
   "versions": [
+    {
+      "date": "2026-12-15T21:17:25.221Z",
+      "version": "2.5.0"
+    },
     {
       "date": "2026-12-08T18:06:23.539Z",
       "version": "2.4.4-next.2"
@@ -79,10 +83,6 @@
     {
       "date": "2026-10-29T03:12:51.150Z",
       "version": "0.0.0-nightly-20261029022347"
-    },
-    {
-      "date": "2026-10-28T03:10:02.576Z",
-      "version": "0.0.0-nightly-20261028022344"
     }
   ]
 }

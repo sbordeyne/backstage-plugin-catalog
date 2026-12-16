@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/scaffolder-backend-module-notifications",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:21:53.570Z",
-  "version": "0.1.28",
-  "version_count": 821,
+  "updated": "2026-12-15T21:13:14.221Z",
+  "version": "0.1.29",
+  "version_count": 822,
   "versions": [
+    {
+      "date": "2026-12-15T21:13:14.221Z",
+      "version": "0.1.29"
+    },
     {
       "date": "2026-12-08T18:02:32.037Z",
       "version": "0.1.29-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-20T17:04:27.366Z",
       "version": "0.1.27"
-    },
-    {
-      "date": "2026-09-29T12:39:04.466Z",
-      "version": "0.1.27-next.1"
     }
   ]
 }

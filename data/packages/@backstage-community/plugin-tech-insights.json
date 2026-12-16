@@ -15,10 +15,18 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/tech-insights/plugins/tech-insights",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-12-11T15:49:57.425Z",
-  "version": "1.5.1",
-  "version_count": 35,
+  "updated": "2026-12-16T02:14:21.742Z",
+  "version": "1.7.0",
+  "version_count": 37,
   "versions": [
+    {
+      "date": "2026-12-16T02:14:21.742Z",
+      "version": "1.7.0"
+    },
+    {
+      "date": "2026-12-15T18:11:57.229Z",
+      "version": "1.6.0"
+    },
     {
       "date": "2026-12-11T15:49:57.425Z",
       "version": "1.5.1"
@@ -70,14 +78,6 @@
     {
       "date": "2025-08-22T21:11:11.503Z",
       "version": "0.6.2"
-    },
-    {
-      "date": "2025-07-23T06:43:13.381Z",
-      "version": "0.6.1"
-    },
-    {
-      "date": "2025-06-08T15:20:37.013Z",
-      "version": "0.6.0"
     }
   ]
 }

@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/auth-backend-module-vmware-cloud-provider",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:11:48.114Z",
-  "version": "0.5.20",
-  "version_count": 912,
+  "updated": "2026-12-15T20:58:55.600Z",
+  "version": "0.5.21",
+  "version_count": 913,
   "versions": [
+    {
+      "date": "2026-12-15T20:58:55.600Z",
+      "version": "0.5.21"
+    },
     {
       "date": "2026-12-08T17:53:50.741Z",
       "version": "0.5.21-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:28:54.647Z",
       "version": "0.5.19-next.1"
-    },
-    {
-      "date": "2026-09-28T03:09:38.732Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

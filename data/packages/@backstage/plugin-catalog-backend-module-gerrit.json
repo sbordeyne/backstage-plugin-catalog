@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/catalog-backend-module-gerrit",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:13:44.174Z",
-  "version": "0.3.20",
-  "version_count": 1586,
+  "updated": "2026-12-15T21:02:03.110Z",
+  "version": "0.3.21",
+  "version_count": 1587,
   "versions": [
+    {
+      "date": "2026-12-15T21:02:03.110Z",
+      "version": "0.3.21"
+    },
     {
       "date": "2026-12-08T17:56:54.044Z",
       "version": "0.3.21-next.2"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-27T03:00:41.344Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T16:56:14.586Z",
-      "version": "0.3.19"
     }
   ]
 }

@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/search-backend-module-elasticsearch",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:23:20.656Z",
-  "version": "2.0.2",
-  "version_count": 1619,
+  "updated": "2026-12-15T21:15:14.992Z",
+  "version": "2.0.3",
+  "version_count": 1620,
   "versions": [
+    {
+      "date": "2026-12-15T21:15:14.992Z",
+      "version": "2.0.3"
+    },
     {
       "date": "2026-11-25T13:31:21.624Z",
       "version": "2.0.3-next.0"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:38:52.133Z",
       "version": "2.0.1-next.1"
-    },
-    {
-      "date": "2026-09-28T03:24:47.541Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

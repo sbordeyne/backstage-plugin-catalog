@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/user-settings-backend",
   "role": "backend-plugin",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:25:28.808Z",
-  "version": "0.4.9",
-  "version_count": 1437,
+  "updated": "2026-12-15T21:18:52.709Z",
+  "version": "0.4.10",
+  "version_count": 1438,
   "versions": [
+    {
+      "date": "2026-12-15T21:18:52.709Z",
+      "version": "0.4.10"
+    },
     {
       "date": "2026-12-08T18:05:47.816Z",
       "version": "0.4.10-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:40:30.376Z",
       "version": "0.4.8-next.1"
-    },
-    {
-      "date": "2026-09-28T03:27:28.842Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

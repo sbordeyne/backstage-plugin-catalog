@@ -17,10 +17,18 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/catalog-backend-module-ai-model",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:12:25.055Z",
-  "version": "0.1.6",
-  "version_count": 125,
+  "updated": "2026-12-15T20:59:48.973Z",
+  "version": "0.1.7",
+  "version_count": 127,
   "versions": [
+    {
+      "date": "2026-12-15T20:59:48.973Z",
+      "version": "0.1.7"
+    },
+    {
+      "date": "2026-12-08T17:58:20.711Z",
+      "version": "0.1.7-next.1"
+    },
     {
       "date": "2026-11-25T13:20:55.692Z",
       "version": "0.1.7-next.0"
@@ -72,14 +80,6 @@
     {
       "date": "2026-10-27T02:57:35.827Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T16:52:15.960Z",
-      "version": "0.1.5"
-    },
-    {
-      "date": "2026-09-29T12:27:56.908Z",
-      "version": "0.1.5-next.1"
     }
   ]
 }

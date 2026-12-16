@@ -1,0 +1,38 @@
+{
+  "author": "",
+  "created": "2026-12-15T16:13:53.273Z",
+  "deprecated": "",
+  "description": "Optional Backstage auth backend module that exchanges a Keycloak Bearer JWT (verified via JWKS, issuer, and audience) for a Backstage user identity token.",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/main/plugins/auth-backend-module-keycloak-bearer-provider",
+  "keywords": [
+    "auth",
+    "backstage",
+    "bearer",
+    "jwt",
+    "keycloak",
+    "proxy-authenticator"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-auth-backend-module-keycloak-bearer-provider",
+  "plugin_id": "auth",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/HEAD/plugins/auth-backend-module-keycloak-bearer-provider",
+  "role": "backend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-15T16:16:30.824Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-15T16:16:30.824Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-15T16:13:53.273Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

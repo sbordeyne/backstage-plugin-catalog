@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/auth-backend-module-oauth2-provider",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:11:08.821Z",
-  "version": "0.4.21",
-  "version_count": 994,
+  "updated": "2026-12-15T20:57:55.260Z",
+  "version": "0.4.22",
+  "version_count": 995,
   "versions": [
+    {
+      "date": "2026-12-15T20:57:55.260Z",
+      "version": "0.4.22"
+    },
     {
       "date": "2026-12-08T17:53:04.962Z",
       "version": "0.4.22-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:26:12.751Z",
       "version": "0.4.20-next.1"
-    },
-    {
-      "date": "2026-09-28T03:10:25.460Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

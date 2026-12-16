@@ -17,10 +17,18 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/scaffolder-backend-module-bitbucket-cloud",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:23:42.327Z",
-  "version": "0.3.13",
-  "version_count": 909,
+  "updated": "2026-12-15T21:12:50.130Z",
+  "version": "0.3.14",
+  "version_count": 911,
   "versions": [
+    {
+      "date": "2026-12-15T21:12:50.130Z",
+      "version": "0.3.14"
+    },
+    {
+      "date": "2026-12-08T18:01:09.729Z",
+      "version": "0.3.14-next.2"
+    },
     {
       "date": "2026-12-01T17:32:51.277Z",
       "version": "0.3.14-next.1"
@@ -72,14 +80,6 @@
     {
       "date": "2026-10-27T03:04:03.730Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T17:02:42.578Z",
-      "version": "0.3.12"
-    },
-    {
-      "date": "2026-09-29T12:44:06.864Z",
-      "version": "0.3.12-next.1"
     }
   ]
 }

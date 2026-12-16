@@ -20,10 +20,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/kubernetes-cluster",
   "role": "frontend-plugin",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:18:22.404Z",
-  "version": "0.0.43",
-  "version_count": 1070,
+  "updated": "2026-12-15T21:08:54.126Z",
+  "version": "0.0.44",
+  "version_count": 1071,
   "versions": [
+    {
+      "date": "2026-12-15T21:08:54.126Z",
+      "version": "0.0.44"
+    },
     {
       "date": "2026-12-08T18:01:42.959Z",
       "version": "0.0.44-next.2"
@@ -79,10 +83,6 @@
     {
       "date": "2026-10-27T03:01:00.601Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T17:01:14.143Z",
-      "version": "0.0.42"
     }
   ]
 }

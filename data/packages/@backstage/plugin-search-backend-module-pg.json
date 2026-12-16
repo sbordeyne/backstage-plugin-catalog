@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/search-backend-module-pg",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:25:35.473Z",
-  "version": "0.5.61",
-  "version_count": 1622,
+  "updated": "2026-12-15T21:16:04.424Z",
+  "version": "0.5.62",
+  "version_count": 1623,
   "versions": [
+    {
+      "date": "2026-12-15T21:16:04.424Z",
+      "version": "0.5.62"
+    },
     {
       "date": "2026-11-25T13:36:11.399Z",
       "version": "0.5.62-next.0"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-28T03:26:16.996Z",
       "version": "0.0.0-nightly-20260928023907"
-    },
-    {
-      "date": "2026-09-27T03:18:44.249Z",
-      "version": "0.0.0-nightly-20260927023342"
     }
   ]
 }

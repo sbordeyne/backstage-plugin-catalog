@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/scaffolder-backend-module-gcp",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:21:16.341Z",
-  "version": "0.3.0",
-  "version_count": 773,
+  "updated": "2026-12-15T21:13:27.726Z",
+  "version": "0.3.1",
+  "version_count": 774,
   "versions": [
+    {
+      "date": "2026-12-15T21:13:27.726Z",
+      "version": "0.3.1"
+    },
     {
       "date": "2026-12-08T18:07:45.439Z",
       "version": "0.3.1-next.2"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-27T03:03:23.948Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T17:03:36.543Z",
-      "version": "0.2.26"
     }
   ]
 }

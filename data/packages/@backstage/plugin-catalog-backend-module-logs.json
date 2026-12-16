@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/catalog-backend-module-logs",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:17:15.694Z",
-  "version": "0.1.28",
-  "version_count": 797,
+  "updated": "2026-12-15T21:02:31.155Z",
+  "version": "0.1.29",
+  "version_count": 798,
   "versions": [
+    {
+      "date": "2026-12-15T21:02:31.155Z",
+      "version": "0.1.29"
+    },
     {
       "date": "2026-11-25T13:22:55.101Z",
       "version": "0.1.29-next.0"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-20T16:56:36.118Z",
       "version": "0.1.27"
-    },
-    {
-      "date": "2026-09-29T12:31:43.006Z",
-      "version": "0.1.27-next.1"
     }
   ]
 }

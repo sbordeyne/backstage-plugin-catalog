@@ -20,10 +20,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/app-defaults/plugins/app-integrations",
   "role": "frontend-plugin",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-10-26T14:09:34.001Z",
-  "version": "1.2.0",
-  "version_count": 10,
+  "updated": "2026-12-15T13:03:26.014Z",
+  "version": "1.3.0",
+  "version_count": 11,
   "versions": [
+    {
+      "date": "2026-12-15T13:03:26.014Z",
+      "version": "1.3.0"
+    },
     {
       "date": "2026-10-26T14:09:34.001Z",
       "version": "1.2.0"

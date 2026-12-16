@@ -17,10 +17,18 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/notifications",
   "role": "frontend-plugin",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:19:50.246Z",
-  "version": "0.6.2",
-  "version_count": 886,
+  "updated": "2026-12-15T21:10:46.040Z",
+  "version": "0.6.3",
+  "version_count": 888,
   "versions": [
+    {
+      "date": "2026-12-15T21:10:46.040Z",
+      "version": "0.6.3"
+    },
+    {
+      "date": "2026-12-08T17:59:32.659Z",
+      "version": "0.6.3-next.2"
+    },
     {
       "date": "2026-12-01T17:30:51.098Z",
       "version": "0.6.3-next.1"
@@ -72,14 +80,6 @@
     {
       "date": "2026-10-27T17:36:14.195Z",
       "version": "0.6.2-next.0"
-    },
-    {
-      "date": "2026-10-27T03:01:00.382Z",
-      "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T17:01:35.591Z",
-      "version": "0.6.1"
     }
   ]
 }

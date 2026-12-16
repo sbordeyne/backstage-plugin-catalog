@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/auth-backend-module-okta-provider",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:12:17.249Z",
-  "version": "0.2.21",
-  "version_count": 922,
+  "updated": "2026-12-15T21:01:12.539Z",
+  "version": "0.2.22",
+  "version_count": 923,
   "versions": [
+    {
+      "date": "2026-12-15T21:01:12.539Z",
+      "version": "0.2.22"
+    },
     {
       "date": "2026-12-08T17:54:15.248Z",
       "version": "0.2.22-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:27:53.072Z",
       "version": "0.2.20-next.1"
-    },
-    {
-      "date": "2026-09-28T03:09:08.470Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

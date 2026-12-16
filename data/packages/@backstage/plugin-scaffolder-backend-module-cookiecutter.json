@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/scaffolder-backend-module-cookiecutter",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:21:11.187Z",
-  "version": "0.3.29",
-  "version_count": 1740,
+  "updated": "2026-12-15T21:11:57.247Z",
+  "version": "0.3.30",
+  "version_count": 1741,
   "versions": [
+    {
+      "date": "2026-12-15T21:11:57.247Z",
+      "version": "0.3.30"
+    },
     {
       "date": "2026-12-08T18:02:07.180Z",
       "version": "0.3.30-next.2"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-27T03:03:18.252Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T17:03:25.330Z",
-      "version": "0.3.28"
     }
   ]
 }

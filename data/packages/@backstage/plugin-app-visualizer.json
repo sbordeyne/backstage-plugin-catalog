@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/app-visualizer",
   "role": "frontend-plugin",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:09:37.237Z",
-  "version": "0.2.10",
-  "version_count": 927,
+  "updated": "2026-12-15T20:55:32.544Z",
+  "version": "0.2.11",
+  "version_count": 928,
   "versions": [
+    {
+      "date": "2026-12-15T20:55:32.544Z",
+      "version": "0.2.11"
+    },
     {
       "date": "2026-12-01T17:26:13.245Z",
       "version": "0.2.11-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-27T02:53:55.604Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T16:48:22.935Z",
-      "version": "0.2.9"
     }
   ]
 }

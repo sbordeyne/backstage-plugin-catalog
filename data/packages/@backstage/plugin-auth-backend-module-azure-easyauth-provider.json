@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/auth-backend-module-azure-easyauth-provider",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:10:10.347Z",
-  "version": "0.2.26",
-  "version_count": 763,
+  "updated": "2026-12-15T20:59:16.187Z",
+  "version": "0.2.27",
+  "version_count": 764,
   "versions": [
+    {
+      "date": "2026-12-15T20:59:16.187Z",
+      "version": "0.2.27"
+    },
     {
       "date": "2026-12-08T17:54:44.063Z",
       "version": "0.2.27-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:24:48.186Z",
       "version": "0.2.25-next.1"
-    },
-    {
-      "date": "2026-09-28T03:09:02.181Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

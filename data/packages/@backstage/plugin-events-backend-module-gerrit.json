@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/events-backend-module-gerrit",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:18:53.943Z",
-  "version": "0.2.37",
-  "version_count": 1294,
+  "updated": "2026-12-15T21:06:08.491Z",
+  "version": "0.2.38",
+  "version_count": 1295,
   "versions": [
+    {
+      "date": "2026-12-15T21:06:08.491Z",
+      "version": "0.2.38"
+    },
     {
       "date": "2026-11-25T13:28:51.813Z",
       "version": "0.2.38-next.0"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:34:53.843Z",
       "version": "0.2.36-next.1"
-    },
-    {
-      "date": "2026-09-28T03:17:40.779Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

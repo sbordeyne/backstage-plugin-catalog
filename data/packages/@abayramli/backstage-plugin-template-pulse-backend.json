@@ -21,10 +21,18 @@
   "repository": "https://github.com/alibayramli/template-pulse/tree/HEAD/plugins/template-pulse-backend",
   "role": "backend-plugin",
   "scope": "@abayramli",
-  "updated": "2026-11-30T20:16:23.426Z",
-  "version": "0.2.1",
-  "version_count": 10,
+  "updated": "2026-12-15T20:08:12.053Z",
+  "version": "0.3.1",
+  "version_count": 12,
   "versions": [
+    {
+      "date": "2026-12-15T20:08:12.053Z",
+      "version": "0.3.1"
+    },
+    {
+      "date": "2026-12-15T07:57:44.968Z",
+      "version": "0.3.0"
+    },
     {
       "date": "2026-11-30T20:16:23.426Z",
       "version": "0.2.1"

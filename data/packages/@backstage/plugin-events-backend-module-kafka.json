@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/events-backend-module-kafka",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:17:47.199Z",
-  "version": "0.3.10",
-  "version_count": 375,
+  "updated": "2026-12-15T21:09:34.248Z",
+  "version": "0.3.11",
+  "version_count": 376,
   "versions": [
+    {
+      "date": "2026-12-15T21:09:34.248Z",
+      "version": "0.3.11"
+    },
     {
       "date": "2026-11-25T13:25:22.077Z",
       "version": "0.3.11-next.0"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:33:35.653Z",
       "version": "0.3.9-next.1"
-    },
-    {
-      "date": "2026-09-28T03:18:12.934Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

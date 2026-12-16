@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/devtools",
   "role": "frontend-plugin",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:17:03.739Z",
-  "version": "0.1.45",
-  "version_count": 1194,
+  "updated": "2026-12-15T21:05:52.246Z",
+  "version": "0.1.46",
+  "version_count": 1195,
   "versions": [
+    {
+      "date": "2026-12-15T21:05:52.246Z",
+      "version": "0.1.46"
+    },
     {
       "date": "2026-12-01T17:29:41.930Z",
       "version": "0.1.46-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-27T03:01:13.027Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T16:55:53.233Z",
-      "version": "0.1.44"
     }
   ]
 }

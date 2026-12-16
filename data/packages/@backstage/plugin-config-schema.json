@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/config-schema",
   "role": "frontend-plugin",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:18:58.754Z",
-  "version": "0.1.86",
-  "version_count": 1554,
+  "updated": "2026-12-15T21:06:12.224Z",
+  "version": "0.1.87",
+  "version_count": 1555,
   "versions": [
+    {
+      "date": "2026-12-15T21:06:12.224Z",
+      "version": "0.1.87"
+    },
     {
       "date": "2026-12-08T17:58:50.737Z",
       "version": "0.1.87-next.2"
@@ -76,10 +80,6 @@
     {
       "date": "2026-10-27T02:59:41.694Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T16:55:44.612Z",
-      "version": "0.1.85"
     }
   ]
 }

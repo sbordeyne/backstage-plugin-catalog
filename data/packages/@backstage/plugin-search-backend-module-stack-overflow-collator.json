@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/search-backend-module-stack-overflow-collator",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:24:01.635Z",
-  "version": "0.3.26",
-  "version_count": 941,
+  "updated": "2026-12-15T21:16:12.870Z",
+  "version": "0.3.27",
+  "version_count": 942,
   "versions": [
+    {
+      "date": "2026-12-15T21:16:12.870Z",
+      "version": "0.3.27"
+    },
     {
       "date": "2026-11-25T13:31:28.148Z",
       "version": "0.3.27-next.0"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-28T03:27:24.986Z",
       "version": "0.0.0-nightly-20260928023907"
-    },
-    {
-      "date": "2026-09-27T03:18:51.086Z",
-      "version": "0.0.0-nightly-20260927023342"
     }
   ]
 }

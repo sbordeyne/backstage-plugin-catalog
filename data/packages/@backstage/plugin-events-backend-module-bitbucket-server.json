@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/events-backend-module-bitbucket-server",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:16:57.111Z",
-  "version": "0.1.18",
-  "version_count": 424,
+  "updated": "2026-12-15T21:08:52.928Z",
+  "version": "0.1.19",
+  "version_count": 425,
   "versions": [
+    {
+      "date": "2026-12-15T21:08:52.928Z",
+      "version": "0.1.19"
+    },
     {
       "date": "2026-11-25T13:24:53.191Z",
       "version": "0.1.19-next.0"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:32:52.549Z",
       "version": "0.1.17-next.1"
-    },
-    {
-      "date": "2026-09-28T03:19:35.271Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

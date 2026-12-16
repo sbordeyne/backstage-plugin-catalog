@@ -17,10 +17,18 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/search-backend-module-techdocs",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:25:41.884Z",
-  "version": "0.4.20",
-  "version_count": 1256,
+  "updated": "2026-12-15T21:15:35.768Z",
+  "version": "0.4.21",
+  "version_count": 1258,
   "versions": [
+    {
+      "date": "2026-12-15T21:15:35.768Z",
+      "version": "0.4.21"
+    },
+    {
+      "date": "2026-12-08T18:06:04.785Z",
+      "version": "0.4.21-next.1"
+    },
     {
       "date": "2026-11-25T13:31:56.184Z",
       "version": "0.4.21-next.0"
@@ -72,14 +80,6 @@
     {
       "date": "2026-10-27T03:06:51.423Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T17:08:57.146Z",
-      "version": "0.4.19"
-    },
-    {
-      "date": "2026-09-29T12:39:47.330Z",
-      "version": "0.4.19-next.1"
     }
   ]
 }

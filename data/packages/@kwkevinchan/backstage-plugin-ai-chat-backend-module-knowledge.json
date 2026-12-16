@@ -1,0 +1,39 @@
+{
+  "author": "",
+  "created": "2026-12-15T16:12:47.451Z",
+  "deprecated": "",
+  "description": "Optional Backstage AI chat backend module that provides full-text and optional pgvector hybrid knowledge search (TechDocs and Catalog) via Backstage Actions.",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/main/plugins/ai-chat-backend-module-knowledge",
+  "keywords": [
+    "ai",
+    "backstage",
+    "catalog",
+    "chat",
+    "knowledge",
+    "search",
+    "techdocs"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-ai-chat-backend-module-knowledge",
+  "plugin_id": "ai-chat",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/HEAD/plugins/ai-chat-backend-module-knowledge",
+  "role": "backend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-15T16:14:54.705Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-15T16:14:54.705Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-15T16:12:47.451Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

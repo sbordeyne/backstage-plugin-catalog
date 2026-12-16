@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/auth-backend-module-onelogin-provider",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:11:32.433Z",
-  "version": "0.3.21",
-  "version_count": 709,
+  "updated": "2026-12-15T20:58:49.074Z",
+  "version": "0.3.22",
+  "version_count": 710,
   "versions": [
+    {
+      "date": "2026-12-15T20:58:49.074Z",
+      "version": "0.3.22"
+    },
     {
       "date": "2026-12-08T17:55:23.004Z",
       "version": "0.3.22-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:29:02.026Z",
       "version": "0.3.20-next.1"
-    },
-    {
-      "date": "2026-09-28T03:09:16.856Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

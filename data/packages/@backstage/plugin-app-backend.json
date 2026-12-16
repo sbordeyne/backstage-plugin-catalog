@@ -19,10 +19,18 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/app-backend",
   "role": "backend-plugin",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:09:19.016Z",
-  "version": "0.5.20",
-  "version_count": 1742,
+  "updated": "2026-12-15T20:56:25.741Z",
+  "version": "0.5.21",
+  "version_count": 1744,
   "versions": [
+    {
+      "date": "2026-12-15T20:56:25.741Z",
+      "version": "0.5.21"
+    },
+    {
+      "date": "2026-12-08T17:54:55.884Z",
+      "version": "0.5.21-next.1"
+    },
     {
       "date": "2026-11-25T13:18:29.808Z",
       "version": "0.5.21-next.0"
@@ -74,14 +82,6 @@
     {
       "date": "2026-10-20T16:45:42.025Z",
       "version": "0.5.19"
-    },
-    {
-      "date": "2026-10-06T19:38:03.575Z",
-      "version": "0.5.19-next.2"
-    },
-    {
-      "date": "2026-09-29T12:23:51.324Z",
-      "version": "0.5.19-next.1"
     }
   ]
 }

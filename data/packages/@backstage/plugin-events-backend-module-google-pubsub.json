@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/events-backend-module-google-pubsub",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:17:20.135Z",
-  "version": "0.2.9",
-  "version_count": 413,
+  "updated": "2026-12-15T21:08:25.757Z",
+  "version": "0.2.10",
+  "version_count": 414,
   "versions": [
+    {
+      "date": "2026-12-15T21:08:25.757Z",
+      "version": "0.2.10"
+    },
     {
       "date": "2026-11-25T13:26:38.624Z",
       "version": "0.2.10-next.0"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:33:25.842Z",
       "version": "0.2.8-next.1"
-    },
-    {
-      "date": "2026-09-28T03:16:52.931Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

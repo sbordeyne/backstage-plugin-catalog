@@ -17,10 +17,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/auth-backend-module-oauth2-proxy-provider",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:10:53.485Z",
-  "version": "0.3.5",
-  "version_count": 914,
+  "updated": "2026-12-15T20:58:01.889Z",
+  "version": "0.3.6",
+  "version_count": 915,
   "versions": [
+    {
+      "date": "2026-12-15T20:58:01.889Z",
+      "version": "0.3.6"
+    },
     {
       "date": "2026-12-08T17:53:10.723Z",
       "version": "0.3.6-next.1"
@@ -76,10 +80,6 @@
     {
       "date": "2026-09-29T12:26:21.289Z",
       "version": "0.3.4-next.1"
-    },
-    {
-      "date": "2026-09-28T03:10:02.327Z",
-      "version": "0.0.0-nightly-20260928023907"
     }
   ]
 }

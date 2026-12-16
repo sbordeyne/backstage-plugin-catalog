@@ -17,10 +17,18 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/auth-backend-module-bitbucket-provider",
   "role": "backend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:10:16.387Z",
-  "version": "0.3.21",
-  "version_count": 777,
+  "updated": "2026-12-15T20:56:32.317Z",
+  "version": "0.3.22",
+  "version_count": 779,
   "versions": [
+    {
+      "date": "2026-12-15T20:56:32.317Z",
+      "version": "0.3.22"
+    },
+    {
+      "date": "2026-12-08T17:51:58.994Z",
+      "version": "0.3.22-next.1"
+    },
     {
       "date": "2026-11-25T13:20:00.295Z",
       "version": "0.3.22-next.0"
@@ -72,14 +80,6 @@
     {
       "date": "2026-09-29T12:27:07.952Z",
       "version": "0.3.20-next.1"
-    },
-    {
-      "date": "2026-09-28T03:07:29.388Z",
-      "version": "0.0.0-nightly-20260928023907"
-    },
-    {
-      "date": "2026-09-27T03:01:39.213Z",
-      "version": "0.0.0-nightly-20260927023342"
     }
   ]
 }
