@@ -1,7 +1,7 @@
 {
   "author": "",
   "created": "2025-09-22T20:07:28.899Z",
-  "deprecated": "",
+  "deprecated": "This package has been archived from the redhat-developer/rhdh-plugins repository (plugin: translations-test). Reason: Discontinued; not carried into RHDH foundation stack (covered by the in-tree /translations debug page, colocated unit tests, and e2e-tests Playwright coverage).",
   "description": "",
   "homepage": "",
   "keywords": [],

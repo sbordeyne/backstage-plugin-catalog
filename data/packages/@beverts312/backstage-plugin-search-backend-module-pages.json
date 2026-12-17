@@ -1,0 +1,39 @@
+{
+  "author": "",
+  "created": "2026-12-16T23:26:34.277Z",
+  "deprecated": "",
+  "description": "Indexes pages for Backstage search",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-search-backend-module-pages",
+  "plugin_id": "search",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/search-backend-module-pages",
+  "role": "backend-plugin-module",
+  "scope": "@beverts312",
+  "updated": "2026-12-16T23:40:53.606Z",
+  "version": "0.5.0",
+  "version_count": 4,
+  "versions": [
+    {
+      "date": "2026-12-16T23:40:53.606Z",
+      "version": "0.5.0"
+    },
+    {
+      "date": "2026-12-16T23:33:48.566Z",
+      "version": "0.4.0"
+    },
+    {
+      "date": "2026-12-16T23:27:49.993Z",
+      "version": "0.3.0"
+    },
+    {
+      "date": "2026-12-16T23:26:34.277Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

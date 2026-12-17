@@ -15,10 +15,14 @@
   "repository": "",
   "role": "backend-plugin",
   "scope": "@farol-api-client",
-  "updated": "2026-12-14T15:30:19.935Z",
-  "version": "0.4.0",
-  "version_count": 3,
+  "updated": "2026-12-16T08:58:35.426Z",
+  "version": "1.0.41",
+  "version_count": 4,
   "versions": [
+    {
+      "date": "2026-12-16T08:58:35.426Z",
+      "version": "1.0.41"
+    },
     {
       "date": "2026-12-14T15:30:19.935Z",
       "version": "0.4.0"

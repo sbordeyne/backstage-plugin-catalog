@@ -15,10 +15,14 @@
   "repository": "https://github.com/rwdocs/backstage-plugins/tree/HEAD/plugins/rw",
   "role": "frontend-plugin",
   "scope": "@rwdocs",
-  "updated": "2026-12-09T03:22:37.903Z",
-  "version": "0.2.2",
-  "version_count": 21,
+  "updated": "2026-12-16T09:42:26.970Z",
+  "version": "0.2.3",
+  "version_count": 22,
   "versions": [
+    {
+      "date": "2026-12-16T09:42:26.970Z",
+      "version": "0.2.3"
+    },
     {
       "date": "2026-12-09T03:22:37.903Z",
       "version": "0.2.2"
@@ -74,10 +78,6 @@
     {
       "date": "2026-06-28T09:55:30.257Z",
       "version": "0.1.7"
-    },
-    {
-      "date": "2026-06-27T10:03:03.963Z",
-      "version": "0.1.6"
     }
   ]
 }

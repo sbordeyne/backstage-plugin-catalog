@@ -15,10 +15,14 @@
   "repository": "https://github.com/rwdocs/backstage-plugins/tree/HEAD/plugins/search-backend-module-rw",
   "role": "backend-plugin-module",
   "scope": "@rwdocs",
-  "updated": "2026-12-09T03:23:22.371Z",
-  "version": "0.2.2",
-  "version_count": 16,
+  "updated": "2026-12-16T09:41:58.389Z",
+  "version": "0.2.3",
+  "version_count": 17,
   "versions": [
+    {
+      "date": "2026-12-16T09:41:58.389Z",
+      "version": "0.2.3"
+    },
     {
       "date": "2026-12-09T03:23:22.371Z",
       "version": "0.2.2"
@@ -74,10 +78,6 @@
     {
       "date": "2026-06-27T10:03:21.568Z",
       "version": "0.1.6"
-    },
-    {
-      "date": "2026-04-10T05:34:37.629Z",
-      "version": "0.1.5"
     }
   ]
 }

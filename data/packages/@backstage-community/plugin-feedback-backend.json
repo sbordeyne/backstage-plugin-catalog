@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/feedback/plugins/feedback-backend",
   "role": "backend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-07-31T04:41:03.885Z",
-  "version": "2.2.3",
-  "version_count": 28,
+  "updated": "2026-12-16T11:03:01.860Z",
+  "version": "3.0.0",
+  "version_count": 29,
   "versions": [
+    {
+      "date": "2026-12-16T11:03:01.860Z",
+      "version": "3.0.0"
+    },
     {
       "date": "2026-07-31T04:41:03.885Z",
       "version": "2.2.3"
@@ -77,10 +81,6 @@
     {
       "date": "2025-06-24T15:03:25.111Z",
       "version": "2.0.3"
-    },
-    {
-      "date": "2025-04-01T01:03:12.079Z",
-      "version": "2.0.2"
     }
   ]
 }

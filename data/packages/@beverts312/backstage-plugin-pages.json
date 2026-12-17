@@ -15,10 +15,18 @@
   "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/pages",
   "role": "frontend-plugin",
   "scope": "@beverts312",
-  "updated": "2026-12-09T23:23:34.547Z",
-  "version": "0.3.0",
-  "version_count": 3,
+  "updated": "2026-12-16T23:43:24.119Z",
+  "version": "0.5.0",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2026-12-16T23:43:24.119Z",
+      "version": "0.5.0"
+    },
+    {
+      "date": "2026-12-16T22:58:34.250Z",
+      "version": "0.4.0"
+    },
     {
       "date": "2026-12-09T23:23:34.547Z",
       "version": "0.3.0"

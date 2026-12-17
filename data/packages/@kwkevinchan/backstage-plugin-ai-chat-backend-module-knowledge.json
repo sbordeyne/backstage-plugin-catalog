@@ -23,10 +23,14 @@
   "repository": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/HEAD/plugins/ai-chat-backend-module-knowledge",
   "role": "backend-plugin-module",
   "scope": "@kwkevinchan",
-  "updated": "2026-12-15T16:14:54.705Z",
-  "version": "0.1.0",
-  "version_count": 2,
+  "updated": "2026-12-16T07:05:03.626Z",
+  "version": "0.1.1",
+  "version_count": 3,
   "versions": [
+    {
+      "date": "2026-12-16T07:05:03.626Z",
+      "version": "0.1.1"
+    },
     {
       "date": "2026-12-15T16:14:54.705Z",
       "version": "0.1.0"
