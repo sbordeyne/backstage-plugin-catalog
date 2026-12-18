@@ -1,0 +1,31 @@
+{
+  "author": "",
+  "created": "2026-12-18T05:11:08.545Z",
+  "deprecated": "",
+  "description": "Stylish personal todos page for Backstage",
+  "homepage": "https://github.com/example/backstage-todos#readme",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "rohitratannagar"
+  ],
+  "name": "@rohitratannagar/plugin-todos",
+  "plugin_id": "todos",
+  "readme": "ERROR: No README data found!",
+  "repository": "https://github.com/example/backstage-todos/tree/HEAD/plugins/todos",
+  "role": "frontend-plugin",
+  "scope": "@rohitratannagar",
+  "updated": "2026-12-18T05:12:45.465Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-18T05:12:45.465Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-18T05:11:08.545Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

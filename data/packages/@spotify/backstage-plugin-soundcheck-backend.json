@@ -15,10 +15,14 @@
   "repository": "",
   "role": "backend-plugin",
   "scope": "@spotify",
-  "updated": "2026-12-09T21:04:58.895Z",
-  "version": "0.33.5",
-  "version_count": 96,
+  "updated": "2026-12-17T15:24:37.286Z",
+  "version": "0.34.0",
+  "version_count": 97,
   "versions": [
+    {
+      "date": "2026-12-17T15:24:37.286Z",
+      "version": "0.34.0"
+    },
     {
       "date": "2026-12-09T21:04:58.895Z",
       "version": "0.33.5"
@@ -74,10 +78,6 @@
     {
       "date": "2026-05-26T11:51:37.801Z",
       "version": "0.27.0"
-    },
-    {
-      "date": "2026-04-20T17:45:50.089Z",
-      "version": "0.26.1"
     }
   ]
 }

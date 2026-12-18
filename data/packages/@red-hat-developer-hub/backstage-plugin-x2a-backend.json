@@ -20,10 +20,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/x2a/plugins/x2a-backend",
   "role": "backend-plugin",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-12-07T15:08:13.856Z",
-  "version": "2.2.0",
-  "version_count": 15,
+  "updated": "2026-12-17T14:13:22.300Z",
+  "version": "2.2.1",
+  "version_count": 16,
   "versions": [
+    {
+      "date": "2026-12-17T14:13:22.300Z",
+      "version": "2.2.1"
+    },
     {
       "date": "2026-12-07T15:08:13.856Z",
       "version": "2.2.0"
@@ -79,10 +83,6 @@
     {
       "date": "2026-02-16T16:59:27.490Z",
       "version": "1.0.1"
-    },
-    {
-      "date": "2026-02-03T06:57:13.526Z",
-      "version": "1.0.0"
     }
   ]
 }

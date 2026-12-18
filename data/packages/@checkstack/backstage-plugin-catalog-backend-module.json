@@ -3,7 +3,7 @@
   "created": "2026-12-12T15:33:55.583Z",
   "deprecated": "",
   "description": "Checkstack catalog backend module for Backstage: a catalog processor that reads the checkstack.dev/system-id and checkstack.dev/import annotations and makes no external calls.",
-  "homepage": "",
+  "homepage": "https://github.com/enyineer/checkstack-backstage#readme",
   "keywords": [],
   "license": "Elastic-2.0",
   "maintainers": [
@@ -11,14 +11,18 @@
   ],
   "name": "@checkstack/backstage-plugin-catalog-backend-module",
   "plugin_id": "catalog",
-  "readme": "",
+  "readme": "# @checkstack/backstage-plugin-catalog-backend-module\n\nThe Checkstack catalog backend module for Backstage. It reads the `checkstack.dev/system-id` and `checkstack.dev/import` annotations from catalog entities and makes no external calls.\n\n## Install\n\n```bash\nyarn --cwd packages/backend add @checkstack/backstage-plugin-catalog-backend-module\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import('@checkstack/backstage-plugin-catalog-backend-module'));\n```\n\n## Documentation\n\nSee [Catalog module](https://enyineer.github.io/checkstack/developer-guide/integrations/backstage-plugin/catalog-module/) and [Installation](https://enyineer.github.io/checkstack/developer-guide/integrations/backstage-plugin/installation/) in the Checkstack docs.\n",
   "repository": "https://github.com/enyineer/checkstack-backstage/tree/HEAD/plugins/catalog-backend-module",
   "role": "backend-plugin-module",
   "scope": "@checkstack",
-  "updated": "2026-12-12T15:36:02.014Z",
-  "version": "0.1.0",
-  "version_count": 2,
+  "updated": "2026-12-17T22:03:26.623Z",
+  "version": "0.1.1",
+  "version_count": 3,
   "versions": [
+    {
+      "date": "2026-12-17T22:03:26.623Z",
+      "version": "0.1.1"
+    },
     {
       "date": "2026-12-12T15:36:02.014Z",
       "version": "0.1.0"

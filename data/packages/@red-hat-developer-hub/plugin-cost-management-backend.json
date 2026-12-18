@@ -22,8 +22,12 @@
   "scope": "@red-hat-developer-hub",
   "updated": "2026-12-15T10:11:43.751Z",
   "version": "2.5.1",
-  "version_count": 11,
+  "version_count": 12,
   "versions": [
+    {
+      "date": "2026-12-16T14:09:25.332Z",
+      "version": "2.4.3"
+    },
     {
       "date": "2026-12-15T10:11:43.751Z",
       "version": "2.5.1"

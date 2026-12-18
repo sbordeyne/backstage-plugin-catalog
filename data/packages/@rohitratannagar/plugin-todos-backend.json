@@ -1,0 +1,31 @@
+{
+  "author": "",
+  "created": "2026-12-18T05:11:21.348Z",
+  "deprecated": "",
+  "description": "Backend API for the Backstage Todos plugin",
+  "homepage": "https://github.com/example/backstage-todos#readme",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "rohitratannagar"
+  ],
+  "name": "@rohitratannagar/plugin-todos-backend",
+  "plugin_id": "todos",
+  "readme": "ERROR: No README data found!",
+  "repository": "https://github.com/example/backstage-todos/tree/HEAD/plugins/todos-backend",
+  "role": "backend-plugin",
+  "scope": "@rohitratannagar",
+  "updated": "2026-12-18T05:12:57.838Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-18T05:12:57.838Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-18T05:11:21.348Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

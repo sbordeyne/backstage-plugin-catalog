@@ -1,0 +1,52 @@
+{
+  "author": "",
+  "created": "2026-12-17T10:44:36.604Z",
+  "deprecated": "",
+  "description": "A Backstage plugin that integrates towards Google Cloud Build (OpenHarmony port)",
+  "homepage": "https://backstage.io",
+  "keywords": [
+    "backstage",
+    "google cloud"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "asra_km",
+    "glora_li",
+    "jason_ccl",
+    "ljry",
+    "lljry",
+    "louzen",
+    "nodejs_3rd",
+    "nodejs_mgr",
+    "npm_3rd_aoe",
+    "social4hyq",
+    "virtfans",
+    "w30010987",
+    "yzz_0126",
+    "z30010987",
+    "zhenghongfei"
+  ],
+  "name": "@ohos-ports/backstage-plugin-cloudbuild",
+  "plugin_id": "",
+  "readme": "# @ohos-ports/backstage-plugin-cloudbuild\n\nOpenHarmony/HarmonyOS port of [`@backstage/plugin-cloudbuild@0.5.2`](https://www.npmjs.com/package/@backstage/plugin-cloudbuild) — a Backstage frontend plugin that integrates towards Google Cloud Build.\n\n## Migration notes (ohos-ports port)\n\n- Package renamed `@backstage/plugin-cloudbuild` → `@ohos-ports/backstage-plugin-cloudbuild`, version `0.5.2-beta.1`.\n- Runtime dependency `react-use@^17.2.4` replaced with `@ohos-ports/react-use@^17.6.1-beta.1` (imports in `dist/index.esm.js` and `dist/esm/index-CS8PCcQK.esm.js` updated accordingly; only `useAsync` / `useAsyncRetry` hooks are consumed).\n- Pure JavaScript (prebuilt `dist`, no native addon); works out of the box on OpenHarmony arm64 / ArkWeb and any standards-compliant browser/bundler environment.\n\n## Upstream deprecation notice\n\nThis package has been moved to the [backstage-community/plugins](https://github.com/backstage/community-plugins) repository. The upstream recommends migrating to `@backstage-community/plugin-cloudbuild`. This port keeps the original `@backstage/plugin-cloudbuild@0.5.2` behavior for consumers that still depend on it.\n",
+  "repository": "https://github.com/ohos-ports/ohos-ports/tree/HEAD/ports/backstage-plugin-cloudbuild/0.5.2",
+  "role": "frontend-plugin",
+  "scope": "@ohos-ports",
+  "updated": "2026-12-17T11:06:20.931Z",
+  "version": "0.5.2-beta.1",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-17T11:06:20.931Z",
+      "version": "0.5.2-beta.1"
+    },
+    {
+      "date": "2026-12-17T10:45:51.972Z",
+      "version": "0.5.2-beta.0"
+    },
+    {
+      "date": "2026-12-17T10:44:36.604Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -19,10 +19,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/tech-insights/plugins/tech-insights-backend-module-jsonfc",
   "role": "backend-plugin-module",
   "scope": "@backstage-community",
-  "updated": "2026-12-16T02:13:09.882Z",
-  "version": "0.12.0",
-  "version_count": 30,
+  "updated": "2026-12-17T22:39:07.169Z",
+  "version": "0.12.1",
+  "version_count": 31,
   "versions": [
+    {
+      "date": "2026-12-17T22:39:07.169Z",
+      "version": "0.12.1"
+    },
     {
       "date": "2026-12-16T02:13:09.882Z",
       "version": "0.12.0"
@@ -78,10 +82,6 @@
     {
       "date": "2025-02-05T15:58:30.288Z",
       "version": "0.4.0"
-    },
-    {
-      "date": "2024-12-25T16:53:09.488Z",
-      "version": "0.3.1"
     }
   ]
 }

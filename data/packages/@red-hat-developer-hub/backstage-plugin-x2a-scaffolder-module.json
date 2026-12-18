@@ -20,10 +20,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/x2a/plugins/scaffolder-backend-module-x2a",
   "role": "backend-plugin-module",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-12-07T15:07:39.470Z",
-  "version": "2.1.1",
-  "version_count": 4,
+  "updated": "2026-12-17T14:13:38.426Z",
+  "version": "2.1.2",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2026-12-17T14:13:38.426Z",
+      "version": "2.1.2"
+    },
     {
       "date": "2026-12-07T15:07:39.470Z",
       "version": "2.1.1"

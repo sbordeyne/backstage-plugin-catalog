@@ -3,7 +3,7 @@
   "created": "2026-12-12T15:33:55.883Z",
   "deprecated": "",
   "description": "Checkstack backend plugin for Backstage (new backend system): DCR confidential-client registration with a static fallback, a per-user encrypted token store in the shared database, an as-the-viewer embed proxy and a setup-check endpoint.",
-  "homepage": "",
+  "homepage": "https://github.com/enyineer/checkstack-backstage#readme",
   "keywords": [],
   "license": "Elastic-2.0",
   "maintainers": [
@@ -11,14 +11,18 @@
   ],
   "name": "@checkstack/backstage-plugin-backend",
   "plugin_id": "checkstack",
-  "readme": "",
+  "readme": "# @checkstack/backstage-plugin-backend\n\nThe Checkstack backend plugin for Backstage (new backend system only). It registers Backstage with Checkstack, keeps each viewer's token encrypted server-side and proxies every Checkstack read as the viewer.\n\n## Install\n\n```bash\nyarn --cwd packages/backend add @checkstack/backstage-plugin-backend\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import('@checkstack/backstage-plugin-backend'));\n```\n\n```yaml\n# app-config.yaml\ncheckstack:\n  baseUrl: https://checkstack.example.com\n  tokenEncryptionSecret: ${CHECKSTACK_TOKEN_SECRET}\n```\n\n## Documentation\n\nSee [Backend plugin](https://enyineer.github.io/checkstack/developer-guide/integrations/backstage-plugin/backend/), [Installation](https://enyineer.github.io/checkstack/developer-guide/integrations/backstage-plugin/installation/) and the [configuration reference](https://enyineer.github.io/checkstack/developer-guide/integrations/backstage-plugin/configuration/) in the Checkstack docs.\n\n`src/live/` holds the contract suite that runs this code against a real Checkstack (`yarn test:live:docker` at the repository root); it is skipped by `yarn test`.\n",
   "repository": "https://github.com/enyineer/checkstack-backstage/tree/HEAD/plugins/plugin-backend",
   "role": "backend-plugin",
   "scope": "@checkstack",
-  "updated": "2026-12-12T15:36:03.088Z",
-  "version": "0.1.0",
-  "version_count": 2,
+  "updated": "2026-12-17T22:03:46.595Z",
+  "version": "0.2.0",
+  "version_count": 3,
   "versions": [
+    {
+      "date": "2026-12-17T22:03:46.595Z",
+      "version": "0.2.0"
+    },
     {
       "date": "2026-12-12T15:36:03.088Z",
       "version": "0.1.0"

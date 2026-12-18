@@ -15,10 +15,22 @@
   "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/search-backend-module-pages",
   "role": "backend-plugin-module",
   "scope": "@beverts312",
-  "updated": "2026-12-16T23:40:53.606Z",
-  "version": "0.5.0",
-  "version_count": 4,
+  "updated": "2026-12-17T22:55:35.475Z",
+  "version": "0.6.1",
+  "version_count": 7,
   "versions": [
+    {
+      "date": "2026-12-17T22:55:35.475Z",
+      "version": "0.6.1"
+    },
+    {
+      "date": "2026-12-17T16:52:03.638Z",
+      "version": "0.6.0"
+    },
+    {
+      "date": "2026-12-17T15:05:42.918Z",
+      "version": "0.5.1"
+    },
     {
       "date": "2026-12-16T23:40:53.606Z",
       "version": "0.5.0"

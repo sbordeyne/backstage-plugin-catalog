@@ -1,0 +1,31 @@
+{
+  "author": "",
+  "created": "2026-12-17T22:02:14.024Z",
+  "deprecated": "",
+  "description": "Checkstack scaffolder actions for Backstage: look up and create Checkstack systems, add health checks and link a catalog entity, run as the person who started the template.",
+  "homepage": "https://github.com/enyineer/checkstack-backstage#readme",
+  "keywords": [],
+  "license": "Elastic-2.0",
+  "maintainers": [
+    "enyineer"
+  ],
+  "name": "@checkstack/backstage-plugin-scaffolder-backend-module",
+  "plugin_id": "scaffolder",
+  "readme": "# @checkstack/backstage-plugin-scaffolder-backend-module\n\nCheckstack actions for the Backstage scaffolder (new backend system): `checkstack:system:lookup`, `create`, `update`, `delete` and `link-entity` / `unlink-entity`, and `checkstack:healthcheck:create`, `update`, `delete` and `detach`. They are building blocks for your own templates; the package ships no templates. Every action runs as the person who started the template.\n\n## Install\n\n```bash\nyarn --cwd packages/backend add @checkstack/backstage-plugin-scaffolder-backend-module\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import('@checkstack/backstage-plugin-scaffolder-backend-module'));\n```\n\nThe actions need `@checkstack/backstage-plugin-backend` and an explicit opt-in:\n\n```yaml\n# app-config.yaml\ncheckstack:\n  baseUrl: https://checkstack.example.com\n  allowScaffolderActions: true\n```\n\n## Documentation\n\nThe full reference (every input, output, permission, error and complete example templates) is in [Scaffolder actions](https://enyineer.github.io/checkstack/developer-guide/integrations/backstage-plugin/scaffolder-actions/) in the Checkstack docs.\n",
+  "repository": "https://github.com/enyineer/checkstack-backstage/tree/HEAD/plugins/scaffolder-backend-module",
+  "role": "backend-plugin-module",
+  "scope": "@checkstack",
+  "updated": "2026-12-17T22:03:30.367Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-17T22:03:30.367Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-17T22:02:14.024Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}
