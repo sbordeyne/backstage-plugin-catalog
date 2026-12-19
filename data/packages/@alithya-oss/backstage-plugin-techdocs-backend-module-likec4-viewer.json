@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-19T03:49:12.303Z",
+  "deprecated": "",
+  "description": "TechDocs backend module that publishes the full LikeC4 viewer in each docs site that has a LikeC4 project.",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins#readme",
+  "keywords": [
+    "backstage",
+    "likec4",
+    "techdocs"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugin-techdocs-backend-module-likec4-viewer",
+  "plugin_id": "techdocs",
+  "readme": "# @alithya-oss/backstage-plugin-techdocs-backend-module-likec4-viewer\n\nA TechDocs backend module that publishes the full [LikeC4](https://likec4.dev)\nviewer (`likec4 build`) in each docs site that has a LikeC4 project. The viewer\nlists every view, navigates between them, and has search, element details, zoom\nand pan.\n\nThe build runs in the backend, as platform code. Docs repositories only provide\nthe model: they need no MkDocs hook and no script, and the TechDocs key\nallow-list stays as it is.\n\nShow the viewer on a page with the\n[`techdocs-module-addon-likec4`](../techdocs-module-addon-likec4/README.md)\nfrontend addon and a placeholder (see [Use](#use)).\n\n## Install\n\n```sh\nyarn --cwd packages/backend add @alithya-oss/backstage-plugin-techdocs-backend-module-likec4-viewer\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import('@backstage/plugin-techdocs-backend'));\nbackend.add(\n  import('@alithya-oss/backstage-plugin-techdocs-backend-module-likec4-viewer'),\n);\n```\n\n## Configuration\n\n```yaml\ntechdocs:\n  builder: 'local'\n  generator:\n    runIn: 'local'\n  likec4Viewer:\n    # Executable and first arguments of the LikeC4 CLI, run without a shell.\n    # Default: ['likec4'].\n    command: ['likec4']\n    # Folder of the viewer inside the project folder of the site. Default: viewer.\n    outputDirName: viewer\n    # Time limit of one build, in milliseconds. Default: 300000.\n    timeoutMs: 300000\n```\n\n- The module needs `techdocs.generator.runIn: local`. With another value it logs\n  an error and does nothing.\n- The backend host needs Node.js and the LikeC4 CLI 1.61 or later. Install it\n  at a pinned version in the backend image rather than using `npx`, which\n  downloads it at build time.\n- The module replaces the default TechDocs generator with one that runs it,\n  then the viewer builds. Do not combine it with another module that also\n  replaces the default generator.\n- With `techdocs.builder: external`, the backend does not build docs, so the\n  module has no effect. Run `likec4 build` in your CI instead, with the same\n  options as below.\n\n## Use\n\nAfter the MkDocs build, the module looks for LikeC4 projects in the docs folder\n(`docs_dir` of `mkdocs.yml`): each folder with a `likec4.config.json` or a\n`.likec4rc`. For a project in `<docs>/architecture/c4` it runs:\n\n```sh\nlikec4 build --base ./ --use-hash-history --no-build-webcomponent --no-use-dot \\\n  -o <site>/architecture/c4/viewer <docs>/architecture/c4\n```\n\nPut the placeholder on any page. The path is relative to the root of the site:\n\n```html\n<div\n  data-likec4-viewer=\"architecture/c4/viewer/index.html\"\n  data-likec4-title=\"LikeC4 viewer\"\n></div>\n```\n\n- Projects defined by `likec4.config.{js,ts,mjs,cjs,mts,cts}` are skipped with a\n  warning, because the CLI would run that file as code. Use\n  `likec4.config.json`.\n- Hidden folders and `node_modules` are not searched.\n- A failed viewer build is logged in the build log and does not fail the docs\n  build. The page then shows the addon's \"could not be loaded\" message.\n\n## Security\n\nThe module runs the LikeC4 CLI on the model files of the docs repository, as\n`mkdocs-likec4` does for the views. The model is data. The published viewer is\nJavaScript from the docs site that the addon runs in the reader with the page's\norigin; enable it only for TechDocs sources you trust.\n",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/architecture-as-code/plugins/techdocs-backend-module-likec4-viewer",
+  "role": "backend-plugin-module",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-19T03:50:28.373Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-19T03:50:28.373Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-19T03:49:12.303Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

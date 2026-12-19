@@ -1,0 +1,45 @@
+{
+  "author": "",
+  "created": "2026-12-18T13:01:50.058Z",
+  "deprecated": "",
+  "description": "This plugin creates a new page in Backstage where the user can validate the entities.",
+  "homepage": "https://backstage.io",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "asra_km",
+    "glora_li",
+    "jason_ccl",
+    "ljry",
+    "lljry",
+    "louzen",
+    "nodejs_3rd",
+    "nodejs_mgr",
+    "npm_3rd_aoe",
+    "social4hyq",
+    "virtfans",
+    "w30010987",
+    "yzz_0126",
+    "z30010987",
+    "zhenghongfei"
+  ],
+  "name": "@ohos-ports/backstage-community-plugin-entity-validation",
+  "plugin_id": "entity-validation",
+  "readme": "# entity-validation\n\nThis plugin creates a new page in Backstage where the user can validate the entities.\n\n![Entity Validation](./docs/entity-validation.png)\n\n## Getting started\n\nFirst of all, install the package in the `app` package by running the following command:\n\n```bash\n# From your Backstage root directory\nyarn --cwd packages/app add @backstage-community/plugin-entity-validation\n```\n\nAdd the new route to the app by adding the following line:\n\n```typescript\n// In packages/app/src/App.tsx\nimport { EntityValidationPage } from '@backstage-community/plugin-entity-validation';\n\nconst routes = (\n  <FlatRoutes>\n    {/* ...other routes */}\n    <Route path=\"/entity-validation\" element={<EntityValidationPage />} />\n  </FlatRoutes>\n);\n```\n\nTo add the new page to your sidebar, you must include these lines in your `Root.tsx` file:\n\n```typescript\n    // In packages/app/src/components/Root/Root.tsx\n    import BuildIcon from '@material-ui/icons/Build';\n\n    ...\n\n    export const Root = ({ children }: PropsWithChildren<{}>) => (\n      <SidebarPage>\n        <Sidebar>\n          {/* ...other elements */}\n          <SidebarGroup label=\"Menu\" icon={<MenuIcon />}>\n            {/* Global nav, not org-specific */}\n            {/* ...other sidebars */}\n            <SidebarItem icon={BuildIcon} to=\"entity-validation\" text=\"Validator\" />\n            {/* End global nav */}\n            <SidebarDivider />\n          </SidebarGroup>\n          {/* ...other elements */}\n        </Sidebar>\n        {children}\n      </SidebarPage>\n    );\n```\n\n## New Frontend System\n\n### Setup\n\nThe plugin should be automatically discovered and enabled by Backstage. If you are not using [feature discovery](https://backstage.io/docs/frontend-system/architecture/app/#feature-discovery), you can manually enable the plugin by adding it to your app:\n\n```tsx\n// packages/app/src/App.tsx\nimport entityValidationPlugin from '@backstage-community/plugin-entity-validation/alpha';\n\nconst app = createApp({\n  features: [\n    // ...\n    entityValidationPlugin,\n  ],\n});\n```\n\n### Extensions\n\nThe following extensions are available in the plugin:\n\n- `page:entity-validation`\n- `nav-item:entity-validation`\n\n## Embedding inside other pages\n\nThe plugin can also be embedded inside other pages.\n\n### Devtools\n\nHere's how to add Entity Validation to the [DevTools](https://github.com/backstage/backstage/tree/master/plugins/devtools) plugin:\n\n1. Install the Entity Validation plugin and add the route to your app as per the [Getting Started](#getting-started) section.\n\n2. Add the following import to your `CustomDevToolsPage.tsx`:\n\n   `import { EntityValidationContent } from '@backstage-community/plugin-entity-validation';`\n\n3. Then add a new `DevToolsLayout.Route` to the end of your `DevToolsLayout` like this:\n\n   ```diff\n     <DevToolsLayout>\n       ...\n   +   <DevToolsLayout.Route path=\"entity-validation\" title=\"Entity Validation\">\n   +     <EntityValidationContent\n   +      contentHead={<Typography variant=\"h6\">Entity Validation</Typography>} />\n   +   </DevToolsLayout.Route>\n     </DevToolsLayout>\n   ```\n",
+  "repository": "https://github.com/ohos-ports/ohos-ports/tree/HEAD/ports/backstage-community-plugin-entity-validation/0.26.1",
+  "role": "frontend-plugin",
+  "scope": "@ohos-ports",
+  "updated": "2026-12-18T13:03:05.401Z",
+  "version": "0.26.1-beta.1",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-18T13:03:05.401Z",
+      "version": "0.26.1-beta.1"
+    },
+    {
+      "date": "2026-12-18T13:01:50.058Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

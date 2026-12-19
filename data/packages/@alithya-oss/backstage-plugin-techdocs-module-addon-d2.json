@@ -1,0 +1,36 @@
+{
+  "author": "",
+  "created": "2026-12-19T03:49:19.302Z",
+  "deprecated": "",
+  "description": "TechDocs addon that renders D2 diagrams built by mkdocs-d2-plugin.",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins#readme",
+  "keywords": [
+    "addon",
+    "backstage",
+    "d2",
+    "techdocs"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugin-techdocs-module-addon-d2",
+  "plugin_id": "techdocs",
+  "readme": "# @alithya-oss/backstage-plugin-techdocs-module-addon-d2\n\nA TechDocs addon that displays the D2 diagrams built by\n[`mkdocs-d2-plugin`](https://github.com/landmaj/mkdocs-d2-plugin) with their\ntheme colours, in the light and dark Backstage themes.\n\n## Why an addon is needed\n\n`mkdocs-d2-plugin` inlines each diagram as an SVG while MkDocs builds the site.\nThe TechDocs reader sanitizes every page and removes all `<style>` elements,\nincluding the one inside each D2 SVG that holds the theme colours. Without this\naddon the diagram structure is intact but shapes and text have no colours.\n\nThe addon restores the colours for D2 themes 0 (light) and 200 (dark), shows the\nvariant that matches the active Backstage theme, and scales each diagram to the\ncontent column. It renders nothing itself and only touches `.d2` containers that\ncontain an SVG. Pages without D2 diagrams are left unchanged.\n\n## Install\n\nNew frontend system:\n\n```ts\nimport { techDocsD2AddonModule } from '@alithya-oss/backstage-plugin-techdocs-module-addon-d2';\n\nexport default createApp({ features: [techDocsD2AddonModule] });\n```\n\nClassic frontend system:\n\n```tsx\nimport { D2Addon } from '@alithya-oss/backstage-plugin-techdocs-module-addon-d2/legacy';\n\n<TechDocsAddons>\n  <D2Addon />\n</TechDocsAddons>;\n```\n\nTo disable the addon in the new frontend system without removing the package:\n\n```yaml\napp:\n  extensions:\n    - addon:techdocs/d2:\n        disabled: true\n```\n\n## Build side (generator)\n\nThe diagrams are produced when the site is built, not in the browser.\n\n- Python packages: `mkdocs-techdocs-core` and `mkdocs-d2-plugin`.\n- Binary: [`d2`](https://d2lang.com) 0.6.3 or later, on the `PATH` of the\n  generator.\n- `mkdocs.yml`:\n\n  ```yaml\n  plugins:\n    - techdocs-core\n    - d2:\n        theme: 0\n        dark_theme: 200\n  ```\n\n- `app-config.yaml`: the TechDocs generator removes MkDocs plugins that are not\n  in its allow-list, so `d2` must be added:\n\n  ```yaml\n  techdocs:\n    generator:\n      mkdocs:\n        dangerouslyAllowAdditionalPlugins: ['d2']\n  ```\n\n  When the build runs outside Backstage (`techdocs.builder: external`,\n  `techdocs-cli generate`), the same allow-list applies through the CLI.\n  This setting is instance-wide: enable it only when every TechDocs source is\n  trusted.\n\nThe reader needs no setting for D2.\n\n## Limits\n\n- Only D2 themes **0** and **200** get exact colours. A page built with another\n  `theme` or `dark_theme` id stays legible but uses the palette of theme 0 or 200. Colours set explicitly in a `.d2` source are kept.\n- The font that D2 embeds in the SVG is also removed by the reader, so text uses\n  the Backstage font. A label can be slightly wider than its box.\n- Light and dark variants: the addon picks the variant from the active Backstage\n  theme. Without `dark_theme` in `mkdocs.yml`, the single diagram is recoloured\n  with the palette of the active theme.\n- The addon adds one `<style>` element to the reader. A `style-src` Content\n  Security Policy stricter than the Backstage default (`'self' 'unsafe-inline'`)\n  must allow it.\n- If a diagram must keep its exact build-time look, emit it as an image\n  (`<img src=\"diagram.svg\">`): the browser applies the SVG's own style.\n\n## Does the Backstage theme reach `data-md-color-scheme`?\n\nNo. A search of `@backstage/plugin-techdocs` 1.20.0 finds no code that sets\n`data-md-color-scheme`; the attribute only exists if the built MkDocs page\ncarries it, so it reflects the build, not the Backstage theme. The addon does\nnot read it. It sets the variant from `appThemeApiRef` and sets `display` on\n`.d2-light` and `.d2-dark` itself, which also overrides the visibility rule of\n`mkdocs-d2-plugin`'s stylesheet. This was checked in the source, not in a\nbrowser; the visual check belongs to the Verify step.\n\n## Development\n\nThe theme rules in `src/d2Theme.ts` are generated from the D2 theme catalog.\nTo regenerate them (needs the `d2` binary):\n\n```bash\nyarn generate:d2-theme\n```\n\nThe HTML fixtures in `src/d2Fixtures.ts` are real `mkdocs-d2-plugin` output.\nTo regenerate them (needs `mkdocs`, `mkdocs-d2-plugin` and `d2`):\n\n```bash\nyarn generate:d2-fixtures\n```\n\n`src/sanitizer.contract.test.ts` passes the fixtures through DOMPurify with the\nreader's options. If a change in the TechDocs reader keeps the SVG `<style>`,\nthat test fails and the stylesheet can be dropped.\n",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/architecture-as-code/plugins/techdocs-module-addon-d2",
+  "role": "frontend-plugin-module",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-19T03:50:34.908Z",
+  "version": "0.2.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-19T03:50:34.908Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-19T03:49:19.302Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

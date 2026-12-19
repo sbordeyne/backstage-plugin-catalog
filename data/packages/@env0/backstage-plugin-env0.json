@@ -18,10 +18,14 @@
   "repository": "https://github.com/env0/env0-backstage-plugin",
   "role": "frontend-plugin",
   "scope": "@env0",
-  "updated": "2026-12-11T18:06:02.406Z",
-  "version": "0.2.3",
-  "version_count": 5,
+  "updated": "2026-12-18T13:01:20.242Z",
+  "version": "0.2.4",
+  "version_count": 6,
   "versions": [
+    {
+      "date": "2026-12-18T13:01:20.242Z",
+      "version": "0.2.4"
+    },
     {
       "date": "2026-12-11T18:06:02.406Z",
       "version": "0.2.3"

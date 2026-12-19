@@ -1,0 +1,47 @@
+{
+  "author": "",
+  "created": "2026-12-19T02:46:12.340Z",
+  "deprecated": "",
+  "description": "A Backstage plugin for building an exploration page of your software ecosystem",
+  "homepage": "https://backstage.io",
+  "keywords": [
+    "backstage"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "asra_km",
+    "glora_li",
+    "jason_ccl",
+    "ljry",
+    "lljry",
+    "louzen",
+    "nodejs_3rd",
+    "nodejs_mgr",
+    "npm_3rd_aoe",
+    "social4hyq",
+    "virtfans",
+    "w30010987",
+    "yzz_0126",
+    "z30010987",
+    "zhenghongfei"
+  ],
+  "name": "@ohos-ports/backstage-community-plugin-explore",
+  "plugin_id": "explore",
+  "readme": "# @ohos-ports/backstage-community-plugin-explore\n\n> **HarmonyOS (OpenHarmony) port of [@backstage-community/plugin-explore](https://www.npmjs.com/package/@backstage-community/plugin-explore) v1.2.1.**\n>\n> This is a prebuilt beta port published by the [ohos-ports](https://github.com/ohos-ports/ohos-ports) project. Runtime dependencies with known platform concerns have been replaced by their @ohos-ports counterparts:\n> - @backstage/core-compat-api -> @ohos-ports/backstage-core-compat-api\n> - @backstage/core-components -> @ohos-ports/backstage-core-components\n> - @backstage/plugin-catalog-react -> @ohos-ports/backstage-plugin-catalog-react\n> - react-use -> @ohos-ports/react-use\n>\n> The prebuilt dist/ output is unchanged apart from the dependency reference sync above. Verified on HarmonyOS (OpenHarmony) Node.js v26 for module loading and API surface; component rendering verified in the HarmonyOS ArkWeb browser.\n\n---\n\n\nWelcome to the explore plugin!\n\nThis plugin helps to visualize the top level entities like domains, groups and tools in your ecosystem.\n\n## Setup\n\nThe following sections will help you get the Explore plugin setup and running.\n\n### Backend\n\nYou need to setup the\n[Explore backend plugin](https://github.com/backstage/community-plugins/tree/main/workspaces/explore/plugins/explore-backend)\nbefore you move forward with any of these steps if you haven't already.\n\n### Installation\n\nInstall this plugin:\n\n```bash\n# From your Backstage root directory\nyarn --cwd packages/app add @backstage-community/plugin-explore\n```\n\n### Add the plugin to your `packages/app`\n\nAdd the root page that the playlist plugin provides to your app. You can choose\nany path for the route, but we recommend the following:\n\n```diff\n// packages/app/src/App.tsx\n+ import { ExplorePage } from '@backstage-community/plugin-explore';\n\n...\n\n<FlatRoutes>\n  <Route path=\"/catalog\" element={<CatalogIndexPage />} />\n  <Route path=\"/catalog/:namespace/:kind/:name\" element={<CatalogEntityPage />}>\n    {entityPage}\n  </Route>\n+  <Route path=\"/explore\" element={<ExplorePage />} />\n  ...\n</FlatRoutes>\n```\n\nYou may also want to add a link to the playlist page to your application\nsidebar:\n\n```diff\n// packages/app/src/components/Root/Root.tsx\n+import LayersIcon from '@material-ui/icons/Layers';\n\nexport const Root = ({ children }: PropsWithChildren<{}>) => (\n  <SidebarPage>\n    <Sidebar>\n+      <SidebarItem icon={LayersIcon} to=\"explore\" text=\"Explore\" />\n      ...\n    </Sidebar>\n```\n\n### Use search result list item for Explore Tools\n\nWhen you have your `packages/app/src/components/search/SearchPage.tsx` file\nready to make modifications, add the following code snippet to add the\n`ToolSearchResultListItem` when the type of the search results are\n`tool`.\n\n```diff\n+import { ToolSearchResultListItem } from '@backstage-community/plugin-explore';\n+import BuildIcon from '@material-ui/icons/Build';\n\nconst SearchPage = () => {\n ...\n  <SearchResult>\n    {({ results }) => (\n      <List>\n        {results.map(({ type, document, highlight, rank }) => {\n          switch (type) {\n            ...\n+            case 'tools':\n+              return (\n+                <ToolSearchResultListItem\n+                  icon={<BuildIcon />}\n+                  key={document.location}\n+                  result={document}\n+                  highlight={highlight}\n+                  rank={rank}\n+                />\n+              );\n          }\n        })}\n      </List>\n    )}\n    ...\n  </SearchResult>\n...\n```\n\n## New Frontend System\n\n### Setup\n\nIf you're using [feature discovery](https://backstage.io/docs/frontend-system/architecture/app/#feature-discovery), the plugin should be automatically discovered and enabled. Otherwise, you can manually enable the plugin by adding it to your app:\n\n```tsx\n// packages/app/src/App.tsx\nimport explorePlugin from '@backstage-community/plugin-explore/alpha';\n\nconst app = createApp({\n  features: [\n    // ...\n    explorePlugin,\n  ],\n});\n```\n\n### Extensions\n\nThe following extensions are available in the plugin:\n\n- `api:explore`\n- `page:explore`\n- `nav-item:explore`\n- `search-result-list-item:explore`\n\n## Customization\n\nCreate a custom explore page in\n`packages/app/src/components/explore/ExplorePage.tsx`.\n\n```tsx\nimport {\n  CatalogKindExploreContent,\n  ExploreLayout,\n} from '@backstage-community/plugin-explore';\nimport React from 'react';\nimport { InnerSourceExploreContent } from './InnerSourceExploreContent';\n\nexport const ExplorePage = () => {\n  return (\n    <ExploreLayout\n      title=\"Explore the ACME corp ecosystem\"\n      subtitle=\"Browse our ecosystem\"\n    >\n      <ExploreLayout.Route path=\"domains\" title=\"Domains\">\n        <CatalogKindExploreContent kind=\"domain\" />\n      </ExploreLayout.Route>\n      <ExploreLayout.Route path=\"systems\" title=\"Systems\">\n        <CatalogKindExploreContent kind=\"system\" />\n      </ExploreLayout.Route>\n      <ExploreLayout.Route path=\"inner-source\" title=\"InnerSource\">\n        <InnerSourceExploreContent />\n      </ExploreLayout.Route>\n    </ExploreLayout>\n  );\n};\n\nexport const explorePage = <ExplorePage />;\n```\n\nNow register the new explore page in `packages/app/src/App.tsx`.\n\n```diff\n+import { explorePage } from './components/explore/ExplorePage';\n\nconst routes = (\n  <FlatRoutes>\n-    <Route path=\"/explore\" element={<ExplorePage />} />\n+    <Route path=\"/explore\" element={<ExplorePage />}>\n+      {explorePage}\n+    </Route>\n  </FlatRoutes>\n);\n```\n",
+  "repository": "https://github.com/ohos-ports/ohos-ports/tree/HEAD/ports/backstage-community-plugin-explore/1.2.1",
+  "role": "frontend-plugin",
+  "scope": "@ohos-ports",
+  "updated": "2026-12-19T02:47:28.353Z",
+  "version": "1.2.1-beta.1",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-19T02:47:28.353Z",
+      "version": "1.2.1-beta.1"
+    },
+    {
+      "date": "2026-12-19T02:46:12.340Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

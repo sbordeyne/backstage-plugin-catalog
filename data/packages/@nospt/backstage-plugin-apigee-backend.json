@@ -25,10 +25,14 @@
   "repository": "https://github.com/nosportugal/backstage-plugin-apigee/tree/HEAD/plugins/apigee-backend",
   "role": "backend-plugin",
   "scope": "@nospt",
-  "updated": "2026-12-16T18:19:03.629Z",
-  "version": "1.3.0",
-  "version_count": 6,
+  "updated": "2026-12-18T14:49:20.337Z",
+  "version": "1.3.1",
+  "version_count": 7,
   "versions": [
+    {
+      "date": "2026-12-18T14:49:20.337Z",
+      "version": "1.3.1"
+    },
     {
       "date": "2026-12-16T18:19:03.629Z",
       "version": "1.3.0"

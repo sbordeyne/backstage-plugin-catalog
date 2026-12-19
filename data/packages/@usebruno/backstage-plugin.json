@@ -22,10 +22,14 @@
   "repository": "https://github.com/usebruno/bruno-backstage-plugin/tree/HEAD/plugins/bruno",
   "role": "frontend-plugin",
   "scope": "@usebruno",
-  "updated": "2026-12-15T14:16:19.199Z",
-  "version": "0.1.1",
-  "version_count": 3,
+  "updated": "2026-12-18T16:02:12.635Z",
+  "version": "0.1.2",
+  "version_count": 4,
   "versions": [
+    {
+      "date": "2026-12-18T16:02:12.635Z",
+      "version": "0.1.2"
+    },
     {
       "date": "2026-12-15T14:16:19.199Z",
       "version": "0.1.1"

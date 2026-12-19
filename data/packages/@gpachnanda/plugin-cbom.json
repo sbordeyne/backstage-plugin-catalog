@@ -1,0 +1,37 @@
+{
+  "author": "",
+  "created": "2026-12-18T17:05:56.784Z",
+  "deprecated": "",
+  "description": "Frontend for the cbom plugin: a component's cryptography bill of materials",
+  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "cbom",
+    "cryptography",
+    "cyclonedx"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "gpachnanda"
+  ],
+  "name": "@gpachnanda/plugin-cbom",
+  "plugin_id": "cbom",
+  "readme": "# @gpachnanda/plugin-cbom\n\nAdds a **Cryptography** tab to every catalog component: what cryptography it uses, the status of each asset and where\nit is used. It needs `@gpachnanda/plugin-cbom-backend`.\n\n## Install\n\nAdd the package to your app. With `app.packages: all` it is discovered; otherwise pass its default export to\n`createApp({ features })`.\n",
+  "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/cbom",
+  "role": "frontend-plugin",
+  "scope": "@gpachnanda",
+  "updated": "2026-12-18T17:07:14.040Z",
+  "version": "0.0.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-18T17:07:14.040Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-18T17:05:56.784Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

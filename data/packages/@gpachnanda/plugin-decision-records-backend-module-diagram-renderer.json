@@ -1,0 +1,41 @@
+{
+  "author": "",
+  "created": "2026-12-18T17:05:54.033Z",
+  "deprecated": "",
+  "description": "Draws the diagrams of ADRs and RFCs with a Kroki or PlantUML server you run.",
+  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "keywords": [
+    "adr",
+    "backstage",
+    "backstage-plugin",
+    "decision-records",
+    "diagrams",
+    "kroki",
+    "mermaid",
+    "plantuml",
+    "rfc"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "gpachnanda"
+  ],
+  "name": "@gpachnanda/plugin-decision-records-backend-module-diagram-renderer",
+  "plugin_id": "decision-records",
+  "readme": "# Diagram renderer module for Decision Records\n\nDraws the diagrams of ADRs and RFCs with a [Kroki](https://kroki.io/) or PlantUML server **that you run**, so that they\nare published as pictures. Add it next to `@gpachnanda/plugin-decision-records-backend`:\n\n```ts\nbackend.add(\n  import('@gpachnanda/plugin-decision-records-backend-module-diagram-renderer'),\n);\n```\n\n```yaml\ndecisionRecords:\n  diagrams:\n    renderers:\n      - { id: kroki, url: http://localhost:8000 }\n```\n\nKroki draws Mermaid, BPMN, Excalidraw and draw.io with companion containers; see its\n[installation guide](https://docs.kroki.io/kroki/setup/install/). Kroki marks draw.io support as experimental: a\n`.drawio.svg` or `.drawio.png` export kept in the repository needs no renderer at all.\n\nPublic servers are refused unless `decisionRecords.diagrams.allowPublicRenderer` is `true`, because the source of\nyour diagrams would be sent to them.\n",
+  "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/decision-records-backend-module-diagram-renderer",
+  "role": "backend-plugin-module",
+  "scope": "@gpachnanda",
+  "updated": "2026-12-18T17:09:01.279Z",
+  "version": "0.0.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-18T17:09:01.279Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-18T17:05:54.033Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

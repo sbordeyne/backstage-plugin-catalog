@@ -1,0 +1,37 @@
+{
+  "author": "",
+  "created": "2026-12-18T17:05:48.797Z",
+  "deprecated": "",
+  "description": "Collects each component's CycloneDX cryptography bill of materials and serves it",
+  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "cbom",
+    "cryptography",
+    "cyclonedx"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "gpachnanda"
+  ],
+  "name": "@gpachnanda/plugin-cbom-backend",
+  "plugin_id": "cbom",
+  "readme": "# @gpachnanda/plugin-cbom-backend\n\nCollects each component's CycloneDX cryptography bill of materials and serves it.\n\n## Install\n\n```ts\nbackend.add(import('@gpachnanda/plugin-cbom-backend'));\n```\n\n## Where the file is\n\nBy default `cbom.json` beside the component's source (`backstage.io/source-location`). To name another file or a\nURL, such as a CI release asset, annotate the component with `cbom.backstage.io/location`. Files are read through\nBackstage's `UrlReader`, so your integrations and `backend.reading.allow` apply.\n\n## Settings\n\nAll are optional, under `cbom`: `defaultPath`, `schedule`, `maxBytes`, `statuses` and `rules`.\n",
+  "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/cbom-backend",
+  "role": "backend-plugin",
+  "scope": "@gpachnanda",
+  "updated": "2026-12-18T17:07:55.068Z",
+  "version": "0.0.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-18T17:07:55.068Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-18T17:05:48.797Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}
