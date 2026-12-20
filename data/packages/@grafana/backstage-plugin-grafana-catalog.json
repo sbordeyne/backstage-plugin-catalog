@@ -12,7 +12,8 @@
   ],
   "license": "Apache-2.0",
   "maintainers": [
-    "grafanabot"
+    "grafanabot",
+    "torkelo"
   ],
   "name": "@grafana/backstage-plugin-grafana-catalog",
   "plugin_id": "",

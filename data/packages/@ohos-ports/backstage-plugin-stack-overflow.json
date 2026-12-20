@@ -1,0 +1,45 @@
+{
+  "author": "",
+  "created": "2026-12-19T07:55:02.674Z",
+  "deprecated": "",
+  "description": "This package has been moved to the [backstage-community/plugins](https://github.com/backstage/community-plugins) repository. Migrate to using `@backstage-community/plugin-stack-overflow` instead.",
+  "homepage": "https://backstage.io",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "asra_km",
+    "glora_li",
+    "jason_ccl",
+    "ljry",
+    "lljry",
+    "louzen",
+    "nodejs_3rd",
+    "nodejs_mgr",
+    "npm_3rd_aoe",
+    "social4hyq",
+    "virtfans",
+    "w30010987",
+    "yzz_0126",
+    "z30010987",
+    "zhenghongfei"
+  ],
+  "name": "@ohos-ports/backstage-plugin-stack-overflow",
+  "plugin_id": "",
+  "readme": "# Deprecated\n\nThis package has been moved to the [backstage-community/plugins](https://github.com/backstage/community-plugins) repository. Migrate to using `@backstage-community/plugin-stack-overflow` instead.\n",
+  "repository": "https://github.com/ohos-ports/ohos-ports/tree/HEAD/ports/backstage-plugin-stack-overflow/0.1.30",
+  "role": "frontend-plugin",
+  "scope": "@ohos-ports",
+  "updated": "2026-12-19T07:56:18.347Z",
+  "version": "0.1.30-beta.1",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-19T07:56:18.347Z",
+      "version": "0.1.30-beta.1"
+    },
+    {
+      "date": "2026-12-19T07:55:02.674Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}
