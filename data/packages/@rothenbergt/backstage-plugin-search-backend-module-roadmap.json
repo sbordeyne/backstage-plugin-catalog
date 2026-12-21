@@ -15,10 +15,14 @@
   "repository": "",
   "role": "backend-plugin-module",
   "scope": "@rothenbergt",
-  "updated": "2026-12-03T20:56:37.482Z",
-  "version": "0.2.3",
-  "version_count": 4,
+  "updated": "2026-12-20T17:01:19.924Z",
+  "version": "0.3.0",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2026-12-20T17:01:19.924Z",
+      "version": "0.3.0"
+    },
     {
       "date": "2026-12-03T20:56:37.482Z",
       "version": "0.2.3"
