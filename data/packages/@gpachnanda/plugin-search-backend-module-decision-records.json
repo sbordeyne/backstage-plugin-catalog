@@ -22,10 +22,14 @@
   "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/search-backend-module-decision-records",
   "role": "backend-plugin-module",
   "scope": "@gpachnanda",
-  "updated": "2026-12-13T09:51:05.929Z",
-  "version": "0.2.0",
-  "version_count": 3,
+  "updated": "2026-12-21T09:38:42.237Z",
+  "version": "0.2.1",
+  "version_count": 4,
   "versions": [
+    {
+      "date": "2026-12-21T09:38:42.237Z",
+      "version": "0.2.1"
+    },
     {
       "date": "2026-12-13T09:51:05.929Z",
       "version": "0.2.0"

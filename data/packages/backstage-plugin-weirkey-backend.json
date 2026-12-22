@@ -1,0 +1,41 @@
+{
+  "author": "",
+  "created": "2026-12-22T03:39:25.953Z",
+  "deprecated": "",
+  "description": "Backstage backend plugin for Weirkey: signs Weirkey calls for the signed-in user, so Weirkey never sees their Backstage token.",
+  "homepage": "https://github.com/Worked-Fine-In-Dev/weirkey#readme",
+  "keywords": [
+    "access",
+    "approval",
+    "backstage",
+    "backstage-plugin",
+    "weirkey"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "worked_fine_in_dev"
+  ],
+  "name": "backstage-plugin-weirkey-backend",
+  "plugin_id": "weirkey",
+  "readme": "<img src=\"https://raw.githubusercontent.com/Worked-Fine-In-Dev/weirkey/main/docs/assets/logo.png\" alt=\"Weirkey logo\" width=\"96\" height=\"96\">\n\n# Weirkey for Backstage: backend plugin\n\nThe backend half of the [Weirkey Backstage plugin](https://github.com/Worked-Fine-In-Dev/weirkey/blob/main/backstage-plugin/README.md). It serves\n`/api/weirkey` and calls Weirkey for the signed-in user, so Weirkey never receives the user's\nBackstage token.\n\nFor each call it:\n\n1. checks the caller's Backstage credentials and refuses anything but a signed-in user, such as\n   another plugin's service token or a cookie;\n2. passes on only the calls the frontend plugin makes: who am I, systems, requests, and\n   asking for access;\n3. sends Weirkey an assertion signed with its own Ed25519 key, naming the user's entity ref,\n   the audience `weirkey`, and the method and path of this call, valid for 60 seconds.\n\nWeirkey checks the assertion against `WEIRKEY_BACKSTAGE_PUBLIC_KEY` and acts as the human actor\nlinked to `backstage:<user entity ref>`. An assertion is no use for a different call, and\nWeirkey refuses a Backstage user token sent to it directly.\n\nThe plugin can't tell the Backstage page from anything else that holds the user's token, and\nBackstage forwards that token to every proxy endpoint with `credentials: forward` and to other\nbackend plugins. Whoever receives it can call this plugin as the user while the token is valid:\nread the user's requests and systems, and ask for access in their name. So the plugin never\npasses on approving, denying, running or cancelling, and Weirkey refuses those, and re-scoping\nand collecting credentials, from a Backstage sign-in. Approvers decide in Weirkey's web UI, in\nSlack or with the CLI.\n\n## Install\n\n```bash\nyarn --cwd packages/backend add backstage-plugin-weirkey-backend\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import(\"backstage-plugin-weirkey-backend\"));\n```\n\n## Configure\n\n```bash\nopenssl genpkey -algorithm ed25519 -out weirkey-backstage.pem\nopenssl pkey -in weirkey-backstage.pem -pubout   # goes in WEIRKEY_BACKSTAGE_PUBLIC_KEY\n```\n\n```yaml\n# app-config.yaml\nweirkey:\n  baseUrl: https://weirkey.example.com # Weirkey's root URL\n  privateKey: ${WEIRKEY_BACKSTAGE_PRIVATE_KEY} # the PEM above\n```\n\n`privateKey` is marked secret in the config schema, so Backstage never sends it to the browser.\nWhoever has it can act as any linked Backstage user: keep it in the Backstage backend only, and\nreplace the key pair on both sides if it leaks. Code running inside the Backstage backend can\nread its config, so install only backend plugins you trust.\n",
+  "repository": "https://github.com/Worked-Fine-In-Dev/weirkey/tree/HEAD/backstage-plugin-backend",
+  "role": "backend-plugin",
+  "scope": "",
+  "updated": "2026-12-22T03:53:50.533Z",
+  "version": "0.4.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-22T03:53:50.533Z",
+      "version": "0.4.0"
+    },
+    {
+      "date": "2026-12-22T03:42:03.620Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-22T03:39:25.953Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

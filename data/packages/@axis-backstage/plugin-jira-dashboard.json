@@ -18,10 +18,14 @@
   "repository": "https://github.com/AxisCommunications/backstage-plugins/tree/HEAD/plugins/jira-dashboard",
   "role": "frontend-plugin",
   "scope": "@axis-backstage",
-  "updated": "2026-09-10T08:47:36.562Z",
-  "version": "2.4.1",
-  "version_count": 58,
+  "updated": "2026-12-21T07:13:38.048Z",
+  "version": "3.0.0",
+  "version_count": 59,
   "versions": [
+    {
+      "date": "2026-12-21T07:13:38.048Z",
+      "version": "3.0.0"
+    },
     {
       "date": "2026-09-10T08:47:36.562Z",
       "version": "2.4.1"
@@ -77,10 +81,6 @@
     {
       "date": "2025-08-29T14:16:08.103Z",
       "version": "2.1.0"
-    },
-    {
-      "date": "2025-08-26T12:15:32.134Z",
-      "version": "2.0.0"
     }
   ]
 }

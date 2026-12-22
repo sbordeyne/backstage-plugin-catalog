@@ -1,0 +1,31 @@
+{
+  "author": "",
+  "created": "2026-12-22T01:01:07.485Z",
+  "deprecated": "",
+  "description": "Strands Agents module package for the GenAI AWS plugins for Backstage",
+  "homepage": "https://github.com/alithya-oss/backstage-plugins#readme",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "fjudith"
+  ],
+  "name": "@alithya-oss/backstage-plugins-aws-genai-agent-strands",
+  "plugin_id": "aws-genai",
+  "readme": "# Generative AI plugin for Backstage - Strands Agent Type\n\nBackend module that adds the `strands` agent type, based on the\n[Strands Agents SDK](https://github.com/strands-agents/sdk-typescript), to the\nGenerative AI plugin for Backstage.\n\n- Amazon Bedrock or Open Responses as the model provider\n- Conversation state in the Backstage database, or in S3 or local files\n- Tool approval and conversation branches\n- In-process agent, or an agent deployed on Amazon Bedrock AgentCore Runtime\n- Optional OpenTelemetry tracing\n\n## Installation\n\n```shell\nyarn workspace backend add @alithya-oss/backstage-plugins-aws-genai-agent-strands\n```\n\n```typescript\nbackend.add(import('@alithya-oss/backstage-plugins-aws-genai-backend'));\nbackend.add(import('@alithya-oss/backstage-plugins-aws-genai-agent-strands'));\n```\n\n## Configuration\n\n```yaml\ngenai:\n  agents:\n    support:\n      type: strands\n      description: Answers questions about our platform\n      prompt: You are a helpful assistant.\n      strands:\n        model:\n          provider: bedrock\n          bedrock:\n            region: us-west-2\n            modelId: 'anthropic.claude-sonnet-4-20250514-v1:0'\n```\n\nThe full reference (models, state, runtimes, approval, tracing, IAM permissions\nand the AgentCore Runtime deployment guide) is in the\n[Strands agent documentation](../../docs/genai/strands-agent.md).\n\nEnabling `strands.tracing` sends prompts, answers and tool content to your\nOpenTelemetry collector.\n",
+  "repository": "https://github.com/alithya-oss/backstage-plugins/tree/HEAD/workspaces/aws/plugins/aws-genai-agent-strands",
+  "role": "backend-plugin-module",
+  "scope": "@alithya-oss",
+  "updated": "2026-12-22T01:02:22.806Z",
+  "version": "0.2.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-22T01:02:22.806Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-22T01:01:07.485Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

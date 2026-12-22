@@ -1,0 +1,50 @@
+{
+  "author": "",
+  "created": "2026-12-22T03:04:41.091Z",
+  "deprecated": "",
+  "description": "Welcome to the toolbox plugin\\!",
+  "homepage": "https://github.com/drodil/backstage-plugin-toolbox",
+  "keywords": [
+    "backstage",
+    "backstage.io",
+    "frontend",
+    "plugin"
+  ],
+  "license": "MIT",
+  "maintainers": [
+    "asra_km",
+    "glora_li",
+    "jason_ccl",
+    "ljry",
+    "lljry",
+    "louzen",
+    "nodejs_3rd",
+    "nodejs_mgr",
+    "npm_3rd_aoe",
+    "social4hyq",
+    "virtfans",
+    "w30010987",
+    "yzz_0126",
+    "z30010987",
+    "zhenghongfei"
+  ],
+  "name": "@ohos-ports/drodil-backstage-plugin-toolbox",
+  "plugin_id": "toolbox",
+  "readme": "# toolbox\n\nWelcome to the toolbox plugin\\!\n\n## Getting started\n\nRun `yarn start` in the root directory and navigate to [/toolbox](http://localhost:3000/toolbox).\n\nYou can also serve the plugin in isolation by running `yarn start` in the plugin directory.\n\n> **⚠️ v2.0.0 — New frontend system only**\n>\n> This version requires the new Backstage frontend system. See the\n> [installation instructions](../../docs/index.md#installation) for details.\n\n## Installation\n\n```bash\nyarn --cwd packages/app add @drodil/backstage-plugin-toolbox\n```\n\nRegister the plugin in `packages/app/src/index.ts`:\n\n```ts\nimport { createApp } from '@backstage/frontend-defaults';\nimport toolboxPlugin from '@drodil/backstage-plugin-toolbox';\n\nconst app = createApp({\n  features: [\n    toolboxPlugin,\n    // ...\n  ],\n});\n\nexport default app.createRoot();\n```\n\nThe toolbox is now available at `/toolbox`.\n\n## Adding your own tools\n\nUse `ToolboxToolBlueprint` from the main package:\n\n```ts\nimport { ToolboxToolBlueprint } from '@drodil/backstage-plugin-toolbox';\nimport { createFrontendModule } from '@backstage/frontend-plugin-api';\n\nconst myTool = ToolboxToolBlueprint.make({\n  name: 'my-tool',\n  params: {\n    id: 'my-tool',\n    displayName: 'My Tool',\n    description: 'Does something useful',\n    category: 'Miscellaneous',\n    async loader() {\n      const m = await import('./components/MyTool');\n      return <m.default />;\n    },\n  },\n});\n\nexport default createFrontendModule({\n  pluginId: 'toolbox',\n  extensions: [myTool],\n});\n```\n\nSee [docs/index.md](../../docs/index.md) for full documentation.\n",
+  "repository": "https://github.com/ohos-ports/ohos-ports/tree/HEAD/ports/@ohos-ports/drodil-backstage-plugin-toolbox/2.2.1",
+  "role": "frontend-plugin",
+  "scope": "@ohos-ports",
+  "updated": "2026-12-22T03:06:17.974Z",
+  "version": "2.2.1-beta.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-22T03:06:17.974Z",
+      "version": "2.2.1-beta.0"
+    },
+    {
+      "date": "2026-12-22T03:04:41.091Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

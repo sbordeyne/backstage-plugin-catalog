@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/jfrog-artifactory/plugins/jfrog-artifactory",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-12-05T00:00:20.585Z",
-  "version": "2.2.1",
-  "version_count": 55,
+  "updated": "2026-12-21T22:50:24.700Z",
+  "version": "2.3.0",
+  "version_count": 56,
   "versions": [
+    {
+      "date": "2026-12-21T22:50:24.700Z",
+      "version": "2.3.0"
+    },
     {
       "date": "2026-12-05T00:00:20.585Z",
       "version": "2.2.1"
@@ -77,10 +81,6 @@
     {
       "date": "2026-03-25T10:36:31.281Z",
       "version": "1.28.0"
-    },
-    {
-      "date": "2026-03-10T21:44:37.719Z",
-      "version": "1.27.2"
     }
   ]
 }

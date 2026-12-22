@@ -18,10 +18,14 @@
   "repository": "https://github.com/RoadieHQ/roadie-backstage-plugins/tree/HEAD/plugins/frontend/backstage-plugin-wiz",
   "role": "frontend-plugin",
   "scope": "@roadiehq",
-  "updated": "2026-10-02T15:59:40.958Z",
-  "version": "2.4.2",
-  "version_count": 16,
+  "updated": "2026-12-21T09:45:25.092Z",
+  "version": "2.5.0",
+  "version_count": 17,
   "versions": [
+    {
+      "date": "2026-12-21T09:45:25.092Z",
+      "version": "2.5.0"
+    },
     {
       "date": "2026-10-02T15:59:40.958Z",
       "version": "2.4.2"
@@ -77,10 +81,6 @@
     {
       "date": "2024-10-18T08:52:04.172Z",
       "version": "1.0.3"
-    },
-    {
-      "date": "2024-10-14T15:00:42.302Z",
-      "version": "1.0.2"
     }
   ]
 }

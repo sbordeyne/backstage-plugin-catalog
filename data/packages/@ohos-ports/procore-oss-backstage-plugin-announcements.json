@@ -1,0 +1,45 @@
+{
+  "author": "",
+  "created": "2026-12-21T07:14:53.034Z",
+  "deprecated": "",
+  "description": "This package is deprecated and no longer maintained. Please use the `@backstage-community/plugin-announcements` package instead.",
+  "homepage": "https://github.com/ohos-ports/ohos-ports/tree/main/ports/procore-oss-backstage-plugin-announcements/1.0.0",
+  "keywords": [],
+  "license": "MIT",
+  "maintainers": [
+    "asra_km",
+    "glora_li",
+    "jason_ccl",
+    "ljry",
+    "lljry",
+    "louzen",
+    "nodejs_3rd",
+    "nodejs_mgr",
+    "npm_3rd_aoe",
+    "social4hyq",
+    "virtfans",
+    "w30010987",
+    "yzz_0126",
+    "z30010987",
+    "zhenghongfei"
+  ],
+  "name": "@ohos-ports/procore-oss-backstage-plugin-announcements",
+  "plugin_id": "announcements",
+  "readme": "# backstage-plugin-announcements\n\nThis package is deprecated and no longer maintained. Please use the `@backstage-community/plugin-announcements` package instead.\n\n---\n\nThis is the frontend for the Announcements plugin. This plugin provides:\n\n- a component to display the latest announcements, for example on a homepage\n- pages to list, view, create, edit and delete announcements\n\n## Installation\n\nSee [the project's README](../../README.md).\n\nAre you looking to install the announcements plugin? See the project's [installation guide](../../docs/setup.md).\n",
+  "repository": "https://github.com/ohos-ports/ohos-ports/tree/HEAD/ports/procore-oss-backstage-plugin-announcements/1.0.0",
+  "role": "frontend-plugin",
+  "scope": "@ohos-ports",
+  "updated": "2026-12-21T07:16:59.746Z",
+  "version": "1.0.0-beta.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-21T07:16:59.746Z",
+      "version": "1.0.0-beta.0"
+    },
+    {
+      "date": "2026-12-21T07:14:53.034Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

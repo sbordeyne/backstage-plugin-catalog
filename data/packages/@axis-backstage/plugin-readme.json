@@ -18,10 +18,14 @@
   "repository": "https://github.com/AxisCommunications/backstage-plugins/tree/HEAD/plugins/readme",
   "role": "frontend-plugin",
   "scope": "@axis-backstage",
-  "updated": "2026-09-10T08:48:23.430Z",
-  "version": "0.19.4",
-  "version_count": 31,
+  "updated": "2026-12-21T07:17:10.672Z",
+  "version": "0.19.5",
+  "version_count": 32,
   "versions": [
+    {
+      "date": "2026-12-21T07:17:10.672Z",
+      "version": "0.19.5"
+    },
     {
       "date": "2026-09-10T08:48:23.430Z",
       "version": "0.19.4"
@@ -77,10 +81,6 @@
     {
       "date": "2024-10-11T12:37:32.957Z",
       "version": "0.12.0"
-    },
-    {
-      "date": "2024-10-09T08:56:43.722Z",
-      "version": "0.11.0"
     }
   ]
 }
