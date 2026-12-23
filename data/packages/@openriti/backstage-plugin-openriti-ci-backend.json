@@ -1,0 +1,37 @@
+{
+  "author": "",
+  "created": "2026-12-21T09:49:32.543Z",
+  "deprecated": "",
+  "description": "Backstage backend plugin powering the OpenRiti CI tab: workflow runs, run details, and build triggering.",
+  "homepage": "https://github.com/openriti-platform/backstage-plugins#readme",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "chat95",
+    "kaviththiranga",
+    "stefinie"
+  ],
+  "name": "@openriti/backstage-plugin-openriti-ci-backend",
+  "plugin_id": "openriti-ci-backend",
+  "readme": "",
+  "repository": "https://github.com/openriti-platform/backstage-plugins/tree/HEAD/plugins/openriti-ci-backend",
+  "role": "backend-plugin",
+  "scope": "@openriti",
+  "updated": "2026-12-22T14:02:04.563Z",
+  "version": "1.4.0-m.4",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-22T14:02:04.563Z",
+      "version": "1.4.0-m.4"
+    },
+    {
+      "date": "2026-12-21T09:52:39.888Z",
+      "version": "0.0.0-bootstrap.0"
+    },
+    {
+      "date": "2026-12-21T09:49:32.543Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

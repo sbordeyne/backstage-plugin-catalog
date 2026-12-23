@@ -8,7 +8,6 @@
   "license": "Apache-2.0",
   "maintainers": [
     "freben",
-    "marcuseide",
     "patriko"
   ],
   "name": "@backstage/plugin-catalog-backend-module-unprocessed",
@@ -19,8 +18,12 @@
   "scope": "@backstage",
   "updated": "2026-12-15T21:03:26.624Z",
   "version": "0.6.19",
-  "version_count": 1138,
+  "version_count": 1139,
   "versions": [
+    {
+      "date": "2026-12-22T13:51:33.555Z",
+      "version": "0.6.20-next.0"
+    },
     {
       "date": "2026-12-15T21:03:26.624Z",
       "version": "0.6.19"
@@ -76,10 +79,6 @@
     {
       "date": "2026-10-27T02:58:58.657Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T16:54:18.666Z",
-      "version": "0.6.17"
     }
   ]
 }

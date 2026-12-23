@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/vault/plugins/vault",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-12-10T18:51:55.276Z",
-  "version": "0.27.1",
-  "version_count": 35,
+  "updated": "2026-12-22T20:25:18.480Z",
+  "version": "0.28.0",
+  "version_count": 36,
   "versions": [
+    {
+      "date": "2026-12-22T20:25:18.480Z",
+      "version": "0.28.0"
+    },
     {
       "date": "2026-12-10T18:51:55.276Z",
       "version": "0.27.1"
@@ -77,10 +81,6 @@
     {
       "date": "2025-12-24T22:09:03.943Z",
       "version": "0.15.0"
-    },
-    {
-      "date": "2025-11-27T17:02:02.204Z",
-      "version": "0.14.0"
     }
   ]
 }

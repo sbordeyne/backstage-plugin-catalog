@@ -1,0 +1,37 @@
+{
+  "author": "",
+  "created": "2026-12-21T09:49:15.887Z",
+  "deprecated": "",
+  "description": "Backstage backend plugin serving OpenRiti observability data: runtime logs, metrics, traces, alerts, audit logs, and cost insights.",
+  "homepage": "https://github.com/openriti-platform/backstage-plugins#readme",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "chat95",
+    "kaviththiranga",
+    "stefinie"
+  ],
+  "name": "@openriti/backstage-plugin-openriti-observability-backend",
+  "plugin_id": "openriti-observability-backend",
+  "readme": "",
+  "repository": "https://github.com/openriti-platform/backstage-plugins/tree/HEAD/plugins/openriti-observability-backend",
+  "role": "backend-plugin",
+  "scope": "@openriti",
+  "updated": "2026-12-22T14:02:09.064Z",
+  "version": "1.4.0-m.4",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-22T14:02:09.064Z",
+      "version": "1.4.0-m.4"
+    },
+    {
+      "date": "2026-12-21T09:50:31.807Z",
+      "version": "0.0.0-bootstrap.0"
+    },
+    {
+      "date": "2026-12-21T09:49:15.887Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

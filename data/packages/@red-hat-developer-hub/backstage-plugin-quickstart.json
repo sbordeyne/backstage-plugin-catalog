@@ -23,10 +23,14 @@
   "repository": "https://github.com/redhat-developer/rhdh-plugins/tree/HEAD/workspaces/quickstart/plugins/quickstart",
   "role": "frontend-plugin",
   "scope": "@red-hat-developer-hub",
-  "updated": "2026-12-16T14:13:41.312Z",
-  "version": "2.4.0",
-  "version_count": 37,
+  "updated": "2026-12-22T20:45:58.544Z",
+  "version": "2.4.1",
+  "version_count": 38,
   "versions": [
+    {
+      "date": "2026-12-22T20:45:58.544Z",
+      "version": "2.4.1"
+    },
     {
       "date": "2026-12-16T14:13:41.312Z",
       "version": "2.4.0"
@@ -82,10 +86,6 @@
     {
       "date": "2026-05-19T05:14:15.434Z",
       "version": "1.9.6"
-    },
-    {
-      "date": "2026-05-18T15:17:08.144Z",
-      "version": "1.9.5"
     }
   ]
 }

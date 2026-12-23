@@ -15,10 +15,14 @@
   "repository": "https://github.com/TeraSky-OSS/backstage-plugins/tree/HEAD/plugins/vcfsso-auth",
   "role": "frontend-plugin",
   "scope": "@terasky",
-  "updated": "2026-10-21T13:59:33.961Z",
-  "version": "0.11.0",
-  "version_count": 6,
+  "updated": "2026-12-22T21:26:52.120Z",
+  "version": "0.12.0",
+  "version_count": 7,
   "versions": [
+    {
+      "date": "2026-12-22T21:26:52.120Z",
+      "version": "0.12.0"
+    },
     {
       "date": "2026-10-21T13:59:33.961Z",
       "version": "0.11.0"

@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/codescene/plugins/codescene",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-12-10T16:18:23.057Z",
-  "version": "0.24.1",
-  "version_count": 34,
+  "updated": "2026-12-22T20:24:29.459Z",
+  "version": "0.25.0",
+  "version_count": 35,
   "versions": [
+    {
+      "date": "2026-12-22T20:24:29.459Z",
+      "version": "0.25.0"
+    },
     {
       "date": "2026-12-10T16:18:23.057Z",
       "version": "0.24.1"
@@ -74,10 +78,6 @@
     {
       "date": "2025-12-19T08:57:42.614Z",
       "version": "0.12.1"
-    },
-    {
-      "date": "2025-11-26T13:27:26.153Z",
-      "version": "0.12.0"
     }
   ]
 }

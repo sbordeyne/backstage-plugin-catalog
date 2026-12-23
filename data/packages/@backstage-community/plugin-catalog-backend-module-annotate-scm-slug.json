@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/catalog/plugins/catalog-backend-module-annotate-scm-slug",
   "role": "backend-plugin-module",
   "scope": "@backstage-community",
-  "updated": "2026-11-24T16:59:36.502Z",
-  "version": "0.9.0",
-  "version_count": 11,
+  "updated": "2026-12-22T19:26:25.500Z",
+  "version": "0.10.0",
+  "version_count": 12,
   "versions": [
+    {
+      "date": "2026-12-22T19:26:25.500Z",
+      "version": "0.10.0"
+    },
     {
       "date": "2026-11-24T16:59:36.502Z",
       "version": "0.9.0"

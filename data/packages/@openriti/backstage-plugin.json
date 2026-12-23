@@ -1,0 +1,37 @@
+{
+  "author": "",
+  "created": "2026-12-21T10:06:25.413Z",
+  "deprecated": "",
+  "description": "Backstage frontend plugin for OpenRiti: cell diagrams, environment and deployment views, secrets, and access control on catalog entity pages.",
+  "homepage": "https://github.com/openriti-platform/backstage-plugins#readme",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "chat95",
+    "kaviththiranga",
+    "stefinie"
+  ],
+  "name": "@openriti/backstage-plugin",
+  "plugin_id": "plugin-openriti",
+  "readme": "",
+  "repository": "https://github.com/openriti-platform/backstage-plugins/tree/HEAD/plugins/openriti",
+  "role": "frontend-plugin",
+  "scope": "@openriti",
+  "updated": "2026-12-22T14:01:41.716Z",
+  "version": "1.4.0-m.4",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-22T14:01:41.716Z",
+      "version": "1.4.0-m.4"
+    },
+    {
+      "date": "2026-12-21T10:10:33.317Z",
+      "version": "0.0.0-bootstrap.0"
+    },
+    {
+      "date": "2026-12-21T10:06:25.413Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

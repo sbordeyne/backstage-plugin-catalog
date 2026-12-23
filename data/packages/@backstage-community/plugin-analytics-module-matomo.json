@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/analytics/plugins/analytics-module-matomo",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T18:58:59.638Z",
-  "version": "1.33.0",
-  "version_count": 35,
+  "updated": "2026-12-22T21:15:26.502Z",
+  "version": "1.34.0",
+  "version_count": 36,
   "versions": [
+    {
+      "date": "2026-12-22T21:15:26.502Z",
+      "version": "1.34.0"
+    },
     {
       "date": "2026-11-25T18:58:59.638Z",
       "version": "1.33.0"
@@ -74,10 +78,6 @@
     {
       "date": "2026-01-31T06:15:10.249Z",
       "version": "1.24.0"
-    },
-    {
-      "date": "2026-01-08T23:00:45.127Z",
-      "version": "1.23.0"
     }
   ]
 }

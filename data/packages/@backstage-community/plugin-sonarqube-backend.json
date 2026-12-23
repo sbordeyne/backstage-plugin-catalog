@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/sonarqube/plugins/sonarqube-backend",
   "role": "backend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-12-19T14:40:51.826Z",
-  "version": "1.6.0",
-  "version_count": 34,
+  "updated": "2026-12-22T20:17:24.115Z",
+  "version": "1.7.0",
+  "version_count": 35,
   "versions": [
+    {
+      "date": "2026-12-22T20:17:24.115Z",
+      "version": "1.7.0"
+    },
     {
       "date": "2026-12-19T14:40:51.826Z",
       "version": "1.6.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-09-26T11:48:25.349Z",
       "version": "0.13.0"
-    },
-    {
-      "date": "2025-08-28T16:24:05.417Z",
-      "version": "0.12.0"
     }
   ]
 }

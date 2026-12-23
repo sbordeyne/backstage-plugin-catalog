@@ -15,10 +15,14 @@
   "repository": "https://github.com/TeraSky-OSS/backstage-plugins/tree/HEAD/plugins/spectrocloud",
   "role": "frontend-plugin",
   "scope": "@terasky",
-  "updated": "2026-10-21T13:55:56.759Z",
-  "version": "0.12.0",
-  "version_count": 11,
+  "updated": "2026-12-22T21:26:23.214Z",
+  "version": "0.13.0",
+  "version_count": 12,
   "versions": [
+    {
+      "date": "2026-12-22T21:26:23.214Z",
+      "version": "0.13.0"
+    },
     {
       "date": "2026-10-21T13:55:56.759Z",
       "version": "0.12.0"

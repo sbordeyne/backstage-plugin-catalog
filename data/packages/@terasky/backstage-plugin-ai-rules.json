@@ -22,10 +22,14 @@
   "repository": "https://github.com/TeraSky-OSS/backstage-plugins/tree/HEAD/plugins/ai-rules-plugin",
   "role": "frontend-plugin",
   "scope": "@terasky",
-  "updated": "2026-10-21T13:47:33.433Z",
-  "version": "1.15.0",
-  "version_count": 23,
+  "updated": "2026-12-22T21:20:11.389Z",
+  "version": "2.0.0",
+  "version_count": 24,
   "versions": [
+    {
+      "date": "2026-12-22T21:20:11.389Z",
+      "version": "2.0.0"
+    },
     {
       "date": "2026-10-21T13:47:33.433Z",
       "version": "1.15.0"
@@ -81,10 +85,6 @@
     {
       "date": "2025-11-05T16:55:16.841Z",
       "version": "1.1.2"
-    },
-    {
-      "date": "2025-10-16T19:11:30.437Z",
-      "version": "1.1.1"
     }
   ]
 }

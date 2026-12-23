@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/rbac/plugins/rbac",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-12-15T10:07:22.880Z",
-  "version": "3.0.0",
-  "version_count": 84,
+  "updated": "2026-12-22T13:09:59.796Z",
+  "version": "3.1.0",
+  "version_count": 85,
   "versions": [
+    {
+      "date": "2026-12-22T13:09:59.796Z",
+      "version": "3.1.0"
+    },
     {
       "date": "2026-12-15T10:07:22.880Z",
       "version": "3.0.0"
@@ -77,10 +81,6 @@
     {
       "date": "2026-09-10T12:19:13.965Z",
       "version": "2.3.0"
-    },
-    {
-      "date": "2026-09-10T11:11:49.648Z",
-      "version": "2.2.2"
     }
   ]
 }

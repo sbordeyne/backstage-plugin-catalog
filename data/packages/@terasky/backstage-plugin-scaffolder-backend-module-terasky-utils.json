@@ -15,10 +15,14 @@
   "repository": "https://github.com/TeraSky-OSS/backstage-plugins/tree/HEAD/plugins/scaffolder-backend-module-terasky-utils",
   "role": "backend-plugin-module",
   "scope": "@terasky",
-  "updated": "2026-10-21T13:55:14.374Z",
-  "version": "2.12.0",
-  "version_count": 38,
+  "updated": "2026-12-22T21:23:52.007Z",
+  "version": "2.13.0",
+  "version_count": 39,
   "versions": [
+    {
+      "date": "2026-12-22T21:23:52.007Z",
+      "version": "2.13.0"
+    },
     {
       "date": "2026-10-21T13:55:14.374Z",
       "version": "2.12.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-10-15T20:12:57.971Z",
       "version": "1.9.2"
-    },
-    {
-      "date": "2025-10-15T19:14:34.528Z",
-      "version": "1.9.1"
     }
   ]
 }

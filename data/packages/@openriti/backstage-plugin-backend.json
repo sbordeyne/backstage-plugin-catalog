@@ -1,0 +1,37 @@
+{
+  "author": "",
+  "created": "2026-12-21T09:47:10.723Z",
+  "deprecated": "",
+  "description": "Backstage backend plugin for OpenRiti. Proxies the OpenRiti control plane API and serves the OpenRiti frontend plugins.",
+  "homepage": "https://github.com/openriti-platform/backstage-plugins#readme",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "chat95",
+    "kaviththiranga",
+    "stefinie"
+  ],
+  "name": "@openriti/backstage-plugin-backend",
+  "plugin_id": "openriti",
+  "readme": "",
+  "repository": "https://github.com/openriti-platform/backstage-plugins/tree/HEAD/plugins/openriti-backend",
+  "role": "backend-plugin",
+  "scope": "@openriti",
+  "updated": "2026-12-22T13:58:55.442Z",
+  "version": "1.4.0-m.4",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-22T13:58:55.442Z",
+      "version": "1.4.0-m.4"
+    },
+    {
+      "date": "2026-12-21T09:48:46.758Z",
+      "version": "0.0.0-bootstrap.0"
+    },
+    {
+      "date": "2026-12-21T09:47:10.723Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

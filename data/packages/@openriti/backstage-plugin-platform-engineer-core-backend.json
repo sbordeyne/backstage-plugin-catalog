@@ -1,0 +1,37 @@
+{
+  "author": "",
+  "created": "2026-12-21T09:48:02.927Z",
+  "deprecated": "",
+  "description": "Backstage backend plugin serving cross-platform environment and plane information for the OpenRiti platform engineer view.",
+  "homepage": "https://github.com/openriti-platform/backstage-plugins#readme",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "chat95",
+    "kaviththiranga",
+    "stefinie"
+  ],
+  "name": "@openriti/backstage-plugin-platform-engineer-core-backend",
+  "plugin_id": "platform-engineer-core",
+  "readme": "",
+  "repository": "https://github.com/openriti-platform/backstage-plugins/tree/HEAD/plugins/platform-engineer-core-backend",
+  "role": "backend-plugin",
+  "scope": "@openriti",
+  "updated": "2026-12-22T14:02:31.690Z",
+  "version": "1.4.0-m.4",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-22T14:02:31.690Z",
+      "version": "1.4.0-m.4"
+    },
+    {
+      "date": "2026-12-21T09:49:19.072Z",
+      "version": "0.0.0-bootstrap.0"
+    },
+    {
+      "date": "2026-12-21T09:48:02.927Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

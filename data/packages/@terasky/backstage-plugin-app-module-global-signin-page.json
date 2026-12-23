@@ -29,10 +29,14 @@
   "repository": "https://github.com/TeraSky-OSS/backstage-plugins/tree/HEAD/plugins/app-module-global-signin-page",
   "role": "frontend-plugin-module",
   "scope": "@terasky",
-  "updated": "2026-10-21T13:45:44.119Z",
-  "version": "0.14.0",
-  "version_count": 13,
+  "updated": "2026-12-22T21:19:27.983Z",
+  "version": "0.15.0",
+  "version_count": 14,
   "versions": [
+    {
+      "date": "2026-12-22T21:19:27.983Z",
+      "version": "0.15.0"
+    },
     {
       "date": "2026-10-21T13:45:44.119Z",
       "version": "0.14.0"

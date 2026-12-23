@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/firehydrant/plugins/firehydrant",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-12-10T18:22:17.552Z",
-  "version": "1.0.0",
-  "version_count": 34,
+  "updated": "2026-12-22T19:41:10.853Z",
+  "version": "1.1.0",
+  "version_count": 35,
   "versions": [
+    {
+      "date": "2026-12-22T19:41:10.853Z",
+      "version": "1.1.0"
+    },
     {
       "date": "2026-12-10T18:22:17.552Z",
       "version": "1.0.0"
@@ -74,10 +78,6 @@
     {
       "date": "2026-01-16T21:02:03.540Z",
       "version": "0.15.1"
-    },
-    {
-      "date": "2025-12-24T16:34:14.117Z",
-      "version": "0.15.0"
     }
   ]
 }

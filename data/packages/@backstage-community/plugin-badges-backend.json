@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/badges/plugins/badges-backend",
   "role": "backend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T13:43:58.950Z",
-  "version": "0.30.0",
-  "version_count": 40,
+  "updated": "2026-12-22T19:24:44.027Z",
+  "version": "0.31.0",
+  "version_count": 41,
   "versions": [
+    {
+      "date": "2026-12-22T19:24:44.027Z",
+      "version": "0.31.0"
+    },
     {
       "date": "2026-11-25T13:43:58.950Z",
       "version": "0.30.0"
@@ -77,10 +81,6 @@
     {
       "date": "2025-12-24T16:34:23.816Z",
       "version": "0.19.0"
-    },
-    {
-      "date": "2025-12-21T06:22:20.216Z",
-      "version": "0.18.0"
     }
   ]
 }

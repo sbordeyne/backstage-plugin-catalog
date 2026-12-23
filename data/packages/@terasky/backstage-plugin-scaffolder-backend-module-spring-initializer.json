@@ -15,10 +15,14 @@
   "repository": "https://github.com/TeraSky-OSS/backstage-plugins/tree/HEAD/plugins/scaffolder-backend-module-spring-initializer",
   "role": "backend-plugin-module",
   "scope": "@terasky",
-  "updated": "2026-10-21T13:51:07.291Z",
-  "version": "0.10.0",
-  "version_count": 7,
+  "updated": "2026-12-22T21:26:46.347Z",
+  "version": "0.11.0",
+  "version_count": 8,
   "versions": [
+    {
+      "date": "2026-12-22T21:26:46.347Z",
+      "version": "0.11.0"
+    },
     {
       "date": "2026-10-21T13:51:07.291Z",
       "version": "0.10.0"

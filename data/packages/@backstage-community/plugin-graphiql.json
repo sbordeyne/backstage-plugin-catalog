@@ -17,10 +17,18 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/graphiql/plugins/graphiql",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T13:49:06.511Z",
-  "version": "0.23.0",
-  "version_count": 28,
+  "updated": "2026-12-22T19:47:05.273Z",
+  "version": "0.25.0",
+  "version_count": 30,
   "versions": [
+    {
+      "date": "2026-12-22T19:47:05.273Z",
+      "version": "0.25.0"
+    },
+    {
+      "date": "2026-12-22T16:04:07.681Z",
+      "version": "0.24.0"
+    },
     {
       "date": "2026-11-25T13:49:06.511Z",
       "version": "0.23.0"
@@ -72,14 +80,6 @@
     {
       "date": "2026-01-28T22:31:02.790Z",
       "version": "0.12.0"
-    },
-    {
-      "date": "2026-01-07T02:47:41.214Z",
-      "version": "0.11.1"
-    },
-    {
-      "date": "2025-12-24T22:06:19.787Z",
-      "version": "0.11.0"
     }
   ]
 }

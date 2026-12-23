@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/analytics/plugins/analytics-provider-segment",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-11-25T19:00:33.528Z",
-  "version": "2.2.0",
-  "version_count": 42,
+  "updated": "2026-12-22T21:15:37.741Z",
+  "version": "2.3.0",
+  "version_count": 43,
   "versions": [
+    {
+      "date": "2026-12-22T21:15:37.741Z",
+      "version": "2.3.0"
+    },
     {
       "date": "2026-11-25T19:00:33.528Z",
       "version": "2.2.0"
@@ -74,10 +78,6 @@
     {
       "date": "2026-03-10T21:12:03.116Z",
       "version": "1.25.1"
-    },
-    {
-      "date": "2026-03-10T19:03:59.789Z",
-      "version": "1.25.0"
     }
   ]
 }

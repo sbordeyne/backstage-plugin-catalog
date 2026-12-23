@@ -15,10 +15,14 @@
   "repository": "https://github.com/TeraSky-OSS/backstage-plugins/tree/HEAD/plugins/gitops-manifest-updater",
   "role": "frontend-plugin",
   "scope": "@terasky",
-  "updated": "2026-10-21T13:48:06.187Z",
-  "version": "2.13.0",
-  "version_count": 34,
+  "updated": "2026-12-22T21:21:39.670Z",
+  "version": "3.0.0",
+  "version_count": 35,
   "versions": [
+    {
+      "date": "2026-12-22T21:21:39.670Z",
+      "version": "3.0.0"
+    },
     {
       "date": "2026-10-21T13:48:06.187Z",
       "version": "2.13.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-12-22T10:14:48.465Z",
       "version": "2.0.0"
-    },
-    {
-      "date": "2025-12-02T12:34:37.649Z",
-      "version": "1.6.0"
     }
   ]
 }

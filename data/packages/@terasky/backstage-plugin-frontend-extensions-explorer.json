@@ -22,10 +22,14 @@
   "repository": "https://github.com/TeraSky-OSS/backstage-plugins/tree/HEAD/plugins/frontend-extensions-explorer",
   "role": "frontend-plugin",
   "scope": "@terasky",
-  "updated": "2026-10-21T13:52:04.298Z",
-  "version": "0.9.0",
-  "version_count": 7,
+  "updated": "2026-12-22T21:24:32.216Z",
+  "version": "0.10.0",
+  "version_count": 8,
   "versions": [
+    {
+      "date": "2026-12-22T21:24:32.216Z",
+      "version": "0.10.0"
+    },
     {
       "date": "2026-10-21T13:52:04.298Z",
       "version": "0.9.0"

@@ -15,10 +15,14 @@
   "repository": "https://github.com/TeraSky-OSS/backstage-plugins/tree/HEAD/plugins/vcfa-vks-cluster-provider",
   "role": "backend-plugin",
   "scope": "@terasky",
-  "updated": "2026-10-21T13:57:49.395Z",
-  "version": "0.9.0",
-  "version_count": 5,
+  "updated": "2026-12-22T21:27:30.587Z",
+  "version": "0.10.0",
+  "version_count": 6,
   "versions": [
+    {
+      "date": "2026-12-22T21:27:30.587Z",
+      "version": "0.10.0"
+    },
     {
       "date": "2026-10-21T13:57:49.395Z",
       "version": "0.9.0"

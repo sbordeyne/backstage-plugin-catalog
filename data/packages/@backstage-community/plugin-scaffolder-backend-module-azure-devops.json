@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/azure-devops/plugins/scaffolder-backend-module-azure-devops",
   "role": "backend-plugin-module",
   "scope": "@backstage-community",
-  "updated": "2026-12-21T19:34:26.964Z",
-  "version": "0.30.1",
-  "version_count": 41,
+  "updated": "2026-12-22T19:26:13.470Z",
+  "version": "0.31.0",
+  "version_count": 42,
   "versions": [
+    {
+      "date": "2026-12-22T19:26:13.470Z",
+      "version": "0.31.0"
+    },
     {
       "date": "2026-12-21T19:34:26.964Z",
       "version": "0.30.1"
@@ -74,10 +78,6 @@
     {
       "date": "2026-01-31T19:55:12.705Z",
       "version": "0.20.1"
-    },
-    {
-      "date": "2026-01-28T23:01:04.367Z",
-      "version": "0.20.0"
     }
   ]
 }

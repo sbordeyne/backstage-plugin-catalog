@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/shortcuts/plugins/shortcuts",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-12-21T19:34:16.931Z",
-  "version": "0.27.3",
-  "version_count": 38,
+  "updated": "2026-12-22T20:11:39.126Z",
+  "version": "0.28.0",
+  "version_count": 39,
   "versions": [
+    {
+      "date": "2026-12-22T20:11:39.126Z",
+      "version": "0.28.0"
+    },
     {
       "date": "2026-12-21T19:34:16.931Z",
       "version": "0.27.3"
@@ -74,10 +78,6 @@
     {
       "date": "2026-02-27T13:23:59.475Z",
       "version": "0.18.0"
-    },
-    {
-      "date": "2026-01-31T20:40:50.465Z",
-      "version": "0.17.1"
     }
   ]
 }

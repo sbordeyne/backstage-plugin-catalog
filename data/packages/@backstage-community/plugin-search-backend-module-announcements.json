@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/announcements/plugins/search-backend-module-announcements",
   "role": "backend-plugin-module",
   "scope": "@backstage-community",
-  "updated": "2026-12-15T16:55:58.993Z",
-  "version": "0.25.0",
-  "version_count": 37,
+  "updated": "2026-12-22T20:08:41.577Z",
+  "version": "0.26.0",
+  "version_count": 38,
   "versions": [
+    {
+      "date": "2026-12-22T20:08:41.577Z",
+      "version": "0.26.0"
+    },
     {
       "date": "2026-12-15T16:55:58.993Z",
       "version": "0.25.0"
@@ -74,10 +78,6 @@
     {
       "date": "2026-01-07T15:56:10.405Z",
       "version": "0.12.0"
-    },
-    {
-      "date": "2025-12-17T17:59:18.489Z",
-      "version": "0.11.0"
     }
   ]
 }

@@ -15,10 +15,14 @@
   "repository": "https://github.com/TeraSky-OSS/backstage-plugins/tree/HEAD/plugins/kyverno-policy-reports",
   "role": "frontend-plugin",
   "scope": "@terasky",
-  "updated": "2026-10-21T13:50:08.852Z",
-  "version": "1.21.0",
-  "version_count": 42,
+  "updated": "2026-12-22T21:22:50.501Z",
+  "version": "2.0.0",
+  "version_count": 43,
   "versions": [
+    {
+      "date": "2026-12-22T21:22:50.501Z",
+      "version": "2.0.0"
+    },
     {
       "date": "2026-10-21T13:50:08.852Z",
       "version": "1.21.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-12-02T12:36:00.782Z",
       "version": "1.7.0"
-    },
-    {
-      "date": "2025-11-05T16:57:20.510Z",
-      "version": "1.6.2"
     }
   ]
 }

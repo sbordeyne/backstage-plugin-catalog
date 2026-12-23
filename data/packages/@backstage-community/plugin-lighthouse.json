@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/lighthouse/plugins/lighthouse",
   "role": "frontend-plugin",
   "scope": "@backstage-community",
-  "updated": "2026-12-10T18:35:06.555Z",
-  "version": "0.30.1",
-  "version_count": 35,
+  "updated": "2026-12-22T20:32:21.635Z",
+  "version": "0.31.0",
+  "version_count": 36,
   "versions": [
+    {
+      "date": "2026-12-22T20:32:21.635Z",
+      "version": "0.31.0"
+    },
     {
       "date": "2026-12-10T18:35:06.555Z",
       "version": "0.30.1"
@@ -77,10 +81,6 @@
     {
       "date": "2026-02-27T13:22:24.822Z",
       "version": "0.18.1"
-    },
-    {
-      "date": "2026-01-28T22:29:49.392Z",
-      "version": "0.18.0"
     }
   ]
 }
