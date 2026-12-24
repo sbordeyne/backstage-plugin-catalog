@@ -1,0 +1,49 @@
+{
+  "author": "",
+  "created": "2026-12-23T09:42:05.841Z",
+  "deprecated": "",
+  "description": "A Backstage plugin that allows you to see all open Pull Requests for all the repositories owned by your team",
+  "homepage": "https://backstage.io",
+  "keywords": [
+    "backstage",
+    "github",
+    "pull requests"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "asra_km",
+    "glora_li",
+    "jason_ccl",
+    "ljry",
+    "lljry",
+    "louzen",
+    "nodejs_3rd",
+    "nodejs_mgr",
+    "npm_3rd_aoe",
+    "social4hyq",
+    "virtfans",
+    "w30010987",
+    "yzz_0126",
+    "z30010987",
+    "zhenghongfei"
+  ],
+  "name": "@ohos-ports/backstage-community-plugin-github-pull-requests-board",
+  "plugin_id": "github-pull-requests-board",
+  "readme": "# GitHub Pull Requests Board Plugin\n\n> [!Note]\n> Backstage UI (BUI) is now required for the GitHub Pull Requests Board plugin to function, BUI has been included as part of Backstage since `1.41.0` which means you're very likely to already have it installed. The [BUI documentation](https://ui.backstage.io/) has details on installation if needed and the Backstage [User Interface documentation](https://backstage.io/docs/conf/user-interface/) has details on creating a custom BUI theme.\n\nThe GitHub Pull Requests Board Plugin helps to visualise all **Open Pull Requests** related to the owned team repository.\n\nIt will help you and your team stay on top of open pull requests, hopefully reducing the time from open to merged. It's particularly useful when your team deals with many repositories.\n\n## Screenshots\n\n### Card View\n\n![GitHub Pull Requests Board Card](docs/github-pull-requests-board-card.png)\n\n### Tab View\n\n![GitHub Pull Requests Board Tab](docs/github-pull-requests-board-tab.png)\n\n## Prerequisites\n\n- [GitHub Authentication Provider](https://backstage.io/docs/auth/github/provider) (With `read-only` permission granted for `Pull Requests`)\n\n## Getting started\n\nInstall the plugin by running the following command **from your Backstage root directory**\n\n`yarn --cwd packages/app add @backstage-community/plugin-github-pull-requests-board`\n\nThe plugin exports the **EntityTeamPullRequestsCard** component which can be added to the Overview page of the team at `backstage/packages/app/src/components/catalog/EntityPage.tsx`\n\n```javascript\nimport { EntityTeamPullRequestsCard } from '@backstage-community/plugin-github-pull-requests-board';\n\nconst groupPage = (\n  <EntityLayoutWrapper>\n    <EntityLayout.Route path=\"/\" title=\"Overview\">\n      <Grid container spacing={3}>\n        {entityWarningContent}\n        <Grid item xs={12} md={6}>\n          <EntityGroupProfileCard variant=\"gridItem\" />\n        </Grid>\n        <Grid item xs={12} md={6}>\n          <EntityOwnershipCard\n            variant=\"gridItem\"\n            entityFilterKind={customEntityFilterKind}\n          />\n        </Grid>\n        <Grid item xs={12}>\n          <EntityMembersListCard />\n        </Grid>\n        <Grid item xs={12}>\n          <EntityTeamPullRequestsCard />\n        </Grid>\n      </Grid>\n    </EntityLayout.Route>\n  </EntityLayoutWrapper>\n);\n```\n\nOr you can also import the **EntityTeamPullRequestsContent** component which can be used to add a new tab under the group page at `backstage/packages/app/src/components/catalog/EntityPage.tsx`\n\n```javascript\nimport { EntityTeamPullRequestsContent } from '@backstage-community/plugin-github-pull-requests-board';\n\nconst groupPage = (\n    <EntityLayoutWrapper>\n        <EntityLayout.Route path=\"/\" title=\"Overview\">\n            <Grid container spacing={3}>\n            {entityWarningContent}\n            <Grid item xs={12} md={6}>\n                <EntityGroupProfileCard variant=\"gridItem\" />\n            </Grid>\n            <Grid item xs={12} md={6}>\n                <EntityOwnershipCard\n                variant=\"gridItem\"\n                entityFilterKind={customEntityFilterKind}\n                />\n            </Grid>\n            <Grid item xs={12}>\n                <EntityMembersListCard />\n            </Grid>\n            </Grid>\n        </EntityLayout.Route>\n        <EntityLayout.Route path=\"/pull-requests\" title=\"Pull Requests\">\n            <EntityTeamPullRequestsContent />\n        </EntityLayout.Route>\n    </EntityLayoutWrapper>;\n)\n```\n\n## Integrating with the new Frontend System\n\nFollow this section if you are using Backstage's [new frontend system](https://backstage.io/docs/frontend-system/).\n\nImport `githubPullRequestsPlugin` in your `App.tsx` and add it to your app's `features` array:\n\n```typescript\nimport githubPullRequestsPlugin from '@backstage-community/plugin-github-pull-requests-board/alpha';\n// ...\nexport const app = createApp({\n  features: [\n    // ...\n    githubPullRequestsPlugin,\n    // ...\n  ],\n});\n```\n",
+  "repository": "https://github.com/ohos-ports/ohos-ports/tree/HEAD/ports/backstage-community-plugin-github-pull-requests-board/1.8.0",
+  "role": "frontend-plugin",
+  "scope": "@ohos-ports",
+  "updated": "2026-12-23T09:43:21.509Z",
+  "version": "1.8.0-beta.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-23T09:43:21.509Z",
+      "version": "1.8.0-beta.0"
+    },
+    {
+      "date": "2026-12-23T09:42:05.841Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -8,7 +8,6 @@
   "license": "Apache-2.0",
   "maintainers": [
     "freben",
-    "marcuseide",
     "patriko"
   ],
   "name": "@backstage/plugin-signals-backend",
@@ -19,8 +18,12 @@
   "scope": "@backstage",
   "updated": "2026-12-15T21:16:14.497Z",
   "version": "0.3.22",
-  "version_count": 848,
+  "version_count": 849,
   "versions": [
+    {
+      "date": "2026-12-22T14:01:32.601Z",
+      "version": "0.3.23-next.0"
+    },
     {
       "date": "2026-12-15T21:16:14.497Z",
       "version": "0.3.22"
@@ -76,10 +79,6 @@
     {
       "date": "2026-10-20T17:08:12.958Z",
       "version": "0.3.20"
-    },
-    {
-      "date": "2026-10-06T19:40:36.627Z",
-      "version": "0.3.20-next.2"
     }
   ]
 }

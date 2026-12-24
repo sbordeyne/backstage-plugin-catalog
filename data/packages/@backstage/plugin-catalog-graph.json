@@ -8,7 +8,6 @@
   "license": "Apache-2.0",
   "maintainers": [
     "freben",
-    "marcuseide",
     "patriko"
   ],
   "name": "@backstage/plugin-catalog-graph",
@@ -19,8 +18,12 @@
   "scope": "@backstage",
   "updated": "2026-12-15T21:03:45.048Z",
   "version": "0.7.0",
-  "version_count": 1747,
+  "version_count": 1748,
   "versions": [
+    {
+      "date": "2026-12-22T13:52:17.010Z",
+      "version": "0.7.1-next.0"
+    },
     {
       "date": "2026-12-15T21:03:45.048Z",
       "version": "0.7.0"
@@ -76,10 +79,6 @@
     {
       "date": "2026-10-28T02:59:29.808Z",
       "version": "0.0.0-nightly-20261028022344"
-    },
-    {
-      "date": "2026-10-27T17:35:14.203Z",
-      "version": "0.6.10-next.0"
     }
   ]
 }

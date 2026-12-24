@@ -2,16 +2,22 @@
   "author": "drewswiredin",
   "created": "2026-06-04T06:35:13.127Z",
   "deprecated": "",
-  "description": "Backend for AI Assistants for Backstage: streams replies and runs Backstage actions as the user.",
-  "homepage": "https://github.com/drewswiredin/backstage-assistants#readme",
+  "description": "Backend for AI Assistants for Backstage: AI chat with OpenAI, Anthropic, Azure, or OpenAI-compatible models, Backstage actions run as the user, and MCP servers. Runs on SQLite, Postgres, or MySQL.",
+  "homepage": "https://drewswiredin.github.io/backstage-assistants/",
   "keywords": [
     "ai",
+    "ai-chat",
+    "anthropic",
     "assistant",
+    "azure-openai",
     "backend-plugin",
     "backstage",
     "backstage-plugin",
+    "chat",
     "chatbot",
-    "llm"
+    "llm",
+    "mcp",
+    "openai"
   ],
   "license": "Apache-2.0",
   "maintainers": [
@@ -19,14 +25,18 @@
   ],
   "name": "@drewswiredin/backstage-plugin-assistants-backend",
   "plugin_id": "assistants",
-  "readme": "# @drewswiredin/backstage-plugin-assistants-backend\n\nThe backend plugin of\n[AI Assistants for Backstage](https://github.com/drewswiredin/backstage-assistants).\nIt streams replies, runs Backstage actions as tools with the calling user's\ncredentials, and calls MCP server tools under a configured credential or the\nuser's own token. Assistant definitions live in the plugin database and are\nedited in-app; `app-config.yaml` holds providers, MCP servers, the approval\ngate, and runtime limits.\n\nPairs with the frontend plugin,\n[`@drewswiredin/backstage-plugin-assistants`](https://www.npmjs.com/package/@drewswiredin/backstage-plugin-assistants).\n\n**Docs: [drewswiredin.github.io/backstage-assistants](https://drewswiredin.github.io/backstage-assistants/)**\n\n## Requirements\n\n- Backstage 1.56 or later on the new backend system\n  (`@backstage/backend-defaults`).\n- Node 22.12 or later.\n- A plugin database: SQLite, Postgres, or MySQL.\n- Recommended: `@backstage/plugin-signals-backend`, so working and unread\n  status reaches the browser as Signals rather than by polling.\n\n## Install\n\n```bash\nyarn --cwd packages/backend add @drewswiredin/backstage-plugin-assistants-backend\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import('@drewswiredin/backstage-plugin-assistants-backend'));\n```\n\n## Minimal configuration\n\n```yaml\nassistants:\n  defaultModel: openrouter:anthropic/claude-sonnet-5\n  builtinActions: true # the built-in catalog/TechDocs read tools\n  providers:\n    openrouter:\n      type: openai-compatible\n      apiKey: ${OPENROUTER_API_KEY}\n      baseUrl: https://openrouter.ai/api/v1\n      models:\n        - name: anthropic/claude-sonnet-5\n          contextWindow: 1000000\n\nbackend:\n  actions:\n    pluginSources:\n      - assistants # plus catalog, scaffolder, etc. for their actions\n```\n\nThe backend refuses to start until `assistants.defaultModel` and at least one\nprovider with one model are configured. The first start seeds one assistant,\nopen to every signed-in user; open `/assistants` and talk to it.\n\n## Documentation\n\n- [Getting started](https://drewswiredin.github.io/backstage-assistants/getting-started/)\n- [Model providers](https://drewswiredin.github.io/backstage-assistants/providers/):\n  OpenAI, Anthropic, Azure, OpenAI-compatible, and provider types from a\n  backend module\n- [Actions and tools](https://drewswiredin.github.io/backstage-assistants/tools/):\n  Backstage actions, the built-in tools, and a recommended starter setup\n- [MCP servers](https://drewswiredin.github.io/backstage-assistants/mcp/):\n  shared credentials, per-user sign-in, and servers that run their own OAuth\n- [Approvals](https://drewswiredin.github.io/backstage-assistants/approvals/)\n  and [permissions](https://drewswiredin.github.io/backstage-assistants/permissions/)\n- [Run in production](https://drewswiredin.github.io/backstage-assistants/production/):\n  replicas, upgrades, logs, and troubleshooting\n- [Security](https://drewswiredin.github.io/backstage-assistants/security/)\n- [Reference](https://drewswiredin.github.io/backstage-assistants/reference/):\n  configuration keys, startup errors, and HTTP routes\n\nExample system prompts ship with this package, in `examples/prompts/`.\n\n## License\n\nApache-2.0\n",
+  "readme": "# @drewswiredin/backstage-plugin-assistants-backend\n\nBackend plugin for [AI Assistants for Backstage](https://github.com/drewswiredin/backstage-assistants).\n\nStreams chat responses, invokes Backstage actions with the calling user's permissions, and connects to external MCP servers using shared credentials, per-user Backstage tokens, or OAuth. Assistant definitions are stored in the plugin database and edited in the UI, while `app-config.yaml` holds model providers, MCP servers, approval rules, and runtime limits.\n\nPairs with [`@drewswiredin/backstage-plugin-assistants`](https://www.npmjs.com/package/@drewswiredin/backstage-plugin-assistants).\n\n**Documentation:** [drewswiredin.github.io/backstage-assistants](https://drewswiredin.github.io/backstage-assistants/)\n\n## Requirements\n\n- Backstage 1.56 or later using the new backend system (`@backstage/backend-defaults`).\n- Node 22.12 or later.\n- SQLite, Postgres, or MySQL for the plugin database.\n- A model from OpenAI, Anthropic, Azure OpenAI, or any OpenAI-compatible endpoint.\n- Recommended: `@backstage/plugin-signals-backend` for real-time working and unread status updates instead of polling.\n\n## Install\n\n```bash\nyarn --cwd packages/backend add @drewswiredin/backstage-plugin-assistants-backend\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import('@drewswiredin/backstage-plugin-assistants-backend'));\n```\n\n## Minimal configuration\n\n```yaml\nassistants:\n  defaultModel: openrouter:anthropic/claude-sonnet-5\n  builtinActions: true # registers the built-in catalog and TechDocs read tools\n  providers:\n    openrouter:\n      type: openai-compatible\n      apiKey: ${OPENROUTER_API_KEY}\n      baseUrl: https://openrouter.ai/api/v1\n      models:\n        - name: anthropic/claude-sonnet-5\n          contextWindow: 1000000\n\nbackend:\n  actions:\n    pluginSources:\n      - assistants # add catalog, scaffolder, etc. to expose their actions too\n```\n\nThe backend requires `assistants.defaultModel` and at least one configured provider and model to start. On first startup, it seeds one default assistant accessible to every signed-in user at `/assistants`.\n\n## Documentation\n\n- [Getting started](https://drewswiredin.github.io/backstage-assistants/getting-started/)\n- [Model providers](https://drewswiredin.github.io/backstage-assistants/providers/): OpenAI, Anthropic, Azure OpenAI, OpenAI-compatible endpoints, and custom provider modules.\n- [Actions and tools](https://drewswiredin.github.io/backstage-assistants/tools/): Backstage actions, built-in tools, and a recommended starter setup.\n- [MCP servers](https://drewswiredin.github.io/backstage-assistants/mcp/): Shared credentials, per-user auth, OAuth, and elicitation.\n- [Approvals](https://drewswiredin.github.io/backstage-assistants/approvals/) and [Permissions](https://drewswiredin.github.io/backstage-assistants/permissions/)\n- [Run in production](https://drewswiredin.github.io/backstage-assistants/production/): Multi-replica deployments, upgrades, logs, and troubleshooting.\n- [Security](https://drewswiredin.github.io/backstage-assistants/security/)\n- [Reference](https://drewswiredin.github.io/backstage-assistants/reference/): Configuration keys, startup errors, and HTTP routes.\n\nExample system prompts are included in `examples/prompts/`.\n\n## License\n\nApache-2.0\n",
   "repository": "https://github.com/drewswiredin/backstage-assistants/tree/HEAD/packages/assistants-backend",
   "role": "backend-plugin",
   "scope": "@drewswiredin",
-  "updated": "2026-11-25T00:28:00.492Z",
-  "version": "0.29.0",
-  "version_count": 60,
+  "updated": "2026-12-23T18:54:02.265Z",
+  "version": "0.29.1",
+  "version_count": 61,
   "versions": [
+    {
+      "date": "2026-12-23T18:54:02.265Z",
+      "version": "0.29.1"
+    },
     {
       "date": "2026-11-25T00:28:00.492Z",
       "version": "0.29.0"
@@ -82,10 +92,6 @@
     {
       "date": "2026-10-23T03:04:33.862Z",
       "version": "0.21.0"
-    },
-    {
-      "date": "2026-10-22T20:11:19.286Z",
-      "version": "0.20.2"
     }
   ]
 }

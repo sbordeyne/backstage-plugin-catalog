@@ -18,10 +18,26 @@
   "repository": "https://github.com/nosportugal/backstage-plugin-librechat/tree/HEAD/plugins/librechat-backend",
   "role": "backend-plugin",
   "scope": "@nospt",
-  "updated": "2026-11-04T15:11:53.545Z",
-  "version": "0.5.1",
-  "version_count": 7,
+  "updated": "2026-12-23T17:27:48.788Z",
+  "version": "0.6.0",
+  "version_count": 11,
   "versions": [
+    {
+      "date": "2026-12-23T17:27:48.788Z",
+      "version": "0.6.0"
+    },
+    {
+      "date": "2026-12-21T10:01:21.734Z",
+      "version": "0.6.0-rc.2"
+    },
+    {
+      "date": "2026-12-18T16:24:13.718Z",
+      "version": "0.6.0-rc.1"
+    },
+    {
+      "date": "2026-12-18T16:18:02.077Z",
+      "version": "0.6.0-rc.0"
+    },
     {
       "date": "2026-11-04T15:11:53.545Z",
       "version": "0.5.1"

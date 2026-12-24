@@ -8,7 +8,6 @@
   "license": "Apache-2.0",
   "maintainers": [
     "freben",
-    "marcuseide",
     "patriko"
   ],
   "name": "@backstage/plugin-scaffolder-backend-module-confluence-to-markdown",
@@ -19,8 +18,12 @@
   "scope": "@backstage",
   "updated": "2026-12-15T21:11:47.948Z",
   "version": "0.3.29",
-  "version_count": 1254,
+  "version_count": 1255,
   "versions": [
+    {
+      "date": "2026-12-22T13:58:19.639Z",
+      "version": "0.3.30-next.0"
+    },
     {
       "date": "2026-12-15T21:11:47.948Z",
       "version": "0.3.29"
@@ -76,10 +79,6 @@
     {
       "date": "2026-10-27T17:40:20.651Z",
       "version": "0.3.28-next.0"
-    },
-    {
-      "date": "2026-10-27T03:03:29.103Z",
-      "version": "0.0.0-nightly-20261027023041"
     }
   ]
 }
