@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-24T07:27:18.828Z",
+  "deprecated": "",
+  "description": "Backstage search backend module that indexes OpenProject work packages",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-openproject/tree/main/plugins/search-backend-module-openproject",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "openproject"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-search-backend-module-openproject",
+  "plugin_id": "search",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-openproject/tree/HEAD/plugins/search-backend-module-openproject",
+  "role": "backend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-24T07:28:55.325Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-24T07:28:55.325Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-24T07:27:18.828Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

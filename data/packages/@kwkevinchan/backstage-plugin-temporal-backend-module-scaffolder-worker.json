@@ -1,0 +1,38 @@
+{
+  "author": "",
+  "created": "2026-12-24T06:24:03.773Z",
+  "deprecated": "",
+  "description": "In-process Temporal activity worker module for executing embedded scaffolder blocks of TemporalTemplate entities directly inside the Backstage backend",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/main/plugins/temporal-backend-module-scaffolder-worker",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "scaffolder",
+    "temporal",
+    "worker",
+    "workflow"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-temporal-backend-module-scaffolder-worker",
+  "plugin_id": "temporal",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/HEAD/plugins/temporal-backend-module-scaffolder-worker",
+  "role": "backend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-24T06:25:19.847Z",
+  "version": "0.5.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-24T06:25:19.847Z",
+      "version": "0.5.0"
+    },
+    {
+      "date": "2026-12-24T06:24:03.773Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

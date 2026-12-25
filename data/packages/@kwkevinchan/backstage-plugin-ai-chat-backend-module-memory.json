@@ -21,10 +21,14 @@
   "repository": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/HEAD/plugins/ai-chat-backend-module-memory",
   "role": "backend-plugin-module",
   "scope": "@kwkevinchan",
-  "updated": "2026-12-16T07:06:02.085Z",
-  "version": "0.1.1",
-  "version_count": 3,
+  "updated": "2026-12-24T06:30:56.039Z",
+  "version": "0.2.0",
+  "version_count": 4,
   "versions": [
+    {
+      "date": "2026-12-24T06:30:56.039Z",
+      "version": "0.2.0"
+    },
     {
       "date": "2026-12-16T07:06:02.085Z",
       "version": "0.1.1"

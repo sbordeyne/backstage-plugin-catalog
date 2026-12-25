@@ -1,0 +1,36 @@
+{
+  "author": "",
+  "created": "2026-12-24T07:27:12.662Z",
+  "deprecated": "",
+  "description": "Backstage scaffolder backend module that forwards OpenProject write actions with full error messages",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-openproject/tree/main/plugins/scaffolder-backend-module-openproject",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "openproject",
+    "scaffolder"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-scaffolder-backend-module-openproject",
+  "plugin_id": "scaffolder",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-openproject/tree/HEAD/plugins/scaffolder-backend-module-openproject",
+  "role": "backend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-24T07:29:19.121Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-24T07:29:19.121Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-24T07:27:12.662Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -3,7 +3,7 @@
   "created": "2026-07-04T16:24:54.711Z",
   "deprecated": "",
   "description": "Search backend module that indexes roadmap features in Backstage search",
-  "homepage": "",
+  "homepage": "https://github.com/rothenbergt/backstage-roadmap-plugin#readme",
   "keywords": [],
   "license": "Apache-2.0",
   "maintainers": [
@@ -12,13 +12,17 @@
   "name": "@rothenbergt/backstage-plugin-search-backend-module-roadmap",
   "plugin_id": "search",
   "readme": "# @rothenbergt/backstage-plugin-search-backend-module-roadmap\n\nA search backend module that indexes roadmap features from\n[`@rothenbergt/backstage-plugin-roadmap-backend`](https://www.npmjs.com/package/@rothenbergt/backstage-plugin-roadmap-backend)\ninto Backstage global search. Searching for a feature title or description\ntakes you straight to that feature's details drawer on the roadmap board.\n\n## Installation\n\n```\nyarn --cwd packages/backend add @rothenbergt/backstage-plugin-search-backend-module-roadmap\n```\n\nAdd the module to your `packages/backend/src/index.ts`:\n\n```typescript\nbackend.add(import('@backstage/plugin-search-backend'));\nbackend.add(\n  import('@rothenbergt/backstage-plugin-search-backend-module-roadmap'),\n);\n```\n\nThe roadmap backend plugin must also be installed.\n\n## Configuration\n\nThe collator runs every 10 minutes by default. Override the schedule in\n`app-config.yaml` if you like:\n\n```yaml\nsearch:\n  collators:\n    roadmap:\n      schedule:\n        frequency: { minutes: 30 }\n        timeout: { minutes: 5 }\n        initialDelay: { seconds: 10 }\n```\n",
-  "repository": "",
+  "repository": "https://github.com/rothenbergt/backstage-roadmap-plugin/tree/HEAD/plugins/search-backend-module-roadmap",
   "role": "backend-plugin-module",
   "scope": "@rothenbergt",
-  "updated": "2026-12-20T17:01:19.924Z",
-  "version": "0.3.0",
-  "version_count": 5,
+  "updated": "2026-12-24T17:57:56.038Z",
+  "version": "0.4.0",
+  "version_count": 6,
   "versions": [
+    {
+      "date": "2026-12-24T17:57:56.038Z",
+      "version": "0.4.0"
+    },
     {
       "date": "2026-12-20T17:01:19.924Z",
       "version": "0.3.0"

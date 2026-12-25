@@ -21,10 +21,14 @@
   "repository": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/HEAD/plugins/temporal-module-approvals",
   "role": "frontend-plugin-module",
   "scope": "@kwkevinchan",
-  "updated": "2026-12-15T16:25:24.340Z",
-  "version": "0.4.0",
-  "version_count": 5,
+  "updated": "2026-12-24T06:26:00.399Z",
+  "version": "0.5.0",
+  "version_count": 6,
   "versions": [
+    {
+      "date": "2026-12-24T06:26:00.399Z",
+      "version": "0.5.0"
+    },
     {
       "date": "2026-12-15T16:25:24.340Z",
       "version": "0.4.0"

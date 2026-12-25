@@ -1,0 +1,39 @@
+{
+  "author": "ArabyBot",
+  "created": "2026-12-25T02:08:55.566Z",
+  "deprecated": "",
+  "description": "Sends Backstage notifications to people and on-call phones on WhatsApp",
+  "homepage": "https://arabybot.com/integrations/backstage",
+  "keywords": [
+    "alerts",
+    "arabybot",
+    "backstage",
+    "backstage-plugin",
+    "notifications",
+    "on-call",
+    "whatsapp"
+  ],
+  "license": "MIT",
+  "maintainers": [
+    "mohamedabbas97"
+  ],
+  "name": "@arabybot/backstage-plugin-notifications-backend-module-whatsapp",
+  "plugin_id": "notifications",
+  "readme": "# WhatsApp for Backstage notifications\n\n[![Tests](https://github.com/arabybot/backstage-notifications-whatsapp/actions/workflows/test.yml/badge.svg)](https://github.com/arabybot/backstage-notifications-whatsapp/actions/workflows/test.yml)\n[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)\n\nA backend module that passes [Backstage notifications](https://backstage.io/docs/notifications/) on to WhatsApp. When a component is down at three in the morning, its owners read it on the phone they already look at.\n\n> **Backstage: Checkout is down**\n> No answer for 5 minutes https://backstage.example.com/catalog/default/component/checkout\n\n- The owners are found by Backstage itself: a user, a group or the owner of any entity.\n- Only `high` and `critical` notifications go out by default. The rest stay in Backstage.\n- Each person can switch the WhatsApp channel off in Backstage's notification settings.\n- One message per person and alert: a lost answer is asked again with the same reference, and nothing goes out twice.\n\nMessages go out from your own business number, over the official WhatsApp Business API, through [ArabyBot](https://arabybot.com). You need an ArabyBot account with Developer tools, a WhatsApp number connected to it, and a send key from the dashboard. The key starts with `abk_`. [The integration's page](https://arabybot.com/integrations/backstage?lang=en) walks through it, in Arabic, English and French.\n\n## Install\n\nYour backend needs the notifications plugin, `@backstage/plugin-notifications-backend`. Then, from the root of your Backstage:\n\n```sh\nyarn --cwd packages/backend add @arabybot/backstage-plugin-notifications-backend-module-whatsapp\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import('@backstage/plugin-notifications-backend'));\nbackend.add(import('@arabybot/backstage-plugin-notifications-backend-module-whatsapp'));\n```\n\n```yaml\n# app-config.yaml\nnotifications:\n  processors:\n    whatsapp:\n      key: ${ARABYBOT_SEND_KEY}\n      template: backstage_alert\n```\n\n## Whose phone\n\nThe phone is an annotation of the `User` entity, with its country code:\n\n```yaml\napiVersion: backstage.io/v1alpha1\nkind: User\nmetadata:\n  name: sara\n  annotations:\n    arabybot.com/whatsapp: '+20 100 123 4567'\nspec:\n  memberOf: [payments]\n```\n\nA user without it gets no message. The catalog shows an entity to everybody who can read it, so agree with your team before you write phones there, or name another annotation in `phoneAnnotation`, filled by your own processor.\n\nNotifications for everybody go to the phones in `broadcast`, such as the one of the person on call, and never to the whole company.\n\n## The template\n\nWhatsApp delivers a business message at any hour only when it uses a template that Meta approved. Make one in ArabyBot under WhatsApp templates, in the *utility* category, with two variables:\n\n> Backstage: {{1}}\n> Details: {{2}}\n> Sent by your developer portal.\n\nThe first is the title of the notification, the second its description and its link. Long descriptions are cut, and the link stays whole.\n\n## Settings\n\nEverything lives under `notifications.processors.whatsapp`.\n\n| Setting | Default | What it is |\n| --- | --- | --- |\n| `key` | | The send key, `abk_…` |\n| `template` | | The approved template's name |\n| `language` | `en` | The template's language |\n| `from` | | The number to send from, when the key has more than one |\n| `broadcast` | none | Phones that get the notifications for everybody |\n| `phoneAnnotation` | `arabybot.com/whatsapp` | The annotation that holds a user's phone |\n| `filter.minSeverity` | `high` | `critical`, `high`, `normal` or `low` |\n| `filter.maxSeverity` | | The same words |\n| `filter.includedTopics` | all | Only these topics |\n| `filter.excludedTopics` | none | Never these topics |\n\nWrite phones between quotes, or YAML reads them as numbers.\n\n```yaml\nnotifications:\n  processors:\n    whatsapp:\n      key: ${ARABYBOT_SEND_KEY}\n      template: backstage_alert\n      broadcast: ['201001234567']\n      filter:\n        minSeverity: critical\n        excludedTopics: [news]\n```\n\n## When a message does not go out\n\nThe reason is in the backend's log, with the phone shortened: a template that is still in review, a balance that ran out, a number that has no WhatsApp. Notifications inside Backstage are not touched by it.\n\nWithout `notifications.processors.whatsapp` in the configuration, the module says so once in the log and does nothing.\n\n## Tested with\n\nBackstage of June 2025, of December 2025 and the newest one, on Node.js 20, 22 and 24, each time against a running notifications backend.\n\n## Security\n\nFound a security problem? Write to **support@arabybot.com** with the subject \"Security\", and please do not open a public issue. A key that leaked should be revoked at once under Developer tools in your ArabyBot dashboard.\n\nMIT. Made by [ArabyBot](https://arabybot.com). Not affiliated with Spotify, the Backstage project or WhatsApp.\n",
+  "repository": "https://github.com/arabybot/backstage-notifications-whatsapp",
+  "role": "backend-plugin-module",
+  "scope": "@arabybot",
+  "updated": "2026-12-25T02:15:00.606Z",
+  "version": "1.0.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-25T02:15:00.606Z",
+      "version": "1.0.0"
+    },
+    {
+      "date": "2026-12-25T02:08:55.566Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

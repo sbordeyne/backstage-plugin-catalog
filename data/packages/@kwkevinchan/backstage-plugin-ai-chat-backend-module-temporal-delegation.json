@@ -1,0 +1,37 @@
+{
+  "author": "",
+  "created": "2026-12-24T06:26:55.621Z",
+  "deprecated": "",
+  "description": "Optional Backstage AI chat backend module that connects delegation workflows to Temporal via @temporalio/client.",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/main/plugins/ai-chat-backend-module-temporal-delegation",
+  "keywords": [
+    "ai",
+    "backstage",
+    "chat",
+    "delegation",
+    "temporal"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-ai-chat-backend-module-temporal-delegation",
+  "plugin_id": "ai-chat",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/HEAD/plugins/ai-chat-backend-module-temporal-delegation",
+  "role": "backend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-24T06:28:11.249Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-24T06:28:11.249Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-24T06:26:55.621Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

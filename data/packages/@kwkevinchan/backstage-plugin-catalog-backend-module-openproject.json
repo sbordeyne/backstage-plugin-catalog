@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-24T07:26:52.959Z",
+  "deprecated": "",
+  "description": "Backstage catalog backend module that imports OpenProject projects as Resource entities",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-openproject/tree/main/plugins/catalog-backend-module-openproject",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "openproject"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-catalog-backend-module-openproject",
+  "plugin_id": "catalog",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-openproject/tree/HEAD/plugins/catalog-backend-module-openproject",
+  "role": "backend-plugin-module",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-24T07:28:59.112Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-24T07:28:59.112Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-24T07:26:52.959Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

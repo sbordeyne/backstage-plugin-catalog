@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-24T07:27:06.736Z",
+  "deprecated": "",
+  "description": "Backstage backend plugin that reads OpenProject work packages for catalog entities",
+  "homepage": "https://github.com/kwkevinchan/backstage-plugin-openproject/tree/main/plugins/openproject-backend",
+  "keywords": [
+    "backstage",
+    "backstage-plugin",
+    "openproject"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "kwkevinchan"
+  ],
+  "name": "@kwkevinchan/backstage-plugin-openproject-backend",
+  "plugin_id": "openproject",
+  "readme": "",
+  "repository": "https://github.com/kwkevinchan/backstage-plugin-openproject/tree/HEAD/plugins/openproject-backend",
+  "role": "backend-plugin",
+  "scope": "@kwkevinchan",
+  "updated": "2026-12-24T07:28:43.723Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-24T07:28:43.723Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-24T07:27:06.736Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "author": "ArabyHost",
+  "created": "2026-12-25T02:08:52.996Z",
+  "deprecated": "",
+  "description": "Tells the owners of a component in Backstage before its domain name expires",
+  "homepage": "https://arabyhost.com/en/guides/domain-expiry-monitoring/",
+  "keywords": [
+    "arabyhost",
+    "backstage",
+    "backstage-plugin",
+    "domain",
+    "domain-expiry",
+    "monitoring",
+    "notifications",
+    "rdap",
+    "whois"
+  ],
+  "license": "MIT",
+  "maintainers": [
+    "arabyhost"
+  ],
+  "name": "@arabyhost/backstage-plugin-domain-expiry-backend",
+  "plugin_id": "domain-expiry",
+  "readme": "# Domain expiry for Backstage\n\n[![Tests](https://github.com/arabyhost/backstage-domain-expiry/actions/workflows/test.yml/badge.svg)](https://github.com/arabyhost/backstage-domain-expiry/actions/workflows/test.yml)\n[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)\n\nA backend plugin that reads the domain names of your catalog, asks each domain's own registry when it ends, and tells the owners of the component in time.\n\n> **example.com expires in 14 days**\n> The last day is 8 January 2027. Renew it at Example Registrar, or its site and mail stop.\n\nA renewal mail goes to whoever bought the domain years ago. The catalog knows who owns the service today.\n\n- No account and no key: the dates come from the registries themselves, over RDAP, the public service that replaced WHOIS.\n- The owners hear of it 30, 14, 7 and 1 days before, once each time, and nothing more after the renewal.\n- It also tells them when a domain is put on hold, was not renewed, is about to be deleted or is gone.\n- Messages are ordinary [Backstage notifications](https://backstage.io/docs/notifications/), so they also reach the mail or chat that you connected.\n\n## Install\n\nYour backend needs the notifications plugin, `@backstage/plugin-notifications-backend`. Then, from the root of your Backstage:\n\n```sh\nyarn --cwd packages/backend add @arabyhost/backstage-plugin-domain-expiry-backend\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import('@backstage/plugin-notifications-backend'));\nbackend.add(import('@arabyhost/backstage-plugin-domain-expiry-backend'));\n```\n\nThere is nothing to configure. Write the domain on the entity that uses it:\n\n```yaml\napiVersion: backstage.io/v1alpha1\nkind: Component\nmetadata:\n  name: storefront\n  annotations:\n    arabyhost.com/domain: example.com, example.net\nspec:\n  type: website\n  owner: group:default/shop\n  lifecycle: production\n```\n\nA name under the domain is enough: `www.example.com` and `shop.example.co.uk` lead to `example.com` and `example.co.uk`. Names in other alphabets can be written as they are.\n\n## What the owners hear\n\n| When | Severity |\n| --- | --- |\n| more than a week before the last day | `normal` |\n| within the last week | `high` |\n| tomorrow, today, or already over | `critical` |\n| the domain is on hold, in redemption, about to be deleted, or not registered any more | `critical` |\n\nAll of them have the topic `domain-expiry`.\n\n## Settings\n\nAll of them are optional.\n\n```yaml\n# app-config.yaml\ndomainExpiry:\n  daysBefore: [60, 30, 7, 1]\n  annotation: example.com/domain\n  schedule:\n    frequency: { cron: '0 7 * * 1-5' }\n    timeout: { hours: 2 }\n```\n\n| Setting | Default | What it is |\n| --- | --- | --- |\n| `daysBefore` | `[30, 14, 7, 1]` | How many days before the last day the owners are told |\n| `annotation` | `arabyhost.com/domain` | The annotation that holds the domains |\n| `schedule` | once a day | When the registries are asked, as in [Backstage's scheduler](https://backstage.io/docs/backend-system/core-services/scheduler) |\n| `registryList` | IANA's list | Another copy of [the list of registries](https://data.iana.org/rdap/dns.json), for a backend that cannot reach IANA |\n\nThe backend asks `data.iana.org` for the list, once a day, and then the registry of each domain, one name per second. Open these if your network blocks outgoing traffic.\n\n## What it cannot watch\n\nSome registries publish no date. Many country endings are like that, among them `.de`, `.io`, `.co`, `.eu`, `.eg`, `.sa` and `.ae`. The log says it once for each such domain, and you keep the registrar's reminders for them. [Which ending publishes what, and other ways to watch a domain](https://arabyhost.com/en/guides/domain-expiry-monitoring/).\n\nA registry that does not answer changes nothing: the log has a line, and the next look asks again.\n\n## Tested with\n\nBackstage of June 2025, of December 2025 and the newest one, on Node.js 20, 22 and 24, each time with a running catalog, database, scheduler and notifications backend.\n\n## Security\n\nFound a security problem? Write to **support@arabyhost.com** with the subject \"Security\", and please do not open a public issue.\n\nMIT. Made by [ArabyHost](https://arabyhost.com/en/). Not affiliated with Spotify or the Backstage project.\n",
+  "repository": "https://github.com/arabyhost/backstage-domain-expiry",
+  "role": "backend-plugin",
+  "scope": "@arabyhost",
+  "updated": "2026-12-25T02:18:01.053Z",
+  "version": "1.0.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-25T02:18:01.053Z",
+      "version": "1.0.0"
+    },
+    {
+      "date": "2026-12-25T02:08:52.996Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

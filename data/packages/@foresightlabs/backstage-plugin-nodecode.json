@@ -1,9 +1,9 @@
 {
-  "author": "",
+  "author": "Foresight Labs",
   "created": "2026-12-15T12:10:03.161Z",
   "deprecated": "",
   "description": "Backstage frontend plugin for Nodecode Cyber v1: ask an OpenAI-compatible LLM from a page in the developer portal",
-  "homepage": "",
+  "homepage": "https://github.com/nodecode-ai/backstage-plugin-nodecode#readme",
   "keywords": [
     "ai",
     "backstage",
@@ -16,15 +16,19 @@
     "foresightlabs"
   ],
   "name": "@foresightlabs/backstage-plugin-nodecode",
-  "plugin_id": "",
-  "readme": "# @foresightlabs/backstage-plugin-nodecode\n\nA [Backstage](https://backstage.io) frontend plugin for [Nodecode Cyber v1](https://nodecode.ai/cyber), an OpenAI-compatible chat completions API (abliterated DeepSeek V4.1 Flash, 1M context, zero data retention).\n\nIt adds a Nodecode page to the developer portal: type a prompt, the plugin calls the Backstage proxy and shows the answer.\n\n## Install\n\n```sh\nyarn --cwd packages/app add @foresightlabs/backstage-plugin-nodecode\n```\n\n## Configure the proxy\n\nAdd a proxy endpoint to `app-config.yaml` so the API key stays on the backend:\n\n```yaml\nproxy:\n  endpoints:\n    '/nodecode':\n      target: https://api.nodecode.ai/v1\n      headers:\n        Authorization: Bearer ${NODECODE_API_KEY}\n```\n\nSet `NODECODE_API_KEY` to a key from https://nodecode.ai/account/keys.\n\n## Add the page\n\nIn `packages/app/src/App.tsx`:\n\n```tsx\nimport { NodecodePage } from '@foresightlabs/backstage-plugin-nodecode';\n\n<Route path=\"/nodecode\" element={<NodecodePage />} />\n```\n\n## License\n\nMIT\n",
-  "repository": "",
+  "plugin_id": "nodecode",
+  "readme": "# Nodecode for Backstage\n\nA Backstage page where your developers can ask [Nodecode Cyber v1](https://nodecode.ai/cyber), an uncensored LLM for security work. The API key stays on your Backstage backend.\n\n![The Nodecode page in Backstage: a question about open ports and the answer below it](docs/new-frontend.png)\n\n## Install\n\n```sh\nyarn --cwd packages/app add @foresightlabs/backstage-plugin-nodecode\n```\n\n### 1. Add the API key\n\nMake a key at [nodecode.ai/account/keys](https://nodecode.ai/account/keys), set it as `NODECODE_API_KEY` where the backend runs, and add this to `app-config.yaml`:\n\n```yaml\nproxy:\n  endpoints:\n    '/nodecode':\n      target: https://api.nodecode.ai/v1\n      headers:\n        Authorization: Bearer ${NODECODE_API_KEY}\n```\n\nThe [proxy backend](https://backstage.io/docs/plugins/proxying) adds the key to each request, so it never reaches the browser. Only signed-in users can call it.\n\n### 2. Add the page\n\n**New frontend system.** If your app discovers plugins (`app.packages: all`, the default in new apps), you're done: the page is at `/nodecode` and in the sidebar. Otherwise, add the plugin in `packages/app/src/App.tsx`:\n\n```tsx\nimport nodecodePlugin from '@foresightlabs/backstage-plugin-nodecode/alpha';\n\nconst app = createApp({\n  features: [nodecodePlugin],\n});\n```\n\n**Old frontend system.** Add a route in `packages/app/src/App.tsx`:\n\n```tsx\nimport { NodecodePage } from '@foresightlabs/backstage-plugin-nodecode';\n\n<Route path=\"/nodecode\" element={<NodecodePage />} />;\n```\n\n![The same page in an app on the old frontend system](docs/old-frontend.png)\n\n## What it sends\n\nOnly the question typed on the page. Each question is sent on its own, without earlier ones and without anything from your catalog.\n\n## Development\n\n```sh\nyarn install\nyarn tsc && yarn lint && yarn test && yarn build\n```\n\nMIT license. Issues and pull requests are welcome.\n",
+  "repository": "https://github.com/nodecode-ai/backstage-plugin-nodecode",
   "role": "frontend-plugin",
   "scope": "@foresightlabs",
-  "updated": "2026-12-15T12:12:40.190Z",
-  "version": "0.1.0",
-  "version_count": 2,
+  "updated": "2026-12-24T19:05:28.851Z",
+  "version": "0.2.0",
+  "version_count": 3,
   "versions": [
+    {
+      "date": "2026-12-24T19:05:28.851Z",
+      "version": "0.2.0"
+    },
     {
       "date": "2026-12-15T12:12:40.190Z",
       "version": "0.1.0"
