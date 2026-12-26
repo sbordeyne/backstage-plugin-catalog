@@ -8,7 +8,6 @@
   "license": "Apache-2.0",
   "maintainers": [
     "freben",
-    "marcuseide",
     "patriko"
   ],
   "name": "@backstage/plugin-scaffolder-backend-module-yeoman",
@@ -19,8 +18,12 @@
   "scope": "@backstage",
   "updated": "2026-12-15T21:14:52.749Z",
   "version": "0.4.29",
-  "version_count": 1690,
+  "version_count": 1691,
   "versions": [
+    {
+      "date": "2026-12-22T13:58:47.117Z",
+      "version": "0.4.30-next.0"
+    },
     {
       "date": "2026-12-15T21:14:52.749Z",
       "version": "0.4.29"
@@ -76,10 +79,6 @@
     {
       "date": "2026-10-27T03:05:16.781Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T17:07:18.564Z",
-      "version": "0.4.27"
     }
   ]
 }
