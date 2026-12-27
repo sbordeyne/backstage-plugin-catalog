@@ -10,7 +10,6 @@
   "license": "Apache-2.0",
   "maintainers": [
     "freben",
-    "marcuseide",
     "patriko"
   ],
   "name": "@backstage/plugin-user-settings",
@@ -21,8 +20,12 @@
   "scope": "@backstage",
   "updated": "2026-12-15T21:18:14.303Z",
   "version": "0.9.10",
-  "version_count": 1831,
+  "version_count": 1832,
   "versions": [
+    {
+      "date": "2026-12-22T14:02:20.056Z",
+      "version": "0.9.11-next.0"
+    },
     {
       "date": "2026-12-15T21:18:14.303Z",
       "version": "0.9.10"
@@ -78,10 +81,6 @@
     {
       "date": "2026-10-28T03:11:26.987Z",
       "version": "0.0.0-nightly-20261028022344"
-    },
-    {
-      "date": "2026-10-27T17:44:45.295Z",
-      "version": "0.9.9-next.0"
     }
   ]
 }
