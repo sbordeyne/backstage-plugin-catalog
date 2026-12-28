@@ -8,7 +8,6 @@
   "license": "Apache-2.0",
   "maintainers": [
     "freben",
-    "marcuseide",
     "patriko"
   ],
   "name": "@backstage/plugin-auth-backend-module-okta-provider",
@@ -19,8 +18,12 @@
   "scope": "@backstage",
   "updated": "2026-12-15T21:01:12.539Z",
   "version": "0.2.22",
-  "version_count": 923,
+  "version_count": 924,
   "versions": [
+    {
+      "date": "2026-12-22T13:45:54.598Z",
+      "version": "0.2.23-next.0"
+    },
     {
       "date": "2026-12-15T21:01:12.539Z",
       "version": "0.2.22"
@@ -76,10 +79,6 @@
     {
       "date": "2026-10-20T16:52:16.434Z",
       "version": "0.2.20"
-    },
-    {
-      "date": "2026-09-29T12:27:53.072Z",
-      "version": "0.2.20-next.1"
     }
   ]
 }

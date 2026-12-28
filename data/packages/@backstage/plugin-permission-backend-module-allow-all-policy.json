@@ -8,7 +8,6 @@
   "license": "Apache-2.0",
   "maintainers": [
     "freben",
-    "marcuseide",
     "patriko"
   ],
   "name": "@backstage/plugin-permission-backend-module-allow-all-policy",
@@ -19,8 +18,12 @@
   "scope": "@backstage",
   "updated": "2026-12-15T21:11:28.639Z",
   "version": "0.2.26",
-  "version_count": 986,
+  "version_count": 987,
   "versions": [
+    {
+      "date": "2026-12-22T13:58:31.666Z",
+      "version": "0.2.27-next.0"
+    },
     {
       "date": "2026-12-15T21:11:28.639Z",
       "version": "0.2.26"
@@ -76,10 +79,6 @@
     {
       "date": "2026-10-20T17:00:54.404Z",
       "version": "0.2.24"
-    },
-    {
-      "date": "2026-09-29T12:35:16.287Z",
-      "version": "0.2.24-next.1"
     }
   ]
 }

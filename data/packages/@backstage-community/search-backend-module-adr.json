@@ -15,10 +15,14 @@
   "repository": "https://github.com/backstage/community-plugins/tree/HEAD/workspaces/adr/plugins/search-backend-module-adr",
   "role": "backend-plugin-module",
   "scope": "@backstage-community",
-  "updated": "2026-12-03T19:39:18.189Z",
-  "version": "0.25.0",
-  "version_count": 36,
+  "updated": "2026-12-27T23:16:25.989Z",
+  "version": "0.26.0",
+  "version_count": 37,
   "versions": [
+    {
+      "date": "2026-12-27T23:16:25.989Z",
+      "version": "0.26.0"
+    },
     {
       "date": "2026-12-03T19:39:18.189Z",
       "version": "0.25.0"
@@ -74,10 +78,6 @@
     {
       "date": "2025-12-23T14:48:36.850Z",
       "version": "0.14.0"
-    },
-    {
-      "date": "2025-12-07T14:53:11.321Z",
-      "version": "0.13.1"
     }
   ]
 }

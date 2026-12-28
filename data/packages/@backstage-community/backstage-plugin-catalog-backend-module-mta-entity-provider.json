@@ -1,7 +1,7 @@
 {
   "author": "",
   "created": "2024-10-11T13:09:33.695Z",
-  "deprecated": "",
+  "deprecated": "This package has been archived from the backstage/community-plugins repository (plugin: catalog-backend-module-mta-entity-provider). Reason: No longer maintained.",
   "description": "The mta-entity-provider backend module for the catalog plugin.",
   "homepage": "",
   "keywords": [],
