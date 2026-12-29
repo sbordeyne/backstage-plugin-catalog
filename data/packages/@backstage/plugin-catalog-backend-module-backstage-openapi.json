@@ -8,7 +8,6 @@
   "license": "Apache-2.0",
   "maintainers": [
     "freben",
-    "marcuseide",
     "patriko"
   ],
   "name": "@backstage/plugin-catalog-backend-module-backstage-openapi",
@@ -19,8 +18,12 @@
   "scope": "@backstage",
   "updated": "2026-12-15T21:00:23.992Z",
   "version": "0.5.21",
-  "version_count": 1006,
+  "version_count": 1007,
   "versions": [
+    {
+      "date": "2026-12-22T13:50:29.076Z",
+      "version": "0.5.22-next.0"
+    },
     {
       "date": "2026-12-15T21:00:23.992Z",
       "version": "0.5.21"
@@ -76,10 +79,6 @@
     {
       "date": "2026-10-27T02:57:00.523Z",
       "version": "0.0.0-nightly-20261027023041"
-    },
-    {
-      "date": "2026-10-20T16:52:50.203Z",
-      "version": "0.5.19"
     }
   ]
 }

@@ -8,7 +8,6 @@
   "license": "Apache-2.0",
   "maintainers": [
     "freben",
-    "marcuseide",
     "patriko"
   ],
   "name": "@backstage/plugin-auth-backend-module-vmware-cloud-provider",
@@ -19,8 +18,12 @@
   "scope": "@backstage",
   "updated": "2026-12-15T20:58:55.600Z",
   "version": "0.5.21",
-  "version_count": 913,
+  "version_count": 914,
   "versions": [
+    {
+      "date": "2026-12-22T13:47:14.606Z",
+      "version": "0.5.22-next.0"
+    },
     {
       "date": "2026-12-15T20:58:55.600Z",
       "version": "0.5.21"
@@ -76,10 +79,6 @@
     {
       "date": "2026-10-20T16:50:18.653Z",
       "version": "0.5.19"
-    },
-    {
-      "date": "2026-09-29T12:28:54.647Z",
-      "version": "0.5.19-next.1"
     }
   ]
 }

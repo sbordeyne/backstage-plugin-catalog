@@ -15,10 +15,14 @@
   "repository": "https://github.com/acarmisc/backstage-plugin-temporal/tree/HEAD/plugins/temporal-backend",
   "role": "backend-plugin",
   "scope": "@acarmisc",
-  "updated": "2026-12-11T21:27:12.390Z",
-  "version": "0.9.0",
-  "version_count": 9,
+  "updated": "2026-12-28T21:24:03.235Z",
+  "version": "0.10.0",
+  "version_count": 10,
   "versions": [
+    {
+      "date": "2026-12-28T21:24:03.235Z",
+      "version": "0.10.0"
+    },
     {
       "date": "2026-12-11T21:27:12.390Z",
       "version": "0.9.0"
