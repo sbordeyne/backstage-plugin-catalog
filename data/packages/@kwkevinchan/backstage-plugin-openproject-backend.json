@@ -19,10 +19,14 @@
   "repository": "https://github.com/kwkevinchan/backstage-plugin-openproject/tree/HEAD/plugins/openproject-backend",
   "role": "backend-plugin",
   "scope": "@kwkevinchan",
-  "updated": "2026-12-24T07:28:43.723Z",
-  "version": "0.1.0",
-  "version_count": 2,
+  "updated": "2026-12-30T03:19:39.724Z",
+  "version": "0.2.0",
+  "version_count": 3,
   "versions": [
+    {
+      "date": "2026-12-30T03:19:39.724Z",
+      "version": "0.2.0"
+    },
     {
       "date": "2026-12-24T07:28:43.723Z",
       "version": "0.1.0"

@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:55:28.327Z",
+  "deprecated": "",
+  "description": "Backend for the Nest plugin: an API to read and control thermostats, and live updates",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-nest-backend",
+  "plugin_id": "nest",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/nest-backend",
+  "role": "backend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T04:40:37.549Z",
+  "version": "0.3.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-30T04:40:37.549Z",
+      "version": "0.3.0"
+    },
+    {
+      "date": "2026-12-29T21:56:43.640Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:55:28.327Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

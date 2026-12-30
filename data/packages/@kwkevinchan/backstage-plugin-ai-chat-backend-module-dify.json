@@ -21,10 +21,14 @@
   "repository": "https://github.com/kwkevinchan/backstage-plugin-ai-chat/tree/HEAD/plugins/ai-chat-backend-module-dify",
   "role": "backend-plugin-module",
   "scope": "@kwkevinchan",
-  "updated": "2026-12-27T14:50:36.795Z",
-  "version": "0.3.3",
-  "version_count": 7,
+  "updated": "2026-12-30T03:00:04.722Z",
+  "version": "0.3.4",
+  "version_count": 8,
   "versions": [
+    {
+      "date": "2026-12-30T03:00:04.722Z",
+      "version": "0.3.4"
+    },
     {
       "date": "2026-12-27T14:50:36.795Z",
       "version": "0.3.3"

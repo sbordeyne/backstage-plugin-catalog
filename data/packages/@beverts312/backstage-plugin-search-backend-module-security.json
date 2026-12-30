@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:56:06.900Z",
+  "deprecated": "",
+  "description": "Indexes security policies for Backstage search",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-search-backend-module-security",
+  "plugin_id": "search",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/search-backend-module-security",
+  "role": "backend-plugin-module",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T03:53:28.985Z",
+  "version": "0.1.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-30T03:53:28.985Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-29T21:59:14.154Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:56:06.900Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

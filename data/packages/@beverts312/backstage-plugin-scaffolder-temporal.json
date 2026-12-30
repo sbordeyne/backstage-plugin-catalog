@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:56:03.109Z",
+  "deprecated": "",
+  "description": "A field for software templates that picks a Temporal workflow from the catalog",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-scaffolder-temporal",
+  "plugin_id": "scaffolder-temporal",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/scaffolder-temporal",
+  "role": "frontend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T03:56:19.705Z",
+  "version": "0.1.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-30T03:56:19.705Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-29T21:57:18.722Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:56:03.109Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:55:51.568Z",
+  "deprecated": "",
+  "description": "Backend plugin that serves objects from Amazon S3 buckets over HTTP",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-s3-backend",
+  "plugin_id": "s3",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/s3-backend",
+  "role": "backend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T03:53:18.808Z",
+  "version": "0.2.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-30T03:53:18.808Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-29T21:57:58.503Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:55:51.568Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

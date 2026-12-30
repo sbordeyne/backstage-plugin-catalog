@@ -1,0 +1,39 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:57:15.541Z",
+  "deprecated": "",
+  "description": "Shows Ubiquiti UniFi sites and devices in Backstage",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-ubiquiti",
+  "plugin_id": "ubiquiti",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/ubiquiti",
+  "role": "frontend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T04:39:06.970Z",
+  "version": "0.2.1",
+  "version_count": 4,
+  "versions": [
+    {
+      "date": "2026-12-30T04:39:06.970Z",
+      "version": "0.2.1"
+    },
+    {
+      "date": "2026-12-30T03:56:30.741Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-29T21:58:52.870Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:57:15.541Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:56:43.108Z",
+  "deprecated": "",
+  "description": "Browse, upload, download and delete the objects of S3 and Cloud Storage buckets in the Backstage catalog",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-storage",
+  "plugin_id": "storage",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/storage",
+  "role": "frontend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T04:40:28.314Z",
+  "version": "0.2.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-30T04:40:28.314Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-29T21:57:59.254Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:56:43.108Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

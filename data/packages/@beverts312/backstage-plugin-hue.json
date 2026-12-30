@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:54:24.275Z",
+  "deprecated": "",
+  "description": "Controls for Philips Hue lights in Backstage",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-hue",
+  "plugin_id": "hue",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/hue",
+  "role": "frontend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T04:40:30.206Z",
+  "version": "0.2.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-30T04:40:30.206Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-29T21:56:30.968Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:54:24.275Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:54:13.146Z",
+  "deprecated": "",
+  "description": "Backend for the Govee plugin: an API to read and control lights, and live updates",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-govee-backend",
+  "plugin_id": "govee",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/govee-backend",
+  "role": "backend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T04:39:59.907Z",
+  "version": "0.2.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-30T04:39:59.907Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-29T21:55:28.743Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:54:13.146Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

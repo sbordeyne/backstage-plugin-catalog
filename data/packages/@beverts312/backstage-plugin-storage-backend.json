@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:56:47.081Z",
+  "deprecated": "",
+  "description": "Backend plugin to list, download, upload and delete the objects of buckets in the catalog",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-storage-backend",
+  "plugin_id": "storage",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/storage-backend",
+  "role": "backend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T04:39:52.255Z",
+  "version": "0.2.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-30T04:39:52.255Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-29T21:58:03.142Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:56:47.081Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

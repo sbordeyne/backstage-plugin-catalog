@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:53:49.595Z",
+  "deprecated": "",
+  "description": "Birthdays, phone numbers, social profiles and relationships of people in Backstage",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-contacts",
+  "plugin_id": "contacts",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/contacts",
+  "role": "frontend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T03:56:00.546Z",
+  "version": "0.1.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-30T03:56:00.546Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-29T21:56:27.656Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:53:49.595Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

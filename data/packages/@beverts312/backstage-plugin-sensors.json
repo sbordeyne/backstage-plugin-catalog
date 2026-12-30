@@ -1,0 +1,39 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:56:22.826Z",
+  "deprecated": "",
+  "description": "Live readings of sensors in Backstage",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-sensors",
+  "plugin_id": "sensors",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/sensors",
+  "role": "frontend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T04:41:57.012Z",
+  "version": "0.2.1",
+  "version_count": 4,
+  "versions": [
+    {
+      "date": "2026-12-30T04:41:57.012Z",
+      "version": "0.2.1"
+    },
+    {
+      "date": "2026-12-30T03:54:58.278Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-29T22:01:31.473Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:56:22.826Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

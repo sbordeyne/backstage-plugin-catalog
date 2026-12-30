@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:56:30.620Z",
+  "deprecated": "",
+  "description": "Shows what Nest thermostats measure in the sensors plugin",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-sensors-backend-module-nest",
+  "plugin_id": "sensors",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/sensors-backend-module-nest",
+  "role": "backend-plugin-module",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T04:39:47.666Z",
+  "version": "0.3.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-30T04:39:47.666Z",
+      "version": "0.3.0"
+    },
+    {
+      "date": "2026-12-29T21:59:07.420Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:56:30.620Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

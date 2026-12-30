@@ -1,0 +1,39 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:53:21.390Z",
+  "deprecated": "",
+  "description": "Adds buildings, rooms and outdoor places, and what is in them, to the Backstage catalog",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-catalog-backend-module-places",
+  "plugin_id": "catalog",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/catalog-backend-module-places",
+  "role": "backend-plugin-module",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T04:39:35.920Z",
+  "version": "0.3.0",
+  "version_count": 4,
+  "versions": [
+    {
+      "date": "2026-12-30T04:39:35.920Z",
+      "version": "0.3.0"
+    },
+    {
+      "date": "2026-12-30T03:53:02.811Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-29T21:54:58.141Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:53:21.390Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:55:08.906Z",
+  "deprecated": "",
+  "description": "Browse, play and view media assets in the Backstage catalog",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-media",
+  "plugin_id": "media",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/media",
+  "role": "frontend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T04:39:13.018Z",
+  "version": "0.2.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-30T04:39:13.018Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-29T21:56:24.736Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:55:08.906Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

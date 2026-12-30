@@ -22,10 +22,14 @@
   "repository": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/HEAD/plugins/temporal-backend-module-scaffolder-worker",
   "role": "backend-plugin-module",
   "scope": "@kwkevinchan",
-  "updated": "2026-12-24T06:25:19.847Z",
-  "version": "0.5.0",
-  "version_count": 2,
+  "updated": "2026-12-30T03:20:24.902Z",
+  "version": "0.6.0",
+  "version_count": 3,
   "versions": [
+    {
+      "date": "2026-12-30T03:20:24.902Z",
+      "version": "0.6.0"
+    },
     {
       "date": "2026-12-24T06:25:19.847Z",
       "version": "0.5.0"

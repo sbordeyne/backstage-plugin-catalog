@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:52:58.595Z",
+  "deprecated": "",
+  "description": "Adds contacts, who are people that can't sign in, to the Backstage catalog",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-catalog-backend-module-contacts",
+  "plugin_id": "catalog",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/catalog-backend-module-contacts",
+  "role": "backend-plugin-module",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T03:55:54.920Z",
+  "version": "0.1.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-30T03:55:54.920Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-29T21:54:14.729Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:52:58.595Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

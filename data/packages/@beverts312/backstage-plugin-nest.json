@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-29T21:55:24.523Z",
+  "deprecated": "",
+  "description": "Controls for Nest thermostats in Backstage",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-nest",
+  "plugin_id": "nest",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/nest",
+  "role": "frontend-plugin",
+  "scope": "@beverts312",
+  "updated": "2026-12-30T04:39:49.730Z",
+  "version": "0.3.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-30T04:39:49.730Z",
+      "version": "0.3.0"
+    },
+    {
+      "date": "2026-12-29T21:58:31.581Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-29T21:55:24.523Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}
