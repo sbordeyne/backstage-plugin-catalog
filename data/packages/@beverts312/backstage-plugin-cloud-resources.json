@@ -15,10 +15,14 @@
   "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/cloud-resources",
   "role": "frontend-plugin",
   "scope": "@beverts312",
-  "updated": "2026-12-30T03:54:59.846Z",
-  "version": "0.3.0",
-  "version_count": 5,
+  "updated": "2026-12-31T05:49:36.470Z",
+  "version": "0.4.0",
+  "version_count": 6,
   "versions": [
+    {
+      "date": "2026-12-31T05:49:36.470Z",
+      "version": "0.4.0"
+    },
     {
       "date": "2026-12-30T03:54:59.846Z",
       "version": "0.3.0"

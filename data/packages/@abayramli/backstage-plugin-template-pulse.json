@@ -17,14 +17,22 @@
   ],
   "name": "@abayramli/backstage-plugin-template-pulse",
   "plugin_id": "template-pulse",
-  "readme": "# Template Pulse frontend\n\nSee template usage, success rates, and run times at `/template-pulse`. Filter runs by date, template, user, or team. Use **Copy link** to share a view.\n\nRequires Backstage 1.57 or later with the new frontend system, React 18, Node.js 24.x (24.15+) or 26.x (26.13+), and the Template Pulse backend.\n\n```sh\nyarn workspace app add @abayramli/backstage-plugin-template-pulse\n```\n\nAdd the plugin to your app and import the Backstage UI stylesheet once:\n\n```tsx\nimport '@backstage/ui/css/styles.css';\nimport { createApp } from '@backstage/frontend-defaults';\nimport templatePulse from '@abayramli/backstage-plugin-template-pulse';\n\ncreateApp({ features: [/* existing features, */ templatePulse] });\n```\n\nFollow the [installation guide](https://github.com/alibayramli/template-pulse#add-to-backstage) to add the backend and choose who can view runs.\n\nUpdate all Template Pulse packages together. For older saved runs and searchable filters, add the [database history module](https://github.com/alibayramli/template-pulse/tree/main/plugins/scaffolder-backend-module-template-pulse).\n\n[Live demo](https://alibayramli.github.io/template-pulse-demo/)\n",
+  "readme": "# Template Pulse frontend\n\nSee template usage, success rates, and run times at `/template-pulse`. Filter runs by date, template, user, or team. Use **Copy link** to share a view.\n\nRequires Backstage 1.57 or later with the new frontend system, React 18, Node.js 24.x (24.15+) or 26.x (26.13+), and the Template Pulse backend.\n\n```sh\nyarn workspace app add @abayramli/backstage-plugin-template-pulse\n```\n\nAdd the plugin to your app and import the Backstage UI stylesheet once:\n\n```tsx\nimport '@backstage/ui/css/styles.css';\nimport { createApp } from '@backstage/frontend-defaults';\nimport templatePulse from '@abayramli/backstage-plugin-template-pulse';\n\ncreateApp({ features: [/* existing features, */ templatePulse] });\n```\n\nFollow the [installation guide](https://github.com/alibayramli/template-pulse#add-to-backstage) to add the backend and choose who can view runs.\n\nUpdate all Template Pulse packages together. To search all runs still stored by Scaffolder, add the [database history module](https://github.com/alibayramli/template-pulse/tree/main/plugins/scaffolder-backend-module-template-pulse).\n\n[Live demo](https://alibayramli.github.io/template-pulse-demo/)\n",
   "repository": "https://github.com/alibayramli/template-pulse/tree/HEAD/plugins/template-pulse",
   "role": "frontend-plugin",
   "scope": "@abayramli",
-  "updated": "2026-12-15T20:08:36.615Z",
-  "version": "0.3.1",
-  "version_count": 12,
+  "updated": "2026-12-30T19:31:36.216Z",
+  "version": "0.3.3",
+  "version_count": 14,
   "versions": [
+    {
+      "date": "2026-12-30T19:31:36.216Z",
+      "version": "0.3.3"
+    },
+    {
+      "date": "2026-12-30T16:55:10.193Z",
+      "version": "0.3.2"
+    },
     {
       "date": "2026-12-15T20:08:36.615Z",
       "version": "0.3.1"

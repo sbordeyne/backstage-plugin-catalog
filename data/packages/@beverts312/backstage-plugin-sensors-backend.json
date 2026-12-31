@@ -1,7 +1,7 @@
 {
   "author": "",
   "created": "2026-12-29T21:56:26.635Z",
-  "deprecated": "",
+  "deprecated": "Replaced by @beverts312/backstage-plugin-smart-home-backend",
   "description": "Backend for the sensors plugin: collects the readings of every vendor, with an API and live updates",
   "homepage": "",
   "keywords": [],

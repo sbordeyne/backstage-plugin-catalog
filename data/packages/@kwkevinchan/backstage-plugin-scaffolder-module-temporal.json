@@ -21,10 +21,14 @@
   "repository": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/HEAD/plugins/scaffolder-module-temporal",
   "role": "frontend-plugin-module",
   "scope": "@kwkevinchan",
-  "updated": "2026-12-30T03:20:49.254Z",
-  "version": "0.6.0",
-  "version_count": 8,
+  "updated": "2026-12-31T02:46:38.696Z",
+  "version": "0.6.1",
+  "version_count": 9,
   "versions": [
+    {
+      "date": "2026-12-31T02:46:38.696Z",
+      "version": "0.6.1"
+    },
     {
       "date": "2026-12-30T03:20:49.254Z",
       "version": "0.6.0"

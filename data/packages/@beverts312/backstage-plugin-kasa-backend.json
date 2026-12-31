@@ -1,7 +1,7 @@
 {
   "author": "",
   "created": "2026-12-29T21:54:42.778Z",
-  "deprecated": "",
+  "deprecated": "Replaced by @beverts312/backstage-plugin-smart-home and @beverts312/backstage-plugin-smart-home-backend-module-kasa",
   "description": "Backend for the Kasa plugin: an API to read and switch TP-Link Kasa devices, and live updates",
   "homepage": "",
   "keywords": [],

@@ -15,10 +15,14 @@
   "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/places",
   "role": "frontend-plugin",
   "scope": "@beverts312",
-  "updated": "2026-12-30T04:40:17.382Z",
-  "version": "0.3.0",
-  "version_count": 4,
+  "updated": "2026-12-31T05:48:57.949Z",
+  "version": "0.4.0",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2026-12-31T05:48:57.949Z",
+      "version": "0.4.0"
+    },
     {
       "date": "2026-12-30T04:40:17.382Z",
       "version": "0.3.0"

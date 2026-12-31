@@ -20,10 +20,14 @@
   "repository": "https://github.com/kwkevinchan/backstage-plugin-temporal/tree/HEAD/plugins/temporal",
   "role": "frontend-plugin",
   "scope": "@kwkevinchan",
-  "updated": "2026-12-30T03:38:17.352Z",
-  "version": "0.6.0",
-  "version_count": 8,
+  "updated": "2026-12-31T02:48:39.653Z",
+  "version": "0.6.1",
+  "version_count": 9,
   "versions": [
+    {
+      "date": "2026-12-31T02:48:39.653Z",
+      "version": "0.6.1"
+    },
     {
       "date": "2026-12-30T03:38:17.352Z",
       "version": "0.6.0"

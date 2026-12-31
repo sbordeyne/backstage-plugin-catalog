@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-31T02:03:13.963Z",
+  "deprecated": "",
+  "description": "Provides entities for Ring doorbells and cameras to the Backstage catalog",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-catalog-backend-module-ring",
+  "plugin_id": "catalog",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/catalog-backend-module-ring",
+  "role": "backend-plugin-module",
+  "scope": "@beverts312",
+  "updated": "2026-12-31T05:49:28.526Z",
+  "version": "0.1.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2026-12-31T05:49:28.526Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-31T02:04:29.415Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-31T02:03:13.963Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}
