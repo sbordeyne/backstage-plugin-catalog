@@ -15,10 +15,18 @@
   "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/smart-home",
   "role": "frontend-plugin",
   "scope": "@beverts312",
-  "updated": "2026-12-31T05:50:54.715Z",
-  "version": "0.1.0",
-  "version_count": 3,
+  "updated": "2027-01-01T05:31:35.413Z",
+  "version": "0.3.0",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2027-01-01T05:31:35.413Z",
+      "version": "0.3.0"
+    },
+    {
+      "date": "2027-01-01T00:36:20.359Z",
+      "version": "0.2.0"
+    },
     {
       "date": "2026-12-31T05:50:54.715Z",
       "version": "0.1.0"

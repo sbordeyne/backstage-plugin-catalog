@@ -3,7 +3,7 @@
   "created": "2026-12-04T21:23:39.643Z",
   "deprecated": "",
   "description": "Backend for the org-units plugin: the organisation tree, its REST API and its database",
-  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "homepage": "https://gautampachnanda101.github.io/backstage-plugins/",
   "keywords": [
     "adr",
     "backstage",
@@ -18,14 +18,18 @@
   ],
   "name": "@gpachnanda/plugin-org-units-backend",
   "plugin_id": "org-units",
-  "readme": "# @gpachnanda/plugin-org-units-backend\n\nBackend for the organisation tree: a REST API at `/api/org-units`, its own database, and the `orgUnits.manage` permission.\n\n```ts\nbackend.add(import('@gpachnanda/plugin-org-units-backend'));\n```\n\n```yaml\norgUnits:\n  units:\n    - { id: acme, name: Acme, type: org }\n    - { id: payments, name: Payments, type: team, parent: acme }\n```\n\nUnits in app-config win over units created in the UI. Other plugins read the tree with a service token at `/internal/units`.\n\n## Install\n\n```sh\nyarn --cwd packages/backend add @gpachnanda/plugin-org-units-backend\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
+  "readme": "# @gpachnanda/plugin-org-units-backend\n\nBackend for the organisation tree: a REST API at `/api/org-units`, its own database, and the `orgUnits.manage` permission.\n\n> **User guide:** how to install, set up and use this plugin is in the [user guide](https://gautampachnanda101.github.io/backstage-plugins/user-guide/#organisation-units), and the other plugins are listed [there](https://gautampachnanda101.github.io/backstage-plugins/user-guide/).\n\n```ts\nbackend.add(import('@gpachnanda/plugin-org-units-backend'));\n```\n\n```yaml\norgUnits:\n  units:\n    - { id: acme, name: Acme, type: org }\n    - { id: payments, name: Payments, type: team, parent: acme }\n```\n\nUnits in app-config win over units created in the UI. Other plugins read the tree with a service token at `/internal/units`.\n\n## Install\n\n```sh\nyarn --cwd packages/backend add @gpachnanda/plugin-org-units-backend\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
   "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/org-units-backend",
   "role": "backend-plugin",
   "scope": "@gpachnanda",
-  "updated": "2026-12-05T00:36:56.576Z",
-  "version": "0.0.2",
-  "version_count": 4,
+  "updated": "2027-01-01T00:45:15.200Z",
+  "version": "0.0.3",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2027-01-01T00:45:15.200Z",
+      "version": "0.0.3"
+    },
     {
       "date": "2026-12-05T00:36:56.576Z",
       "version": "0.0.2"

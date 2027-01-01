@@ -1,0 +1,40 @@
+{
+  "author": "Automatio",
+  "created": "2026-12-31T09:13:34.900Z",
+  "deprecated": "",
+  "description": "Backstage scaffolder actions that read web pages into a workspace, take screenshots, search the web and run an AI agent, with Automatio",
+  "homepage": "https://github.com/automatio-co/backstage-automatio#readme",
+  "keywords": [
+    "ai-agent",
+    "automatio",
+    "backstage",
+    "backstage-plugin",
+    "scaffolder",
+    "screenshot",
+    "techdocs",
+    "web-search"
+  ],
+  "license": "MIT",
+  "maintainers": [
+    "automatio-apps"
+  ],
+  "name": "@automatio-ai/backstage-plugin-scaffolder-backend-module-automatio",
+  "plugin_id": "scaffolder",
+  "readme": "# Automatio actions for Backstage software templates\n\nA module for the [Backstage](https://backstage.io) scaffolder with four actions. They use [Automatio](https://automatio.ai), an AI agent for automation, coding and research, through its API.\n\n| Action | What it does |\n| --- | --- |\n| `automatio:page:read` | Reads a public web page and saves its text as a Markdown file in the workspace, for example as a page of TechDocs |\n| `automatio:page:screenshot` | Saves a picture of a public web page as a PNG file in the workspace |\n| `automatio:web:search` | Searches the web and returns titles, addresses and descriptions |\n| `automatio:task:run` | Gives a longer job in plain words to an agent, waits and returns its written answer |\n\n## Install\n\n```bash\nyarn --cwd packages/backend add @automatio-ai/backstage-plugin-scaffolder-backend-module-automatio\n```\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import('@backstage/plugin-scaffolder-backend'));\nbackend.add(import('@automatio-ai/backstage-plugin-scaffolder-backend-module-automatio'));\n```\n\n```yaml\n# app-config.yaml\nautomatio:\n  apiKey: ${AUTOMATIO_API_KEY}\n```\n\nCreate the key at [automatio.ai/integrations](https://automatio.ai/integrations?tab=api-keys). Allow it only what your templates use: the data tools for the first three actions, agent runs for `automatio:task:run`. Every call costs credits of the Automatio account the key belongs to, whoever runs the template.\n\n## Example\n\nThis template brings an existing page into the TechDocs of a new component:\n\n```yaml\napiVersion: scaffolder.backstage.io/v1beta3\nkind: Template\nmetadata:\n  name: docs-from-page\n  title: Docs from an existing page\nspec:\n  owner: group:default/platform\n  type: documentation\n  parameters:\n    - title: Page\n      required: [url, repoUrl]\n      properties:\n        url:\n          title: Address of the page\n          type: string\n        repoUrl:\n          title: Repository\n          type: string\n          ui:field: RepoUrlPicker\n  steps:\n    - id: page\n      name: Read the page\n      action: automatio:page:read\n      input:\n        url: ${{ parameters.url }}\n        targetPath: docs/index.md\n    - id: picture\n      name: Picture of the page\n      action: automatio:page:screenshot\n      input:\n        url: ${{ parameters.url }}\n        targetPath: docs/images/original.png\n    - id: publish\n      name: Publish\n      action: publish:github\n      input:\n        repoUrl: ${{ parameters.repoUrl }}\n  output:\n    links:\n      - title: Repository\n        url: ${{ steps.publish.output.remoteUrl }}\n```\n\nInputs, outputs and an example of each action are in your Backstage under `/create/actions`.\n\n## Good to know\n\n- Pages have to be public. The calls go from your backend to `automatio.ai`, which opens the page. Addresses inside your network cannot be read.\n- The text of a page is what its author wrote. Look at it before you publish it, and copy only pages you may copy.\n- `automatio:task:run` waits 15 minutes unless `maxWaitMinutes` says otherwise (at most 120). If the time is over, the step fails and the task keeps running at Automatio.\n- The start of a task is a [checkpoint](https://backstage.io/docs/features/software-templates/writing-custom-actions#using-checkpoints-in-custom-actions). With task recovery switched on in Backstage, a step that runs again after a restart goes on with the task it had started.\n\nTested in a real backend with `@backstage/plugin-scaffolder-backend` 4.3.1 and 4.3.2 (new backend system). Needs Node.js 22.12 or newer. Maintained by Automatio, MIT licence.\n",
+  "repository": "https://github.com/automatio-co/backstage-automatio",
+  "role": "backend-plugin-module",
+  "scope": "@automatio-ai",
+  "updated": "2026-12-31T09:14:50.262Z",
+  "version": "0.1.0",
+  "version_count": 2,
+  "versions": [
+    {
+      "date": "2026-12-31T09:14:50.262Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-31T09:13:34.900Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

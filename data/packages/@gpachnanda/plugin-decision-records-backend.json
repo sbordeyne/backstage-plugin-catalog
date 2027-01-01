@@ -3,7 +3,7 @@
   "created": "2026-12-04T21:23:36.981Z",
   "deprecated": "",
   "description": "Backend for the decision-records plugin: org units, templates, lifecycles and health and adoption metrics",
-  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "homepage": "https://gautampachnanda101.github.io/backstage-plugins/",
   "keywords": [
     "adr",
     "backstage",
@@ -17,14 +17,26 @@
   ],
   "name": "@gpachnanda/plugin-decision-records-backend",
   "plugin_id": "decision-records",
-  "readme": "# @gpachnanda/plugin-decision-records-backend\n\nBackend for decision records: health, dashboard and adoption metrics, record bodies read from git, templates, lifecycles, finding texts, repository mapping rules and the authoring API (`POST /records/pr`).\n\n```ts\nbackend.add(import('@gpachnanda/plugin-decision-records-backend'));\n```\n\nConfiguration is under `decisionRecords` (health weights in `metrics.weights`, rules, findings, authoring). The organisation tree is read from the org-units plugin when it is installed, and is empty otherwise (ADR024). `GET /about` says whether figures come from demo data.\n\n## Install\n\n```sh\nyarn --cwd packages/backend add @gpachnanda/plugin-decision-records-backend\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
+  "readme": "# @gpachnanda/plugin-decision-records-backend\n\nBackend for decision records: health, dashboard and adoption metrics, record bodies read from git, templates, lifecycles, finding texts, repository mapping rules and the authoring API (`POST /records/pr`).\n\n> **User guide:** how to install, set up and use this plugin is in the [user guide](https://gautampachnanda101.github.io/backstage-plugins/user-guide/install/), and the other plugins are listed [there](https://gautampachnanda101.github.io/backstage-plugins/user-guide/).\n\n```ts\nbackend.add(import('@gpachnanda/plugin-decision-records-backend'));\n```\n\nConfiguration is under `decisionRecords` (health weights in `metrics.weights`, rules, findings, authoring). The organisation tree is read from the org-units plugin when it is installed, and is empty otherwise (ADR024). `GET /about` says whether figures come from demo data.\n\n## Install\n\n```sh\nyarn --cwd packages/backend add @gpachnanda/plugin-decision-records-backend\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
   "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/decision-records-backend",
   "role": "backend-plugin",
   "scope": "@gpachnanda",
-  "updated": "2026-12-21T09:38:07.155Z",
-  "version": "0.7.0",
-  "version_count": 15,
+  "updated": "2027-01-01T00:45:00.061Z",
+  "version": "0.7.3",
+  "version_count": 18,
   "versions": [
+    {
+      "date": "2027-01-01T00:45:00.061Z",
+      "version": "0.7.3"
+    },
+    {
+      "date": "2026-12-31T13:53:48.591Z",
+      "version": "0.7.2"
+    },
+    {
+      "date": "2026-12-31T10:32:08.371Z",
+      "version": "0.7.1"
+    },
     {
       "date": "2026-12-21T09:38:07.155Z",
       "version": "0.7.0"
@@ -72,18 +84,6 @@
     {
       "date": "2026-12-05T00:36:53.857Z",
       "version": "0.0.2"
-    },
-    {
-      "date": "2026-12-04T23:51:45.641Z",
-      "version": "0.0.1"
-    },
-    {
-      "date": "2026-12-04T21:24:53.066Z",
-      "version": "0.0.0"
-    },
-    {
-      "date": "2026-12-04T21:23:36.981Z",
-      "version": "0.0.0-stage"
     }
   ]
 }

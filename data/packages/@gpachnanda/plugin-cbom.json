@@ -3,7 +3,7 @@
   "created": "2026-12-18T17:05:56.784Z",
   "deprecated": "",
   "description": "Frontend for the cbom plugin: a component's cryptography bill of materials",
-  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "homepage": "https://gautampachnanda101.github.io/backstage-plugins/",
   "keywords": [
     "backstage",
     "backstage-plugin",
@@ -17,14 +17,18 @@
   ],
   "name": "@gpachnanda/plugin-cbom",
   "plugin_id": "cbom",
-  "readme": "# @gpachnanda/plugin-cbom\n\nAdds a **Cryptography** tab to every catalog component: what cryptography it uses, the status of each asset and where\nit is used. It needs `@gpachnanda/plugin-cbom-backend`.\n\n## Install\n\nAdd the package to your app. With `app.packages: all` it is discovered; otherwise pass its default export to\n`createApp({ features })`.\n",
+  "readme": "# @gpachnanda/plugin-cbom\n\nAdds a **Cryptography** tab to every catalog component: what cryptography it uses, the status of each asset and where\nit is used. It needs `@gpachnanda/plugin-cbom-backend`.\n\n> **User guide:** how to install, set up and use this plugin is in the [user guide](https://gautampachnanda101.github.io/backstage-plugins/user-guide/cryptography/), and the other plugins are listed [there](https://gautampachnanda101.github.io/backstage-plugins/user-guide/).\n\n## Install\n\nAdd the package to your app. With `app.packages: all` it is discovered; otherwise pass its default export to\n`createApp({ features })`.\n",
   "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/cbom",
   "role": "frontend-plugin",
   "scope": "@gpachnanda",
-  "updated": "2026-12-21T09:39:47.146Z",
-  "version": "0.1.0",
-  "version_count": 3,
+  "updated": "2027-01-01T00:44:49.119Z",
+  "version": "0.1.1",
+  "version_count": 4,
   "versions": [
+    {
+      "date": "2027-01-01T00:44:49.119Z",
+      "version": "0.1.1"
+    },
     {
       "date": "2026-12-21T09:39:47.146Z",
       "version": "0.1.0"

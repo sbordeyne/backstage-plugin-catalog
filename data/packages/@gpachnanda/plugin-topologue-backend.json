@@ -1,0 +1,53 @@
+{
+  "author": "",
+  "created": "2026-12-31T10:02:42.771Z",
+  "deprecated": "",
+  "description": "Finds each entity's Topologue export, checks it against its source and serves its pictures",
+  "homepage": "https://gautampachnanda101.github.io/backstage-plugins/",
+  "keywords": [
+    "architecture",
+    "backstage",
+    "backstage-plugin",
+    "c4",
+    "topologue"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "gpachnanda"
+  ],
+  "name": "@gpachnanda/plugin-topologue-backend",
+  "plugin_id": "topologue",
+  "readme": "# @gpachnanda/plugin-topologue-backend\n\nThe backend of the `topologue` plugin. It finds the pictures that [Topologue](https://github.com/gautampachnanda101/topologue)\nexported for a catalog entity, says whether they still match their source, and serves them safely. It never runs `topo`:\nit reads the files that `topo export --out` wrote and you committed, through Backstage's `UrlReaderService`, so your\nintegrations and `backend.reading.allow` apply and no new credential is needed.\n\n> **User guide:** how to install, set up and use this plugin is in the [user guide](https://gautampachnanda101.github.io/backstage-plugins/user-guide/architecture/), and the other plugins are listed [there](https://gautampachnanda101.github.io/backstage-plugins/user-guide/).\n\n```ts\n// packages/backend/src/index.ts\nbackend.add(import('@gpachnanda/plugin-topologue-backend'));\n```\n\n## Name the workspace on the entity\n\nRun `topo uuid` in the workspace once and commit it. Then `topo export --format backstage` puts\n`topologue.dev/workspace: <uuid>` on every entity, and the plugin finds the export by that id, so moving or renaming\nfiles does not break it.\n\n```yaml\nmetadata:\n  annotations:\n    topologue.dev/workspace: 3f2b8c1e-5d4a-4e6b-9c7d-1a2b3c4d5e6f\n    topologue.dev/location: architecture # optional: a folder or manifest.json, as a URL or a path below the source\n```\n\nWithout `topologue.dev/location` it looks for `architecture/manifest.json` below `backstage.io/source-location`, and\nthen searches that location for a `manifest.json` with the uuid. Two matches are reported as ambiguous; the plugin never\nchooses. Not every source host supports search, so name the location when yours does not.\n\n## Configuration\n\n```yaml\ntopologue:\n  schedule: { frequency: { minutes: 30 }, timeout: { minutes: 10 } }\n  maxManifestBytes: 2097152\n  maxFileBytes: 5242880\n  sourceCacheSeconds: 300\n  maxEntities: 300 # entities in one catalog diagram\n  # library: /path/to/module # default: the optional package @gpachnanda/topologue\n```\n\n## Catalog diagrams\n\nThe route `/entities/:namespace/:kind/:name/diagram` draws a System or a Domain of the catalog with Topologue: its\nmembers, the relations between them and the decisions (`adr` entities with `decisionFor`). It always gives the\n`.topo` text. It gives the picture when the optional package `@gpachnanda/topologue` is installed beside the backend;\nthat package is under the Business Source License 1.1, so its terms apply to using it. This plugin stays Apache-2.0 and\ndoes not install it.\n\n## What it answers\n\n| Route                                                    | Returns                                                     |\n| -------------------------------------------------------- | ----------------------------------------------------------- |\n| `GET /api/topologue/workspaces?offset&limit`             | a page of entities that name a workspace, with their state  |\n| `GET /api/topologue/entities/:ns/:kind/:name`            | the state, the files, and whether the export is out of date |\n| `GET /api/topologue/entities/:ns/:kind/:name/files/*`    | one file the manifest lists, an SVG made safe               |\n| `GET /api/topologue/entities/:ns/:kind/:name/text?file=` | the same picture as its elements and connections, in words  |\n\n\"Out of date\" is worked out from the hashes of the source files in the manifest. When a source file cannot be fetched\nthe answer is \"cannot tell\", never a warning it cannot support. A file added to the workspace after the export is not\nseen, because the manifest lists only the files that existed then.\n",
+  "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/topologue-backend",
+  "role": "backend-plugin",
+  "scope": "@gpachnanda",
+  "updated": "2027-01-01T00:45:34.011Z",
+  "version": "0.2.2",
+  "version_count": 6,
+  "versions": [
+    {
+      "date": "2027-01-01T00:45:34.011Z",
+      "version": "0.2.2"
+    },
+    {
+      "date": "2026-12-31T17:19:33.556Z",
+      "version": "0.2.1"
+    },
+    {
+      "date": "2026-12-31T13:55:38.039Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-31T10:32:00.334Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-31T10:03:58.792Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-31T10:02:42.771Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

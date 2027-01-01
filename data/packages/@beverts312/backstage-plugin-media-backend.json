@@ -15,10 +15,18 @@
   "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/media-backend",
   "role": "backend-plugin",
   "scope": "@beverts312",
-  "updated": "2026-12-31T05:49:57.896Z",
-  "version": "0.3.0",
-  "version_count": 4,
+  "updated": "2027-01-01T05:31:52.566Z",
+  "version": "0.5.0",
+  "version_count": 6,
   "versions": [
+    {
+      "date": "2027-01-01T05:31:52.566Z",
+      "version": "0.5.0"
+    },
+    {
+      "date": "2027-01-01T00:37:43.664Z",
+      "version": "0.4.0"
+    },
     {
       "date": "2026-12-31T05:49:57.896Z",
       "version": "0.3.0"

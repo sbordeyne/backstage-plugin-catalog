@@ -15,10 +15,18 @@
   "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/ubiquiti-backend",
   "role": "backend-plugin",
   "scope": "@beverts312",
-  "updated": "2026-12-31T05:49:12.516Z",
-  "version": "0.3.0",
-  "version_count": 4,
+  "updated": "2027-01-01T05:31:42.451Z",
+  "version": "0.4.1",
+  "version_count": 6,
   "versions": [
+    {
+      "date": "2027-01-01T05:31:42.451Z",
+      "version": "0.4.1"
+    },
+    {
+      "date": "2027-01-01T00:37:55.370Z",
+      "version": "0.4.0"
+    },
     {
       "date": "2026-12-31T05:49:12.516Z",
       "version": "0.3.0"

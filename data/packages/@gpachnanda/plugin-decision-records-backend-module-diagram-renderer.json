@@ -3,7 +3,7 @@
   "created": "2026-12-18T17:05:54.033Z",
   "deprecated": "",
   "description": "Draws the diagrams of ADRs and RFCs with a Kroki or PlantUML server you run.",
-  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "homepage": "https://gautampachnanda101.github.io/backstage-plugins/",
   "keywords": [
     "adr",
     "backstage",
@@ -21,14 +21,22 @@
   ],
   "name": "@gpachnanda/plugin-decision-records-backend-module-diagram-renderer",
   "plugin_id": "decision-records",
-  "readme": "# Diagram renderer module for Decision Records\n\nDraws the diagrams of ADRs and RFCs with a [Kroki](https://kroki.io/) or PlantUML server **that you run**, so that they\nare published as pictures. Add it next to `@gpachnanda/plugin-decision-records-backend`:\n\n```ts\nbackend.add(\n  import('@gpachnanda/plugin-decision-records-backend-module-diagram-renderer'),\n);\n```\n\n```yaml\ndecisionRecords:\n  diagrams:\n    renderers:\n      - { id: kroki, url: http://localhost:8000 }\n```\n\nKroki draws Mermaid, BPMN, Excalidraw and draw.io with companion containers; see its\n[installation guide](https://docs.kroki.io/kroki/setup/install/). Kroki marks draw.io support as experimental: a\n`.drawio.svg` or `.drawio.png` export kept in the repository needs no renderer at all.\n\nPublic servers are refused unless `decisionRecords.diagrams.allowPublicRenderer` is `true`, because the source of\nyour diagrams would be sent to them.\n",
+  "readme": "# Diagram renderer module for Decision Records\n\nDraws the diagrams of ADRs and RFCs with a [Kroki](https://kroki.io/) or PlantUML server **that you run**, so that they\nare published as pictures. Add it next to `@gpachnanda/plugin-decision-records-backend`:\n\n> **User guide:** how to install, set up and use this plugin is in the [user guide](https://gautampachnanda101.github.io/backstage-plugins/user-guide/configure/), and the other plugins are listed [there](https://gautampachnanda101.github.io/backstage-plugins/user-guide/).\n\n```ts\nbackend.add(\n  import('@gpachnanda/plugin-decision-records-backend-module-diagram-renderer'),\n);\n```\n\n```yaml\ndecisionRecords:\n  diagrams:\n    renderers:\n      - { id: kroki, url: http://localhost:8000 }\n```\n\nKroki draws Mermaid, BPMN, Excalidraw and draw.io with companion containers; see its\n[installation guide](https://docs.kroki.io/kroki/setup/install/). Kroki marks draw.io support as experimental: a\n`.drawio.svg` or `.drawio.png` export kept in the repository needs no renderer at all.\n\nPublic servers are refused unless `decisionRecords.diagrams.allowPublicRenderer` is `true`, because the source of\nyour diagrams would be sent to them.\n",
   "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/decision-records-backend-module-diagram-renderer",
   "role": "backend-plugin-module",
   "scope": "@gpachnanda",
-  "updated": "2026-12-21T09:39:55.248Z",
-  "version": "0.1.0",
-  "version_count": 3,
+  "updated": "2027-01-01T00:45:17.524Z",
+  "version": "0.1.2",
+  "version_count": 5,
   "versions": [
+    {
+      "date": "2027-01-01T00:45:17.524Z",
+      "version": "0.1.2"
+    },
+    {
+      "date": "2026-12-31T13:55:05.315Z",
+      "version": "0.1.1"
+    },
     {
       "date": "2026-12-21T09:39:55.248Z",
       "version": "0.1.0"

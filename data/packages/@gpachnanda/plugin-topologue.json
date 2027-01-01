@@ -1,0 +1,53 @@
+{
+  "author": "",
+  "created": "2026-12-31T10:02:45.152Z",
+  "deprecated": "",
+  "description": "Frontend for the topologue plugin: the architecture pictures that topo export writes, on the entity's Architecture tab",
+  "homepage": "https://gautampachnanda101.github.io/backstage-plugins/",
+  "keywords": [
+    "architecture",
+    "backstage",
+    "backstage-plugin",
+    "c4",
+    "topologue"
+  ],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "gpachnanda"
+  ],
+  "name": "@gpachnanda/plugin-topologue",
+  "plugin_id": "topologue",
+  "readme": "# @gpachnanda/plugin-topologue\n\nThe frontend of the `topologue` plugin. It adds an **Architecture** tab to a Component, System or Domain that names a\n[Topologue](https://github.com/gautampachnanda101/topologue) workspace, and shows the pictures that `topo export` wrote\nfor it. It needs `@gpachnanda/plugin-topologue-backend`, which finds the export and makes its pictures safe.\n\n> **User guide:** how to install, set up and use this plugin is in the [user guide](https://gautampachnanda101.github.io/backstage-plugins/user-guide/architecture/), and the other plugins are listed [there](https://gautampachnanda101.github.io/backstage-plugins/user-guide/).\n\n## What the tab shows\n\n- The pictures of the export, listed by view name. `?view=<file>` chooses one.\n- Each picture as a **Picture** or as **Text**: its elements and connections in words, for anyone who cannot see it.\n- Whether the export still matches its source: `✔ Current`, `✖ Out of date` (a warning), or `? Cannot tell` (quiet, and\n  never the warning). Each has a word and a symbol, not only a colour.\n- Why there is nothing to show, with the command that fixes it: no uuid (`topo uuid`), no export (`topo export`),\n  two workspaces with one uuid, an unsupported or invalid manifest, or a failed read.\n- Elements you can pick with the pointer or the keyboard (Tab, then Enter or Space). The tab shows the element's path\n  and a link to the catalog entity that carries the same `topologue.dev/path` in the same workspace.\n  Each element says in words, before you pick it, whether the catalog has an entity for it (\"In the catalog\" or \"Diagram only\"), and a\n  name that is underlined opens a catalog page. People, external systems and anything else without an entity are \"Diagram only\" until\n  you give an entity the `topologue.dev/workspace` and `topologue.dev/path` annotations.\n- Zoom by buttons, or by the mouse wheel with Ctrl held.\n\n## Install\n\n```ts\n// packages/app/src/App.tsx (new frontend system)\nimport topologue from '@gpachnanda/plugin-topologue';\n```\n\nAdd the plugin to the app's `features`. Name the workspace on the entity as the backend's README describes.\n",
+  "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/topologue",
+  "role": "frontend-plugin",
+  "scope": "@gpachnanda",
+  "updated": "2027-01-01T00:45:41.736Z",
+  "version": "0.3.1",
+  "version_count": 6,
+  "versions": [
+    {
+      "date": "2027-01-01T00:45:41.736Z",
+      "version": "0.3.1"
+    },
+    {
+      "date": "2026-12-31T17:16:51.360Z",
+      "version": "0.3.0"
+    },
+    {
+      "date": "2026-12-31T13:55:45.365Z",
+      "version": "0.2.0"
+    },
+    {
+      "date": "2026-12-31T10:32:08.409Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-31T10:04:01.527Z",
+      "version": "0.0.0"
+    },
+    {
+      "date": "2026-12-31T10:02:45.152Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

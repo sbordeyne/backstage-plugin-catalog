@@ -15,10 +15,18 @@
   "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/catalog-backend-module-nest",
   "role": "backend-plugin-module",
   "scope": "@beverts312",
-  "updated": "2026-12-31T05:48:56.746Z",
-  "version": "0.4.0",
-  "version_count": 4,
+  "updated": "2027-01-01T05:31:33.924Z",
+  "version": "0.4.2",
+  "version_count": 6,
   "versions": [
+    {
+      "date": "2027-01-01T05:31:33.924Z",
+      "version": "0.4.2"
+    },
+    {
+      "date": "2027-01-01T00:36:25.691Z",
+      "version": "0.4.1"
+    },
     {
       "date": "2026-12-31T05:48:56.746Z",
       "version": "0.4.0"

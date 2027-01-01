@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-31T18:29:31.757Z",
+  "deprecated": "",
+  "description": "Shows where buildings and contacts are on Google Maps in Backstage",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-maps",
+  "plugin_id": "maps",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/maps",
+  "role": "frontend-plugin",
+  "scope": "@beverts312",
+  "updated": "2027-01-01T00:35:40.550Z",
+  "version": "0.1.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2027-01-01T00:35:40.550Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-31T18:30:47.583Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-31T18:29:31.757Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

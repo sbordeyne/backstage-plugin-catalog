@@ -1,0 +1,35 @@
+{
+  "author": "",
+  "created": "2026-12-31T18:29:43.152Z",
+  "deprecated": "",
+  "description": "Backend that finds where the buildings and contacts in your Backstage catalog are, with Google",
+  "homepage": "",
+  "keywords": [],
+  "license": "Apache-2.0",
+  "maintainers": [
+    "beverts312"
+  ],
+  "name": "@beverts312/backstage-plugin-maps-backend",
+  "plugin_id": "maps",
+  "readme": "",
+  "repository": "https://github.com/beverts312/backstage-v2/tree/HEAD/plugins/maps-backend",
+  "role": "backend-plugin",
+  "scope": "@beverts312",
+  "updated": "2027-01-01T00:35:33.703Z",
+  "version": "0.1.0",
+  "version_count": 3,
+  "versions": [
+    {
+      "date": "2027-01-01T00:35:33.703Z",
+      "version": "0.1.0"
+    },
+    {
+      "date": "2026-12-31T18:30:58.484Z",
+      "version": "0.0.0-placeholder.0"
+    },
+    {
+      "date": "2026-12-31T18:29:43.152Z",
+      "version": "0.0.0-stage"
+    }
+  ]
+}

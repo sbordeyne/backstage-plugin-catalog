@@ -3,7 +3,7 @@
   "created": "2026-12-04T21:23:43.088Z",
   "deprecated": "",
   "description": "Catalog module that discovers ADR and RFC records in git repositories and turns them into catalog entities",
-  "homepage": "https://github.com/gautampachnanda101/backstage-plugins",
+  "homepage": "https://gautampachnanda101.github.io/backstage-plugins/",
   "keywords": [
     "adr",
     "backstage",
@@ -17,14 +17,26 @@
   ],
   "name": "@gpachnanda/plugin-catalog-backend-module-decision-records",
   "plugin_id": "catalog",
-  "readme": "# @gpachnanda/plugin-catalog-backend-module-decision-records\n\nCatalog module for the decision-records plugins. It discovers repositories, scans them incrementally\nfor ADR and RFC markdown files, and emits `ADR` / `RFC` catalog entities with relations and org\n`Group` entities. See `docs/spec/03-catalog-module.md` and ADR020.\n\n## Install\n\n```sh\nyarn --cwd packages/backend add @gpachnanda/plugin-catalog-backend-module-decision-records\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
+  "readme": "# @gpachnanda/plugin-catalog-backend-module-decision-records\n\nCatalog module for the decision-records plugins. It discovers repositories, scans them incrementally\nfor ADR and RFC markdown files, and emits `ADR` / `RFC` catalog entities with relations and org\n`Group` entities. See `docs/spec/03-catalog-module.md` and ADR020.\n\n> **User guide:** how to install, set up and use this plugin is in the [user guide](https://gautampachnanda101.github.io/backstage-plugins/user-guide/install/), and the other plugins are listed [there](https://gautampachnanda101.github.io/backstage-plugins/user-guide/).\n\n## Install\n\n```sh\nyarn --cwd packages/backend add @gpachnanda/plugin-catalog-backend-module-decision-records\n```\n\nThen follow [Install and try it](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/user-guide/install.md) to switch it on.\n\n## More\n\n- [User guide](https://github.com/gautampachnanda101/backstage-plugins/tree/main/docs/user-guide)\n- [Moving from plugin-adr](https://github.com/gautampachnanda101/backstage-plugins/blob/main/docs/migration-from-plugin-adr.md)\n- [Reporting a vulnerability](https://github.com/gautampachnanda101/backstage-plugins/blob/main/SECURITY.md)\n",
   "repository": "https://github.com/gautampachnanda101/backstage-plugins/tree/HEAD/plugins/catalog-backend-module-decision-records",
   "role": "backend-plugin-module",
   "scope": "@gpachnanda",
-  "updated": "2026-12-21T09:41:36.813Z",
-  "version": "0.5.0",
-  "version_count": 12,
+  "updated": "2027-01-01T00:44:57.522Z",
+  "version": "0.6.1",
+  "version_count": 15,
   "versions": [
+    {
+      "date": "2027-01-01T00:44:57.522Z",
+      "version": "0.6.1"
+    },
+    {
+      "date": "2026-12-31T13:56:28.804Z",
+      "version": "0.6.0"
+    },
+    {
+      "date": "2026-12-31T10:31:40.844Z",
+      "version": "0.5.1"
+    },
     {
       "date": "2026-12-21T09:41:36.813Z",
       "version": "0.5.0"
