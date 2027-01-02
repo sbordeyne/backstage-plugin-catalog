@@ -21,10 +21,18 @@
   "repository": "https://github.com/alibayramli/template-pulse/tree/HEAD/plugins/template-pulse",
   "role": "frontend-plugin",
   "scope": "@abayramli",
-  "updated": "2026-12-30T19:31:36.216Z",
-  "version": "0.3.3",
-  "version_count": 14,
+  "updated": "2027-01-01T14:16:07.586Z",
+  "version": "0.3.5",
+  "version_count": 16,
   "versions": [
+    {
+      "date": "2027-01-01T14:16:07.586Z",
+      "version": "0.3.5"
+    },
+    {
+      "date": "2027-01-01T10:09:39.215Z",
+      "version": "0.3.4"
+    },
     {
       "date": "2026-12-30T19:31:36.216Z",
       "version": "0.3.3"
@@ -76,10 +84,6 @@
     {
       "date": "2026-10-23T08:58:43.362Z",
       "version": "0.1.0"
-    },
-    {
-      "date": "2026-10-23T08:56:34.783Z",
-      "version": "0.0.0-stage"
     }
   ]
 }

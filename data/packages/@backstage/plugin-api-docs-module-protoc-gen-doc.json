@@ -1,7 +1,7 @@
 {
   "author": "",
   "created": "2022-06-16T02:52:29.319Z",
-  "deprecated": "",
+  "deprecated": "This package is deprecated and will not get any more releases. See the README for the reasons and alternatives.",
   "description": "Additional functionalities for the api-docs plugin that renders the output of the protoc-gen-doc",
   "homepage": "https://backstage.io",
   "keywords": [
@@ -18,10 +18,14 @@
   "repository": "https://github.com/backstage/backstage/tree/HEAD/plugins/api-docs-module-protoc-gen-doc",
   "role": "frontend-plugin-module",
   "scope": "@backstage",
-  "updated": "2026-11-17T21:09:07.366Z",
-  "version": "0.1.12",
-  "version_count": 218,
+  "updated": "2027-01-01T18:04:33.604Z",
+  "version": "0.1.13",
+  "version_count": 219,
   "versions": [
+    {
+      "date": "2027-01-01T18:04:33.604Z",
+      "version": "0.1.13"
+    },
     {
       "date": "2026-11-17T21:09:07.366Z",
       "version": "0.1.12"
@@ -77,10 +81,6 @@
     {
       "date": "2026-02-07T03:21:03.511Z",
       "version": "0.0.0-nightly-20260207030630"
-    },
-    {
-      "date": "2026-02-06T03:24:06.094Z",
-      "version": "0.0.0-nightly-20260206031025"
     }
   ]
 }

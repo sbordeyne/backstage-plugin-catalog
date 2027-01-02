@@ -1,7 +1,7 @@
 {
   "author": "",
   "created": "2026-12-29T21:55:28.327Z",
-  "deprecated": "",
+  "deprecated": "Replaced by @beverts312/backstage-plugin-smart-home and @beverts312/backstage-plugin-smart-home-backend-module-nest",
   "description": "Backend for the Nest plugin: an API to read and control thermostats, and live updates",
   "homepage": "",
   "keywords": [],

@@ -15,10 +15,14 @@
   "repository": "https://github.com/enyineer/checkstack-backstage/tree/HEAD/plugins/scaffolder-backend-module",
   "role": "backend-plugin-module",
   "scope": "@checkstack",
-  "updated": "2026-12-17T22:03:30.367Z",
-  "version": "0.1.0",
-  "version_count": 2,
+  "updated": "2027-01-01T19:08:35.435Z",
+  "version": "0.1.1",
+  "version_count": 3,
   "versions": [
+    {
+      "date": "2027-01-01T19:08:35.435Z",
+      "version": "0.1.1"
+    },
     {
       "date": "2026-12-17T22:03:30.367Z",
       "version": "0.1.0"

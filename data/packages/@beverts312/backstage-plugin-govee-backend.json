@@ -1,7 +1,7 @@
 {
   "author": "",
   "created": "2026-12-29T21:54:13.146Z",
-  "deprecated": "",
+  "deprecated": "Replaced by @beverts312/backstage-plugin-smart-home and @beverts312/backstage-plugin-smart-home-backend-module-govee",
   "description": "Backend for the Govee plugin: an API to read and control lights, and live updates",
   "homepage": "",
   "keywords": [],

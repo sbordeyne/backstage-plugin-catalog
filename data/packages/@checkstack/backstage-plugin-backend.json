@@ -15,10 +15,14 @@
   "repository": "https://github.com/enyineer/checkstack-backstage/tree/HEAD/plugins/plugin-backend",
   "role": "backend-plugin",
   "scope": "@checkstack",
-  "updated": "2026-12-17T22:03:46.595Z",
-  "version": "0.2.0",
-  "version_count": 3,
+  "updated": "2027-01-01T19:15:06.022Z",
+  "version": "1.0.0",
+  "version_count": 4,
   "versions": [
+    {
+      "date": "2027-01-01T19:15:06.022Z",
+      "version": "1.0.0"
+    },
     {
       "date": "2026-12-17T22:03:46.595Z",
       "version": "0.2.0"

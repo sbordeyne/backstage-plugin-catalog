@@ -15,10 +15,14 @@
   "repository": "https://github.com/enyineer/checkstack-backstage/tree/HEAD/plugins/catalog-backend-module",
   "role": "backend-plugin-module",
   "scope": "@checkstack",
-  "updated": "2026-12-17T22:03:26.623Z",
-  "version": "0.1.1",
-  "version_count": 3,
+  "updated": "2027-01-01T19:08:13.085Z",
+  "version": "0.1.2",
+  "version_count": 4,
   "versions": [
+    {
+      "date": "2027-01-01T19:08:13.085Z",
+      "version": "0.1.2"
+    },
     {
       "date": "2026-12-17T22:03:26.623Z",
       "version": "0.1.1"
